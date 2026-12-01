@@ -1,0 +1,113 @@
+\documentclass[12pt]{article}
+
+% Packages
+\usepackage{subcaption}
+%\usepackage{subfig}
+\usepackage[english]{babel} % Dokument sprog
+%\usepackage[utf8]{inputenc}
+\usepackage{amssymb}
+\usepackage{comment}
+\usepackage{changepage}
+\usepackage{graphicx}
+%\usepackage[colorinlistoftodos]{todonotes}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\definecolor{DarkRed}{HTML}{800000}
+
+\usepackage[
+    colorlinks=true,
+    linkcolor=Black,
+    citecolor=DarkRed,
+    urlcolor=Black
+]{hyperref}
+\usepackage{multicol}
+\usepackage{boxedminipage}
+%\usepackage{breqn}
+\usepackage{amsmath}
+\usepackage{blkarray}
+\usepackage[final]{pdfpages}
+\usepackage{booktabs}
+%\usepackage{svg}
+\usepackage{lastpage}
+\usepackage{wrapfig}
+\usepackage{geometry}
+%\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage[skins,breakable]{tcolorbox}
+\usepackage{paracol}
+\usepackage{setspace}
+%\usepackage{fontspec}
+\usepackage{siunitx}
+\usepackage{lscape}
+%\usepackage{epstopdf}
+%\usepackage{subfigure}
+\usepackage{array}
+\usepackage{makecell}
+\usepackage{appendix}
+\usepackage{tabularx}
+\usepackage{enumitem}
+%Til appendix
+\usepackage{etoc}
+
+%Bibliography
+\usepackage[authoryear]{natbib}
+\bibliographystyle{apalike}
+\newcommand{\overbar}[1]{\mkern 1.5mu\overline{\mkern-1.5mu#1\mkern-1.5mu}\mkern 1.5mu} 
+% Making overline nicer
+\numberwithin{equation}{section}
+\newcommand{\at}[2][]{#1|_{#2}}
+\newcommand\ddfrac[2]{\frac{\displaystyle #1}{\displaystyle #2}}
+\newcommand{\tabitem}{~~\llap{\textbullet}~~}
+\renewcommand\theadalign{bc}
+\renewcommand\theadfont{\bfseries}
+\renewcommand\theadgape{\Gape[4pt]}
+\renewcommand\cellgape{\Gape[4pt]}
+\geometry{top=3cm, bottom=3cm}
+\setlength{\parindent}{0pt}
+
+\pagestyle{fancy}
+\lhead{}
+\rhead{}
+\lfoot{}
+\cfoot{Page \thepage \hspace{1pt} of \pageref{LastPage}}
+
+% Dokumentet begynder herfra
+\begin{document}
+% Forside
+\begin{titlepage}
+\input{Forside tekst}
+\end{titlepage}
+\pagebreak
+
+\input{1. Abstract}
+\newpage
+
+\tableofcontents
+\newpage
+
+\input{2. Introduction}
+\newpage
+
+\input{3. The Model}
+\newpage
+\input{4. Calibration}
+\input{5. Results}
+\input{6. Discussion}
+\newpage
+
+\input{7. Concluding Remarks}
+\newpage
+
+\bibliography{Literature}
+\newpage
+\appendix
+\input{9. Appendix}
+
+\end{document}
+
+
+
+
+

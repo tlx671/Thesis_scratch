@@ -1,0 +1,116 @@
+
+\section{Discussion}
+\subsection{Measuring tariff exposure.}
+EVT. ÆNDRE DATA AFSNIT TIL AT TAGE HØJDE FOR DEN EFFEKTIVE TOLDEKSPONERING.KUNNE LIGNE AT HVIS MAN MEDTAGER DEN AT DET PASSER MED 0,15 OG 0,21, MENS MAN BRUGER MERCHANTING
+The calibration of the tariff exposure parameters $\zeta^D$ and $\zeta^E$ is
+sensitive to the statistical concept used to measure exports to the United
+States. Balance-of-payments (BoP) statistics record goods exports on a
+change-of-ownership basis and therefore include merchanting and goods sold
+in connection with processing abroad, i.e.\ goods sold by Danish firms that
+are produced abroad and never cross the Danish border. International trade
+in goods statistics (Comext), by contrast, record only goods that physically
+cross the border. For the euro area, the distinction is immaterial: the US
+share of extra-euro-area goods exports averages approximately 16 per cent
+over 2016--2024 under both concepts (Eurostat). For Denmark, it is decisive.
+On a BoP basis, the US share of Danish goods exports to the rest of the world
+averages approximately 21 per cent and rises markedly over the period, whereas
+on a cross-border basis it is approximately 13 per cent and displays no
+upward trend. The entire increase in Danish goods exports to the United
+States in recent years thus stems from goods that do not cross the Danish
+border, to a large extent production in Danish-owned facilities abroad
+(Danmarks Statistik and Danmarks Nationalbank, 2025). Hence, Denmark appears
+more exposed than the euro area under the BoP measure, but slightly less
+exposed under the cross-border measure.
+
+Which measure corresponds to $\zeta^D$ in the model is not obvious.
+US tariffs are levied at the border according to the country of origin, and
+in the model Danish exports are produced with domestic labour. This favours
+the cross-border measure, since goods produced outside Denmark are not
+subject to tariffs as Danish goods and do not affect Danish employment
+directly. The BoP measure, on the other hand, captures that the earnings of
+Danish firms are exposed to US demand irrespective of where production takes
+place. This channel, which would operate through profits and primary income
+rather than domestic production, is absent from the model and constitutes a
+limitation. %TALER DETTE IKKE IMOD AT JEG HAR VALGT BOP?
+
+Figure~\ref{fig:merchanting} reports the responses under the peg when the
+model is calibrated with the cross-border measure, $\zeta^D = 0.13$ and
+$\zeta^E = 0.16$, introducing one asymmetry at a time. Taken in isolation,
+the exposure asymmetry now dampens the Danish contraction relative to the
+symmetric scenario (S2), since the ECB's monetary easing, which is
+determined by the euro area's exposure, is imported in full through the peg,
+while the direct demand shock to Danish tradables is smaller. It therefore
+works in the opposite direction of the remaining asymmetries, in particular
+Denmark's higher openness, which deepens the contraction considerably. As a
+result, the combined scenario (S3) moves closer to S2, although the impact
+contraction remains deeper, driven by the openness asymmetry.
+
+This implies that the sign of the exposure asymmetry between Denmark and its
+monetary anchor is not robustly determined by the data, but depends on the
+measurement concept. This is one reason why the analysis in Step~3 varies the
+degree of asymmetry rather than relying on a single calibrated point. The
+qualitative conclusion that the cost of the peg depends on the relative
+exposure of Denmark and the euro area holds under both measures, whereas the
+calibrated position of Denmark within this range does not.
+
+\begin{figure}[H]
+\centering
+\caption{}
+\includegraphics[width=16cm]{scenario3_PEG_merchadise.png}
+\label{fig:merchadise}
+
+\vspace{-0.8cm}
+  \parbox{\textwidth}{
+    \scriptsize
+    \textit{Note: \textit{Note:} Impulse responses to the tariff shock with different parameters of composition $\gamma$}
+  }
+  \end{figure}
+
+
+
+
+The euro area is a small open economy relative to the United States. The EA takes US variables as given. Its trade is with the
+  US only, and the US price index contains no EA goods to first order. This
+  applies the small-open-economy limit of Galí and Monacelli (2005) and Monacelli (2025) to the EA-US relationship. It is a strong
+  assumption: it rules out any response of the Federal Reserve and any
+  feedback from EA retaliation or EA demand to the US. It is discussed
+  further in Section~4 (the euro-area block).
+
+ Currency handel nomineret i
+ Export produceret i udlandet
+ Trade sammensætning
+ Finanspolitik
+ Omkostninger ved skiftet i stedet for sammenligning af steady state
+ Policy sprog?
+ Service vs. manufactoring --> sektor
+
+
+ Men jeg ville være mere eksplicit om, at du isolerer den europæiske transmissionsmekanisme og ser bort fra amerikanske generelle ligevægtseffekter.
+
+
+Du kunne derefter præsentere forskellene som consumption-equivalent welfare costs.
+Eksempelvis kan du finde den procentvise ændring i forbruget, der gør en husholdning indifferent mellem to regimer.
+
+
+Men husk, at når du ændrer \(\zeta^E\), ændrer du ikke kun ECB-renten. Du ændrer også euroområdets efterspørgsel, producentpriser og euro-dollar-kurs.
+Dermed er forskellen mellem de to situationer den samlede effekt af et påvirket valutaanker, ikke kun effekten af ECB's pengepolitik.
+Hvis du gerne vil isolere selve renteeffekten, bør du også overveje et kontrafaktisk eksperiment, hvor ECB-renten holdes fast, mens de øvrige euroområdevariable får lov til at reagere. Det skal i givet fald implementeres som en alternativ, konsistent policy closure for euroområdet.
+Det ville give dig mulighed for at opdele forskellen i en direkte realøkonomisk transmissionskanal og en pengepolitisk transmissionskanal.
+
+PPI: Jeg ville dog overveje, om du også skal sammenligne med en regel, der kun reagerer på \(\pi_{H,t}\). Ikke som et fjerde hovedregime, men som et robusthedstjek.
+
+
+Er specialets primære bidrag at undersøge, hvordan et toldramt euroområde ændrer velfærdsomkostningen ved dansk fastkurspolitik, eller er det at undersøge, hvordan forskellige strukturelle asymmetrier mellem Danmark og euroområdet skaber et pengepolitisk mismatch?
+
+
+
+
+
+
+\textbf{The short-run rise in consumption}
+
+In S2 and S3, Danish consumption rises in the first quarters after the shock, even though output falls. In S1, it falls on impact. This difference follows directly from the real interest rate. Under the peg, the Danish nominal rate is tied to the ECB rate (adjusted for the premium), so the Danish real rate is approximately the ECB rate minus expected Danish inflation. In S1, the ECB rate is constant while Danish inflation falls, so the real rate rises and consumption falls. In S2 and S3, the ECB cuts its rate by more than Danish inflation falls. The real rate therefore declines, and intertemporal substitution in the Euler equation raises consumption.
+
+This pattern is a well-known feature of representative-agent New Keynesian models of small open economies. Druedahl et al. (2026) show that such models predict a counterfactual increase in domestic consumption after a negative foreign demand shock, because the decline in the real interest rate triggers a strong intertemporal substitution effect. They also show that this result carries over to a fixed exchange rate, as long as the foreign interest rate falls by more than domestic inflation. They note further that the sign of the consumption response would flip if the foreign interest rate were held fixed. This is exactly the contrast between S1 and S2 in the present model. Empirically, however, Druedahl et al. (2026) find, for a panel of 31 small open OECD economies, that a negative foreign demand shock \textit{lowers} consumption of both tradable and non-tradable goods, with little evidence that this transmission differs across exchange-rate regimes. They show that a model with household heterogeneity and empirically plausible marginal propensities to consume can match this, through a strong labour-income channel.
+
+This has implications for how the results should be interpreted. The incomplete-markets structure adopted here does not remove the limitation, since the model remains representative-agent within each block. The short-run consumption responses in S2 and S3, and with them the expansion of the non-tradable sector, should therefore be seen as an upper bound on the stimulus that Denmark receives through the imported monetary easing. The extent to which the ECB's response mitigates the contraction relative to S1 is thus likely overstated. Whether the ranking of the scenarios would survive in a heterogeneous-agent framework is outside the scope of this thesis. [Own interpretation: since Druedahl et al. (2026) find that monetary policy remains effective in counteracting foreign demand shocks in their heterogeneous-agent model, the direction of the effect of the anchor's easing may be more robust than its magnitude and its composition across consumption and output.]
