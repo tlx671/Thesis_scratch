@@ -71,22 +71,26 @@
 \lhead{}
 \rhead{}
 \lfoot{}
-\cfoot{Page \thepage \hspace{1pt} of \pageref{LastPage}}
+%\cfoot{Page \thepage \hspace{1pt} of \pageref{LastPage}}
+\cfoot{\thepage}   
 
 % Dokumentet begynder herfra
 \begin{document}
-% Forside
+% Forside (titlepage giver automatisk ingen sidetal)
 \begin{titlepage}
 \input{Forside tekst}
 \end{titlepage}
-\pagebreak
 
+% Abstract og indholdsfortegnelse: i, ii, ...
+\pagenumbering{roman}
 \input{1. Abstract}
 \newpage
 
 \tableofcontents
 \newpage
 
+
+\pagenumbering{arabic}
 \input{2. Introduction}
 \newpage
 
