@@ -626,18 +626,36 @@ S_t^{D,R}=\frac{\mathcal{E}_t^{D,E}\mathcal{E}_t^{E,R}}{P_{H,t}^D}
 \]
 which is \eqref{eq:tot_triangle}. Dividing \eqref{eq:import_index_D} by $P_{H,t}^D$ gives
 \[
-S_t^D=\left[\omega_E^D\left(S_t^{D,E}\right)^{1-\vartheta}+\omega_R^D\left(S_t^{D,R}\right)^{1-\vartheta}\right]^{\frac{1}{1-\vartheta}}.
+S_t^D=\frac{P^D_{F,t}}{P^D_{H,t}}=\left[\omega_E^D\left(\frac{P^D_{E,t}}{P^D_{H,t}}\right)^{1-\vartheta}+\omega_R^D\left(\frac{P^D_{R,t}}{P^D_{H,t}}\right)^{1-\vartheta}\right]^{\frac{1}{1-\vartheta}}
+=\left[\omega_E^D\left(S_t^{D,E}\right)^{1-\vartheta}+\omega_R^D\left(S_t^{D,R}\right)^{1-\vartheta}\right]^{\frac{1}{1-\vartheta}}.
 \]
-Substituting \eqref{eq:tot_triangle} and factoring out $S_t^{D,E}$ yields \eqref{eq:effective_tot_denmark}. Taking logs,
+Substituting \eqref{eq:tot_triangle} $\left((S_t^{D,R})^{1-\vartheta}=(S_t^{D,E})^{1-\vartheta}*(S_t^{E,R})^{1-\vartheta}\right)$ 
+and factoring out $S_t^{D,E}$ yields \eqref{eq:effective_tot_denmark}. Taking logs,
 \[
 \log S_t^D=\log S_t^{D,E}+\frac{1}{1-\vartheta}\log\!\left[\omega_E^D+\omega_R^D\left(S_t^{E,R}\right)^{1-\vartheta}\right].
 \]
-The first term is exact. Since $\omega_E^D+\omega_R^D=1$, the second term is zero at $S_t^{E,R}=1$, and its derivative with respect to $s_t^{E,R}=\log S_t^{E,R}$ at that point equals $\omega_R^D$, the steady-state share of Danish imports from R. A first-order approximation around $S^{D,E}=S^{E,R}=1$ therefore gives
+The first term equals $s_t^{D,E}$ and requires no approximation. The second term is a
+nonlinear function of $s_t^{E,R}\equiv\log S_t^{E,R}$. Writing $S_t^{E,R}=e^{s_t^{E,R}}$,
+it can be expressed as
+\[
+f\!\left(s_t^{E,R}\right)\equiv\frac{1}{1-\vartheta}
+\log\!\left[\omega_E^D+\omega_R^D\,e^{(1-\vartheta)s_t^{E,R}}\right],
+\]
+which I approximate to first order around the steady state, $s^{E,R}=0$:
+$f\!\left(s_t^{E,R}\right)\approx f(0)+f'(0)\,s_t^{E,R}$. Since $\omega_E^D+\omega_R^D=1$,
+$f(0)=0$. Differentiating,
+\[
+f'(s)=\frac{\omega_R^D\,e^{(1-\vartheta)s}}{\omega_E^D+\omega_R^D\,e^{(1-\vartheta)s}},
+\qquad\text{so}\qquad f'(0)=\omega_R^D .
+\]
+Hence, to first order,
 \begin{equation}
     s_t^D=s_t^{D,E}+\omega_R^D\,s_t^{E,R}.
     \label{eq:effective_tot_linear}
 \end{equation}
-Unlike \eqref{eq:tot_triangle}, this relation is exact only when $\vartheta=1$, as for the corresponding aggregation in \citet{GaliMonacelli2005}.
+The coefficient on $s_t^{E,R}$ is the steady-state share of imports from R in Danish
+imports: a one per cent rise in the price of goods from R relative to euro-area goods
+raises the Danish import price index, and hence $S_t^D$, by $\omega_R^D$ per cent.
 
 \subsection{Price-index ratios and real exchange rates}
 The tradable bundle is a CES aggregate of home and imported tradables with import share $\alpha^j$ and elasticity $\eta$, so that
@@ -661,7 +679,7 @@ For the real exchange rates, multiply and divide by producer prices:
 \end{equation*}
 which is \eqref{eq:real_exchange_rate}. All terms on the right-hand sides are stationary.
 
-\subsection{First-order relations used for interpretation}
+\subsection{First-order relations used for interpretation} \label{first_order}
 Log-linearising \eqref{eq:PT_ratio}--\eqref{eq:CPI_ratio} around unit relative prices gives
 \begin{equation*}
     p_{T,t}^j - p_{H,t}^j = \alpha^j s_t^j,
@@ -692,6 +710,67 @@ which are the relative-price terms in the real marginal costs in \eqref{eq:4.5}.
     - \Big(\alpha^D s_t^D + \big(1-\gamma^D\big) z_t^D\Big).
 \end{align*}
 With $\gamma^E = 1$, the first expression reduces to $q_t = (1-\alpha)s_t$ in \citet{GaliMonacelli2005}. Under the peg, $\Delta q_t^{D,E} = \pi_t^E - \pi_t^D$.
+
+% =====================================================================
+% Appendix: Export demand  (DRAFT for review and revision)
+% Assumed labels (check against main text):
+%   eq:PCP -> (2.11), eq:PT_ratio -> (2.20), app:relprices -> Appendix C
+% =====================================================================
+
+\section{Export demand}\label{app:export}
+
+This appendix derives the first-order export demand schedules in
+Section~2.6. Lower-case letters denote log deviations from the steady
+state with zero tariffs and unit relative prices, as in
+Appendix~\ref{app:relprices}.
+
+\subsection{Demand from R}
+
+By~\eqref{eq:PCP} and $P^R_t=1$, the ex-tariff relative price of $j$'s
+good in R is $P^j_{H,t}/(\mathcal{E}^{j,R}_tP^R_t)=1/S^{j,R}_t$, which
+gives the second line of~\eqref{eq:Xdemand}. Taking logs,
+\[
+\log X^{j,R}_t=\log\Gamma^{j,R}+\eta\log S^{j,R}_t
++\log\!\bigl[\zeta^j e^{-\eta\hat\tau_t}+1-\zeta^j\bigr],
+\]
+using $(1+\tau_t)^{-\eta}=e^{-\eta\hat\tau_t}$. Only the last term is
+nonlinear. It equals zero at $\hat\tau_t=0$, and its derivative there is
+$-\eta\zeta^j$. To first order, therefore,
+\[
+x^{j,R}_t=\eta\,s^{j,R}_t-\eta\,\zeta^j\hat\tau_t,
+\]
+which is~\eqref{eq:export_demand_U_linear}. Intuitively, the tariff
+lowers US demand by $\eta\hat\tau_t$ per cent, and the United States
+accounts for the share $\zeta^j$ of R demand. For Denmark,
+\eqref{eq:tot_triangle} implies $s^{D,R}_t=s^{D,E}_t+s^{E,R}_t$ exactly.
+
+\subsection{Euro-area demand for Danish goods}
+
+Taking logs of~\eqref{eq:XDE} and subtracting the steady state gives
+\[
+x^{D,E}_t=-\eta\bigl(p^D_{H,t}-e^{D,E}_t-p^E_{T,t}\bigr)+c^E_{T,t}.
+\]
+Adding and subtracting $p^E_{H,t}$ inside the bracket splits the
+relative price into two parts:
+\[
+p^D_{H,t}-e^{D,E}_t-p^E_{T,t}
+=-\underbrace{\bigl(e^{D,E}_t+p^E_{H,t}-p^D_{H,t}\bigr)}_{s^{D,E}_t}
+-\bigl(p^E_{T,t}-p^E_{H,t}\bigr).
+\]
+The first part is the bilateral terms of trade. The second is the price
+of the euro-area tradable bundle relative to euro-area produced
+tradables, which to first order equals $\alpha^E s^{E,R}_t$
+(Appendix~\ref{app:relprices}). Substituting,
+\[
+x^{D,E}_t=\eta\bigl(s^{D,E}_t+\alpha^E s^{E,R}_t\bigr)+c^E_{T,t}.
+\]
+The term $\alpha^E s^{E,R}_t$ arises because the euro-area tradable
+bundle contains imports from R. A weaker euro against the dollar raises
+the price of that bundle relative to Danish goods, so Danish goods
+become relatively cheaper in the euro area even at a fixed krone--euro
+rate.
+
+
 % ---------------------------------------------------------------------
 \section{Net foreign assets}\label{app:nfa}
 
@@ -749,6 +828,36 @@ b_t=(1+i^a_{t-1})
 +\frac{P_{H,t}}{P_t}(X_t-S_tC_{F,t})
 -\Psi(b_t-\bar b).
 \]
+
+\subsection{First-order approximation}\label{app:nfa_linear}
+I approximate \eqref{eq:nfa} around the steady state with $\bar b=0$, zero inflation,
+$1+\bar\imath^a=\beta^{-1}$, unit relative prices and balanced trade,
+$\bar X=\bar C_F=\alpha\gamma$.  Because $\bar b=0$, net foreign assets are measured in
+deviations in levels, $\hat b_t\equiv b_t-\bar b=b_t$, which with $\bar C=1$ is the position
+in per cent of steady-state consumption. The three terms on the right-hand side of
+\eqref{eq:nfa} are approximated in turn.
+
+\emph{Gross return.} Since $\bar b=0$, deviations of $i^a_{t-1}$ and of
+$\Pi^{\mathcal E}_t/\Pi_t$ from steady state multiply $\bar b=0$ and drop out to first order.
+Only $\beta^{-1}\hat b_{t-1}$ remains. Interest-rate and valuation effects on the existing
+position are thus of second order around a zero NFA position.
+
+\emph{Trade balance.} At steady state $P_{H,t}/P_t=1$ and $\bar X-\bar S\bar C_F=0$. The
+deviation of $P_{H,t}/P_t$ therefore multiplies a zero trade balance and drops out, and
+\[
+\frac{P_{H,t}}{P_t}\left(X_t-S_tC_{F,t}\right)\approx
+\bar X x_t-\bar S\bar C_F\left(s_t+c_{F,t}\right)=\alpha\gamma\left(x_t-c_{F,t}-s_t\right).
+\]
+
+\emph{Adjustment cost.} Since $\Psi(0)=\Psi'(0)=0$,
+$\Psi(b_t-\bar b)\approx\Psi(0)+\Psi'(0)\hat b_t=0$. The cost is of second order and
+disappears from the law of motion. The premium elasticity $\psi_b=\Psi''(0)$ still enters
+the model through the interest parity condition.
+
+Combining the three terms gives \eqref{eq:nfalinear}.
+
+
+
 
 % ============================================================
 % DRAFT appendix section -- for review and revision.
@@ -986,7 +1095,31 @@ The recursive block and \eqref{eq:app_nkpc} are therefore equivalent to first
 order. The Calvo parameter enters only through the slope $\lambda_s$, so that a
 higher $\theta_s$ implies a flatter Phillips curve in sector $s$.
 
-\section{Tightening bias}\label{app:tightening bias}
+\subsection{Sectoral real marginal costs and aggregate employment}
+\label{app:mc}
+Write real marginal cost \eqref{eq:mc} as the product of the consumption real wage and the
+CPI relative to the sector's producer price,
+\[
+MC^r_{s,t}=\frac{W_t}{P_t}\cdot\frac{P_t}{P_{s,t}}\cdot\frac{1}{A_{s,t}} .
+\]
+Using the labour-supply condition \eqref{eq:euler}, $W_t/P_t=C_t^{\sigma}N_t^{\varphi}$,
+and taking log deviations,
+\[
+mc_{s,t}=\sigma c_t+\varphi n_t-(p_{s,t}-p_t)-a_{s,t}.
+\]
+By Appendix \eqref{first_order} $p_{H,t}-p_t=-\alpha s_t-(1-\gamma)z_t$ and
+$p_{N,t}-p_t=\gamma z_t$. Substituting gives the marginal costs in \eqref{eq:pc}.
+
+Up to price dispersion, which is of second order, aggregate employment is
+$N_t=Y_{H,t}/A_{H,t}+Y_{N,t}/A_{N,t}$. In steady state, $\bar A_H=\bar A_N$ and
+$\bar Y_H=\gamma$, $\bar Y_N=1-\gamma$, so the employment shares are $\gamma$ and $1-\gamma$.
+Log-linearising,
+\[
+n_t=\gamma\,(y_{H,t}-a_{H,t})+(1-\gamma)\,(y_{N,t}-a_{N,t}).
+\]
+
+
+\section{Euro area responses}\label{app:EA_responses}
 
 \begin{figure}[H]
 \centering
@@ -996,6 +1129,10 @@ higher $\theta_s$ implies a flatter Phillips curve in sector $s$.
 
   \parbox{\textwidth}{
     \scriptsize
-    \textit{Note:The figure shows impulse responses to a temporary US export tariff shock $\tau=0,1$ under a strict Danish peg to the euro. S1: EA tariff exposure set to zero $(\zeta^E =0)$. S2: EA exposed $(\zeta^E =\zeta^D)$ with Danish and EA structural parameters otherwise identical. S3: calibrated asymmetries switched on $(\zeta ^D >\zeta^E, \alpha^D >\alpha^E, \theta_N^D<\theta_N^E)$}
+    \textit{Note:} The figure shows euro-area impulse responses to a temporary US export tariff shock, $\tau = 0.1$, with euro-area tariff exposure $\zeta^E = 0.16$. The euro-area block is independent of Denmark, so the responses are identical in S2 and S3 and under all Danish monetary regimes. Left panel: EA HICP and PPI inflation, in annualised percentage points; the gap between the two reflects the effect of higher import prices. 
   }
   \end{figure}
+
+Figure 6 shows the euro-area responses to the tariff shock in S2 and S3. The tariff lowers demand for euro-area tradables, so EA producer-price (PPI) inflation falls on impact. At the same time, the euro depreciates against the dollar, which raises the euro price of imports from R. HICP inflation is affected by both forces, since the HICP contains domestically produced goods as well as imports, whereas the PPI contains only domestically produced goods. The gap between the two lines in the left panel therefore measures the effect of higher import prices. This effect pulls HICP inflation up relative to PPI inflation, so that HICP inflation falls by only roughly half as much on impact. It is, however, not strong enough to reverse the sign: HICP inflation still falls, and the ECB cuts its rate.
+
+This is a mild form of the tightening bias of CPI targeting identified by \citet{Monacelli2025}. In his model, the import-price effect dominates, CPI inflation rises on impact and the central bank tightens. Here, the ECB still eases, but by less than it would under a producer-price target, and thereby leans against part of the depreciation. The same mechanism explains the difference between the Danish CPI and PPI rules in Section~6.3. As under the Danish Taylor rules, the euro's depreciation is short-lived, and the euro ends up stronger against the dollar than before the shock, since the nominal exchange rate is not anchored under inflation targeting.

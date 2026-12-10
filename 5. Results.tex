@@ -1,121 +1,116 @@
 \section{Results}
-
-
-This section presents the results from simulating the calibrated model. The analysis begins by examining how a temporary US export tariff transmits to Denmark under its current monetary regime, a strict peg to the euro, in three scenarios that differ in the extent to which the anchor economy is itself exposed to the shock. Throughout, the euro area (EA) is the monetary anchor, while the tariff originates in the rest of the world (R), which contains the United States. This separation between the anchor and the source of the shock is the central feature of the analysis: it allows the cost of the peg to depend on how the anchor is affected by, and responds to, the same shock that hits Denmark.  \\
+The analysis begins by examining how a temporary US export tariff transmits to Denmark under its current monetary regime, a strict peg to the euro, in three scenarios that differ in the extent to which the anchor economy is itself exposed to the tariff shock. The euro area (EA) is the monetary anchor, while the tariff originates in the rest of the world (R), which contains the United States. This separation between the anchor and the source of the shock is the central feature of the analysis. It allows the cost of the peg to depend on how the anchor is affected by, and responds to the same shock that hits Denmark.  \\
 
 In all three scenarios Denmark maintains a strict peg without a fluctuation band, while the ECB sets its policy rate according to a Taylor rule targeting euro-area CPI inflation (HICP). Under the peg, the Danish policy rate tracks the ECB rate, adjusted for the risk premium on Danish net foreign assets. The euro-area parameters are held fixed across scenarios, except for its tariff exposure, which is set to zero in S1. The scenarios therefore differ only in whether the anchor is exposed to the shock and in whether Denmark's structural parameters are set equal to, or deviate from, those of the euro area.\\
 
 
-\textbf{\textit{Scenario S1 (classic peg).}} The EA tariff exposure is set to zero, $\zeta^E =0$. Because the EA trades only with R, and R is unaffected by the tariff, the EA remains at its steady state and the ECB rate is constant. Denmark is therefore pegged to an anchor that is not hit by the shock. The Danish policy rate moves only through the net-foreign-asset premium, and the nominal exchange rate cannot absorb the shock. This scenario corresponds to the standard case of a peg to an unaffected anchor. \\
+\textbf{\textit{Scenario S1 (classic peg).}} The EA tariff exposure is set to zero, $\zeta^E =0$. Because the EA trades only with R and is unaffected by the tariff, the EA remains at its steady state and the ECB do not react, so the policy rate is constant. Denmark is therefore pegged to an anchor that is not hit by the shock. The Danish policy rate moves only through the net-foreign-asset premium, and the nominal exchange rate cannot absorb the shock. This scenario corresponds to the standard case of a peg to an unaffected anchor. \\
 
 
-\textbf{\textit{Scenario S2 (symmetric exposure).} }The EA is exposed to the tariff, $\zeta^E > 0$, and is otherwise structurally identical to Denmark, which means the same exposure, $\zeta^E = \zeta^D$, same openness and Calvo parameters. The only remaining difference is the trade structure: the EA trades exclusively with R, whereas Denmark trades with both R and the EA. Since the exposure parameter is common $(\zeta^E = \zeta^D)$ the same share of each economy's exports to R is directly subject to the tariff. Denmark is, however, also exposed through an indirect channel that is absent for the EA: as euro-area tradable consumption falls in response to the shock, so does EA demand for Danish goods. In addition, Denmark imports the ECB's policy response through the peg. Comparing S2 with S1 therefore isolates the effect of having an anchor that is itself hit by, and responds to, the same shock. \\
+\textbf{\textit{Scenario S2 (symmetric exposure).} }The EA is exposed to the tariff, $\zeta^E > 0$, and Denmark's structural parameters are set equal to those of the EA. The same tariff exposure ($\zeta^E = \zeta^D$), same openness ($\alpha^E=\alpha^D$) and Calvo parameters ($\theta^E_N=\theta^D_N$). Denmark's parameters are the same as in S1, so S1 and S2 differ only in whether the anchor is exposed. The only remaining difference is the trade structure. EA trades exclusively with R, whereas Denmark trades with both R and the EA. Since the exposure parameter is common $(\zeta^E = \zeta^D)$, the same share of each economy's exports to R is directly subject to the tariff. Denmark is, however, also exposed through an indirect channel that EA is not. As euro-area tradable consumption falls in response to the shock, so does EA demand for Danish goods. In addition, Denmark adopts the ECB's policy response through the peg. Comparing S2 with S1 therefore isolates the effect of having an anchor that is itself hit by, and responds to, the same shock. \\
 
 
-\textbf{\textit{Scenario S3 (calibrated asymmetry).}} All calibrated structural differences between Denmark and the EA are switched on. Denmark has a higher tariff exposure than the EA $(\zeta^D > \zeta^E)$, reflecting a larger US share of its exports to R. Denmark is also more open, with a larger import share in the tradable bundle $(\alpha\_D > \alpha\_E)$. Note that $alpha\_D$ includes imports from the EA, whereas $\alpha\_E$ covers only extra-EA imports. In addition, Danish non-tradable prices are less sticky than euro-area non-tradable prices $\theta_N^D < \theta_N^E$, while tradable price stickiness $\theta_T$ is common to both.  The T/N composition of consumption and value added is approximately the same in Danish and euro-area data, so it does not contribute to the asymmetry in the baseline. Its role is examined in a robustness exercise in Section [X]. \\ 
+\textbf{\textit{Scenario S3 (calibrated asymmetry).}} All calibrated structural differences between Denmark and the EA are included. Denmark has a higher tariff exposure than the EA $(\zeta^D > \zeta^E)$. Denmark is also more open, with a larger import share in the tradable bundle $(\alpha^D > \alpha^E)$.  In addition, Danish non-tradable prices are less sticky than euro-area non-tradable prices ($\theta_N^D < \theta_N^E$), while tradable price stickiness ($\theta_T$) is common to both.  The T/N composition of consumption is approximately the same in Danish and euro-area data, so it does not contribute to the asymmetry in the baseline. Its role is examined in a robustness exercise in Section \ref{sec:com_robustness}. \\ 
 
-\subsection{The Role of asymmetric exposure}
-Comparing the three scenarios shows whether, and through which channels, Denmark's tie to the euro area matters for how the tariff shock transmits. S1 to S2 isolates the effect of the anchor's own exposure and policy response, and S2 to S3 adds the effect of differences in exposure and nominal rigidity. This comparison motivates the subsequent analysis, in which the peg is compared with counterfactual Danish regimes based on PPI and CPI Taylor rules.
+\subsection{The Role of asymmetric exposure} \label{sec:asymmetric_exposure}
+Comparing the three scenarios shows whether, and through which channels, Denmark's tie to the euro area matters for how the tariff shock transmits. S1 to S2 isolates the effect of the anchor's own exposure and policy response, and S2 to S3 adds the effect of differences in exposure, openness and nominal price rigidity. This comparison motivates the subsequent analysis, in which the peg is compared with counterfactual Danish regimes based on PPI and CPI Taylor rules.
 
 
 \begin{figure}[H]
 \centering
 \caption{}
-\includegraphics[width=16cm]{compare_scenarios_PEG.png}
+    \makebox[\textwidth][c]{%
+\includegraphics[width=18cm]{compare_scenarios_PEG.png}
 \label{fig:peg_scenarios}
+}
 
 \vspace{-0.8cm}
   \parbox{\textwidth}{
     \scriptsize
-    \textit{Note:The figure shows impulse responses to a temporary US export tariff shock $\tau=0,1$ under a strict Danish peg to the euro. S1: EA tariff exposure set to zero $(\zeta^E =0)$. S2: EA exposed $(\zeta^E =\zeta^D)$ with Danish and EA structural parameters otherwise identical. S3: calibrated asymmetries switched on $(\zeta ^D >\zeta^E, \alpha^D >\alpha^E, \theta_N^D<\theta_N^E)$}
+    \textit{Note:The figure shows impulse responses to a temporary US export tariff shock $\tau=0.1$ under a strict Danish peg to the euro. S1: EA tariff exposure set to zero $(\zeta^E =0)$. S2: EA exposed $(\zeta^E =\zeta^D)$ with Danish and EA structural parameters otherwise identical. S3: calibrated asymmetries switched on $(\zeta ^D >\zeta^E, \alpha^D >\alpha^E, \theta_N^D<\theta_N^E)$}
   }
   \end{figure}
 
 Figure \ref{fig:peg_scenarios} shows impulse responses to the tariff shock under Denmark's current regime, a strict peg to the euro, in the three scenarios.  \\
-%The krone/euro rate is constant in all three scenarios, which confirms that the peg holds throughout. All adjustment of Denmark's real exchange rate vs the euro area must therefore occur through relative prices. 
 
-\textit{\textbf{S1: peg to an unaffected anchor.}} When the euro area is not exposed to the tariff, both the ECB rate and EA inflation are unchanged. Since the premium elasticity is small, the Danish policy rate is also essentially constant. The fall in R demand for Danish tradables must therefore be absorbed without any movement in either the nominal exchange rate or the policy rate. Instead, the adjustment must occur through sticky domestic prices and, as a consequence, through output.
-To regain competitiveness, Denmark therefore needs a real depreciation, and with the nominal exchange rate fixed, this can only come about through a fall in Danish prices relative to foreign prices. Since neither euro-area prices nor the euro/dollar rate move in this scenario, the real exchange rate depreciates by the same amount against the EA and against R. Danish prices respond quickly: both PPI and CPI inflation fall markedly on impact, but return to steady state within around five quarters. This disinflation has a contractionary side effect. Because the nominal interest rate stays fixed while expected inflation falls, the real interest rate rises, which lowers consumption on impact. The output contraction is concentrated in the tradable sector, which is directly hit by the lower export demand. Here output falls sharply and recovers only gradually. Non-tradable output falls by much less, since this sector is affected only indirectly through weaker domestic demand. Taken together, S1 illustrates the standard mechanism by which a peg to an unaffected anchor amplifies an external demand shock: neither the exchange rate nor monetary policy can respond, so the full burden of adjustment falls on domestic prices and output. \\
+\textit{\textbf{S1: peg to an unaffected anchor.}} When the euro area is not exposed to the tariff, both the ECB rate and EA inflation remain unchanged. Since the NFA premium is small, the Danish nominal interest rate stays close to its steady-state level. The fall in R demand for Danish tradables must therefore be absorbed without any movement in either the nominal exchange rate or the policy rate. Instead, the adjustment must occur through sticky domestic prices and, as a consequence, through output.
 
-\textit{\textbf{S2: exposed anchor.}} When the euro area is also hit by the tariff, the euro depreciates against the dollar, which raises the relative price of EA imports. On impact, this pushes EA HICP inflation up, even though inflation in domestically produced goods falls (PPI). The initial price pressure in the euro area thus stems from import prices, not from domestic prices. Because the ECB targets HICP inflation, it responds by tightening briefly on impact. This mirrors the ``tightening bias'' of CPI targeting under export tariffs identified by \citet{Monacelli2025}, although his result is derived under complete markets and strict targeting. The effect is short-lived. The depreciation of the euro peaks almost immediately and then unwinds, so the upward pressure from import prices fades, while domestic producer prices continue to fall. From the second quarter onwards, HICP inflation therefore turns negative and largely follows domestic price developments, and the ECB lowers its policy rate. The underlying euro-area responses are shown in Figure~\ref{fig:app_EA_tightening_bias}
- in the appendix.
-Through the peg, the Danish policy rate follows the ECB rate almost one for one. Denmark thus imports both the brief initial tightening and the subsequent easing, and the krone depreciates against R together with the euro. As a result, Denmark's real depreciation vs R is considerably larger than in S1, whereas its real exchange rate vs the EA hardly moves, since both economies are hit in much the same way. Because much of the adjustment vs R now occurs through the nominal exchange rate, Danish inflation falls much less on impact than in S1. The decline is, however, more persistent, which mirrors the gradual disinflation in the euro area. The output contraction is a lot smaller than in S1. The difference arises in both sectors: tradable output falls less, and non-tradable output rises temporarily,because the ECB's rate cut, which Denmark follows through the peg, lowers the real interest rate. This makes saving less attractive, so households bring consumption forward, which raises demand for domestically produced goods. Consumption accordingly rises in the short run, before it gradually falls below steady state. The indirect channel through lower EA demand for Danish goods is present, but in the short run it is dominated by the anchor's monetary and exchange-rate response. In this scenario, the anchor's exposure thus reduces the cost of the peg: because the shock is largely symmetric, the ECB's response points in the same direction as Denmark's own stabilisation needs. \\
+To regain competitiveness, Denmark needs a real depreciation, and with the nominal exchange rate fixed, this can only come through a fall in Danish prices relative to foreign prices. Since neither euro-area prices nor the euro/dollar rate move in this scenario, the real exchange rate depreciates by the same amount against the EA and against R. Danish prices respond quickly: both PPI and CPI inflation fall on impact, return to steady state within around three quarters and turn slightly positive thereafter.
 
+The output contraction is concentrated in the tradable sector, which is directly hit by the lower export demand. Here output falls sharply on impact and recovers within about five quarters. Non-tradable output moves much less, since this sector is affected only indirectly through domestic demand, and it broadly follows consumption. Consumption rises slightly in the first quarters and then declines persistently below steady state. This persistence reflects the decline in net foreign assets, which recover only slowly.
+Taken together, S1 illustrates the standard mechanism by which a peg to an unaffected anchor amplifies an external demand shock: neither the exchange rate nor monetary policy can respond, so the full burden of adjustment falls on domestic prices and output.\\
 
-\textit{\textbf{S3: calibrated asymmetry.}} Once the calibrated asymmetries are introduced, the picture changes considerably. The stabilising effect of the ECB's response in S2 largely disappears, and Denmark ends up with the deepest contraction of all three scenarios. Since the euro-area parameters are unchanged, the euro area responds exactly as in S2, and the ECB eases by the same amount. All differences between S2 and S3 therefore stem from the Danish side: a higher tariff exposure $(\zeta^D > \zeta^E)$, greater openness $(\alpha_D > \alpha_E)$ and more flexible non-tradable prices $(\theta_N^D < \theta_N^E)$.
+\textit{\textbf{S2: exposed anchor.}} When the euro area is also hit by the tariff, the fall in US demand for euro-area tradables lowers EA producer prices, and the euro depreciates against the dollar, which raises the price of EA imports. In this calibration, the import-price effect is too weak to offset the domestic disinflation, so EA HICP inflation falls already on impact. The ECB therefore cuts its policy rate immediately and the rate returns to steady state after around ten quarters. Unlike under the strict CPI targeting studied by \citet{Monacelli2025}, the HICP-based Taylor rule thus does not produce a tightening on impact here. The underlying euro-area responses are shown in Appendix~\ref{app:EA_responses}. \\ 
+Through the peg, the Danish policy rate follows the ECB rate almost one for one. Denmark thus adopts the ECB's easing, and the krone depreciates against R together with the euro. As a result, Denmark's real depreciation against R is considerably larger than in S1, whereas its real exchange rate against the EA hardly moves, since both economies are hit in much the same way. Because much of the adjustment against R now occurs through the nominal exchange rate, Danish inflation falls less on impact than in S1. The decline is, however, more persistent, which mirrors the gradual disinflation in the euro area. The output contraction is considerably smaller than in S1. The difference arises in both sectors: tradable output falls less, and non-tradable output rises temporarily, because the ECB's rate cut, which Denmark follows through the peg, lowers the real interest rate. This makes saving less attractive, so households bring consumption forward, which raises demand for domestically produced goods. Consumption accordingly rises in the short run, before it falls below steady state after around four quarters and stays there, as the trade deficit during tariff period is financed by drawing down net foreign assets, which recover only slowly. The indirect channel through lower EA demand for Danish goods is present, but in the short run it is dominated by the anchor's monetary and exchange-rate response. In this scenario, the anchor's exposure thus reduces the cost of the peg: because the shock is largely symmetric, the ECB's response points in the same direction as Denmark's own stabilisation needs. \\
 
-The key point is that the ECB sets its policy for the euro area, not for Denmark. In S2, this did not matter, because the two economies were hit in much the same way, so the easing that suited the euro area also suited Denmark. In S3, Denmark is hit harder than its anchor, and the same easing is no longer sufficient. The part of the shock that the ECB does not offset must be absorbed in Denmark. With the krone fixed to the euro, the only way to do so is through lower Danish prices. Denmark therefore once again needs a real depreciation against the euro area, nearly as large as in S1, where the anchor did not respond at all. Accordingly, the fall in PPI inflation is the largest across the three scenarios.
+\textit{\textbf{S3: calibrated asymmetry.}} Once the calibrated asymmetries are introduced, the picture changes. The stabilising effect of the ECB's response in S2 largely disappears, and Denmark ends up with the deepest output contraction of all three scenarios. Since the euro-area parameters are unchanged, the euro area responds exactly as in S2, and the ECB eases by the same amount. All differences between S2 and S3 therefore stem from the Danish side: a higher tariff exposure $(\zeta^D > \zeta^E)$, greater openness $(\alpha^D > \alpha^E)$ and more flexible non-tradable prices $(\theta_N^D < \theta_N^E)$.
 
-The consequences for activity are substantial. The fall in GDP is the largest of the three scenarios. This is driven by the tradable sector, where output falls roughly twice as much as in S1. As in S2, the imported easing temporarily lifts consumption and non-tradable output, but both of them return below steady state quickly (5-10 quarters), and further than in either of the other scenarios, reflecting the larger loss of income from a more exposed export sector.
+The key point is that the ECB sets its policy for the euro area, not for Denmark. In S2, this did not matter, because the two economies were hit in much the same way, so the easing that suited the euro area also suited Denmark. In S3, Denmark is hit harder than its anchor, and the same easing is no longer sufficient. The part of the shock that the ECB does not offset must be absorbed in Denmark. With the krone fixed to the euro, the only way to do so is through lower Danish prices. Denmark therefore once again needs a real depreciation against the euro area, close to the one in S1, where the anchor did not respond at all. Accordingly, the fall in PPI inflation is the largest across the three scenarios.
+
+The fall in GDP is the largest of the three scenarios. This is driven by the tradable sector, where output falls roughly twice as much as in S1. As in S2, the imported easing temporarily lifts consumption and non-tradable output, but both fall below steady state after around five quarters, and further than in either of the other scenarios, reflecting the larger loss of income from a more exposed export sector. \\
 
 S3 thus shows that the cost of the peg is not determined by whether the anchor is hit by the shock, but by how differently it is hit. A shared monetary policy stabilises Denmark when the shock is symmetric, but once Denmark is more exposed than its anchor, the burden of adjustment shifts back onto domestic prices and output.
-Taken together, the three scenarios produce a clear ranking: the output contraction is largest in S3, followed by S1 and S2. Beyond the role of asymmetric exposure, two further patterns hold across all scenarios. First, the contraction is concentrated in the tradable sector, which is directly hit by the lower export demand, whereas the non-tradable sector is hit far less, and even picks up for a while when the ECB cuts rates. Second, the short-run stimulus from the imported easing is followed by a persistent decline in consumption, which is most pronounced in S3. The short-run rise in consumption is a well-known feature of representative-agent models and is discussed further in Section~\ref{sec:consumption}. The results so far show that Denmark's tie to the euro area matters, and that its cost depends on the degree of asymmetry. A natural question is therefore how Denmark would have fared under an independent monetary policy. Section~\ref{sec:regimes} addresses this by comparing the peg with counterfactual Danish regimes based on PPI and CPI Taylor rules under the calibrated asymmetry.
+Taken together, the three scenarios produce a clear ranking: the output contraction is largest in S3, followed by S1 and S2. Beyond the role of asymmetric exposure, two further patterns hold across all scenarios. First, the contraction is concentrated in the tradable sector, which is directly hit by the lower export demand, whereas the non-tradable sector is hit far less and even expands for a while when the ECB cuts rates. Second, any rise in consumption is short-lived. Consumption soon falls below its steady-state level and remains low for a long time, especially in S3. The short-run rise in consumption in S2 and S3 is a well-known feature of representative-agent models and is discussed further in Section~\ref{sec:consumption}. The results so far show that Denmark's tie to the euro area matters, and that its cost depends on the degree of asymmetry. A natural question is therefore how Denmark would have been affected under an independent monetary policy. Section~\ref{sec:asymmetric_monetary_policy} addresses this by comparing the peg with counterfactual Danish regimes based on PPI and CPI Taylor rules under the calibrated asymmetry.
 
 \subsection{Which asymmetries matter?}
-To understand what drives the larger contraction in S3, Figure~\ref{fig:assymmetri} introduces the Danish asymmetries one at a time, starting from the symmetric scenario S2. The T/N composition is omitted here, since it is identical in Danish and euro-area data; its role is examined in Section~\ref{sec:robustness}.
+To understand what drives the larger contraction in S3, Figure~\ref{fig:assymmetri} introduces the Danish asymmetries one at a time, starting from the symmetric scenario S2. The T/N composition is omitted here, since it is identical in Danish and euro-area data, its role is examined in Section~\ref{sec:robustness}.
 
-The decomposition shows that two asymmetries account for almost all of the difference between S2 and S3: the higher tariff exposure and the greater openness. Each of them roughly doubles the fall in Danish GDP on impact relative to S2, and the contraction in the tradable sector is considerably deeper in both cases. Combining all asymmetries yields a contraction close to the sum of the individual effects, so the asymmetries largely reinforce each other rather than offsetting one another. By contrast, the more flexible non-tradable prices play only a minor role, and the responses are almost similar to S2. This is not surprising, since the calibrated difference in non-tradable price stickiness between Denmark and the euro area is small.
+The decomposition shows that two asymmetries account for almost all of the difference between S2 and S3 are the higher tariff exposure and the greater openness. Of the two, openness matters most. It roughly doubles the fall in Danish GDP on impact relative to S2, whereas the higher exposure increases it by around one half. The contraction in the tradable sector is considerably deeper in both cases. Combining all asymmetries yields a contraction somewhat larger than the sum of the individual effects, so the asymmetries reinforce each other rather than offsetting one another. This is consistent with the direct exposure index $\Upsilon^j$ in Section~\ref{sec:dkblock}, in which openness and exposure enter multiplicatively. A given tariff exposure matters more when exports make up a larger share of the economy. The more flexible non-tradable prices play only a minor role, and the responses are almost identical to S2. This is not surprising, since the calibrated difference in non-tradable price stickiness between Denmark and the euro area is small.
 
-The two dominant asymmetries work through somewhat different channels. A higher exposure simply means that a larger share of Danish exports to R is subject to the tariff, so the direct hit to export demand is larger. This requires a stronger fall in Danish prices, which is reflected in a markedly larger drop in both PPI and CPI inflation on impact. Greater openness, on the other hand, implies that exports make up a larger share of Danish production, so that the same tariff affects a larger part of the economy. At the same time, a larger import share means that the depreciation of the krone against R passes through more strongly to consumer prices. This partly offsets the domestic disinflation and explains why CPI inflation initially falls by no more than in S2, even though producer prices fall considerably more. Openness also stands out in the medium run: it produces the largest and most persistent decline in consumption and non-tradable output among the individual asymmetries, consistent with a larger loss of purchasing power when a greater share of consumption consists of imported goods. It should be noted that the openness parameter is not fully comparable across the two economies, as $\alpha_D$ includes imports from the euro area, whereas $\alpha_E$ covers only extra-EA imports.
+The two dominant asymmetries work through slightly different channels. A higher exposure simply means that a larger share of Danish exports to R is subject to the tariff, so the direct hit to export demand is larger. This requires a stronger fall in Danish prices, which is reflected in a larger drop in both PPI and CPI inflation on impact. Greater openness, on the other hand, implies that exports make up a larger share of Danish production, so that the same tariff affects a larger part of the economy. At the same time, a larger import share means that the depreciation of the krone against R passes through more strongly to consumer prices. This partly offsets the domestic disinflation and explains why CPI inflation falls only slightly more than in S2 on impact, and less than under the higher exposure. The larger effect of openness partly reflects that the calibrated gap is proportionally larger for openness ($\alpha^D = 0.56$ against $\alpha^E = 0.32$) than for exposure ($\zeta^D = 0.21$ against $\zeta^E = 0.16$). Both $\alpha^D$ and $\alpha^E$ measure imports from outside the respective block, but Denmark's imports come from both the euro area and R, whereas the euro area imports only from R. Denmark's import share from R alone, $\alpha^D \omega_R^D \approx 0.30$, is close to the euro area's $\alpha^E = 0.32$. The openness asymmetry therefore mainly reflects Denmark's trade with the euro area rather than a greater exposure to import prices from R.
 
 Overall, the decomposition shows that the cost of the peg in S3 is driven by Denmark's trade structure, that is, how exposed and how open it is, rather than by differences in nominal rigidities.
 
 \begin{figure}[H]
 \centering
 \caption{}
-\includegraphics[width=16cm]{scenario3_PEG.png}
+    \makebox[\textwidth][c]{%
+\includegraphics[width=18cm]{scenario3_PEG.png}
 \label{fig:assymmetri}
-
-\vspace{-0.8cm}
+}
+\vspace{-0.3cm}
   \parbox{\textwidth}{
     \scriptsize
-    \textit{Note:Impulse responses to the tariff shock under a strict Danish peg to the euro. Each line introduces one Danish asymmetry at a time, starting from the symmetric scenario S2 (all Danish parameters equal to those of the euro area, $\zeta^D = \zeta^E = 0.15$). 3a: higher tariff exposure, $\zeta^D = 0.22$. 3b: greater openness, $\alpha_D = 0.56$ (EA: $\alpha_E = 0.324$). 3d: more flexible non-tradable prices, $\theta_N^D = 0.80$ (EA: $\theta_N^E = 0.84$). 3e: all asymmetries combined, corresponding to S3.}
+    \textit{Note:Impulse responses to the tariff shock under a strict Danish peg to the euro. Each line introduces one Danish asymmetry at a time, starting from the symmetric scenario S2 (all Danish parameters equal to those of the euro area, $\zeta^D = \zeta^E = 0.16$). 3a: higher tariff exposure, $\zeta^D = 0.21$. 3b: greater openness, $\alpha_D = 0.56$ (EA: $\alpha_E = 0.32$). 3d: more flexible non-tradable prices, $\theta_N^D = 0.80$ (EA: $\theta_N^E = 0.84$). 3e: all asymmetries combined, corresponding to S3.}
   }
   \end{figure}
 
-\subsection{Asymmetric anchors effect on monetary policy regimes}
-The results so far show that Denmark's tie to the euro area matters, and that its cost depends on the degree of asymmetry. A natural question is therefore how Denmark would have fared under an independent monetary policy.
-Figure~\ref{fig:monetary_policy_regimes} compares the peg with the two counterfactual Danish regimes, a CPI-based and a PPI-based Taylor rule, in the calibrated scenario S3. The euro area responds identically in all three cases, so the differences comes entirely from how Danish monetary policy reacts to the shock.
+\subsection{Asymmetric anchors effect on monetary policy regimes} \label{sec:asymmetric_monetary_policy}
+The results so far show that Denmark's tie to the euro area matters, and that its cost depends on the degree of asymmetry. A natural question is therefore how Denmark would have been affected under an independent monetary policy.
+Figure~\ref{fig:monetary_policy_regimes} compares the peg with the two counterfactual Danish regimes, a CPI-based and a PPI-based Taylor rule, in the calibrated scenario S3. The euro area responds identically in all three cases, so the differences come entirely from how Danish monetary policy reacts to the shock.
 
-The key difference between the regimes lies in the nominal exchange rate. Under the peg, the krone stays fixed against the euro, and the real depreciation that Denmark needs must, as discussed above, come about through falling domestic prices. Under the two Taylor rules, the Danish central bank is free to respond to the shock, and the krone depreciates immediately. 
-This delivers a large part of the required real depreciation on impact, against both the euro area and the rest of the world, without the need for a costly fall in domestic prices. Accordingly, the decline in PPI inflation on impact is markedly smaller under both Taylor rules than under the peg.
+The key difference between the regimes lies in the nominal exchange rate. Under the peg, the krone stays fixed against the euro, and the real depreciation that Denmark needs must, as discussed above, come through falling domestic prices. Under the two Taylor rules, the Danish central bank can respond to the shock. It lowers its policy rate by more than the ECB, and the krone depreciates on impact. This delivers a larger real depreciation on impact, against both the euro area and the rest of the world, without the need for an equally large fall in domestic prices. The nominal depreciation is, however, short-lived, the krone reverses within two to three quarters and ends up stronger against the euro than before the shock, since the nominal exchange rate is not anchored under inflation targeting.
 
+This translates into a smaller contraction on impact. The fall in GDP is largest under the peg, smaller under the CPI rule and smallest under the PPI rule. This is the same ranking as in \citet{Monacelli2025}. His result is, however, derived under complete markets, strict inflation targeting and a single sector, and the present results show that, in this calibration, the ranking carries over to a two-sector model with incomplete markets and simple Taylor rules. The benefit of a floating exchange rate shows up in both sectors: tradable output falls less, and the temporary expansion of the non-tradable sector is stronger. Because the depreciation is short-lived, Danish exports respond almost identically across the three regimes, so the gain does not come from stronger exports. It works instead through domestic demand: the larger rate cut lowers the real interest rate and raises consumption, which increases demand for both home tradables and non-tradables.
 
-This translates directly into a smaller contraction. On impact, the fall in GDP is largest under the peg, smaller under the CPI rule and smallest under the PPI rule. This is the same ranking as in \citet{Monacelli2025}. His result is, however, derived under complete markets, strict inflation targeting and a single sector, and the present results show that the ranking carries over to a two-sector model with incomplete markets and simple Taylor rules. The benefit of a floating exchange rate shows up in both sectors: tradable output falls less, and the temporary expansion of the non-tradable sector, driven by lower interest rates and higher consumption, is stronger.
- FOR STRAM PENGEPOLITIK UNDER PEG
-The difference between the two Taylor rules again reflects the tightening bias of CPI targeting. When the krone depreciates, import prices rise, and CPI inflation increases on impact. A central bank that targets CPI inflation therefore responds by raising the policy rate briefly, which limits the depreciation of the krone. central bank that targets PPI inflation does not respond to the rise in import prices, since these are not part of the PPI, and instead lowers its policy rate immediately and substantially. The krone then depreciates by considerably more, and the contraction in domestic prices and output milder. The price of this is a temporary spike in CPI inflation on impact, and a more persistent, albeit milder, period of low producer price inflation.
+The difference between the two Taylor rules reflects a milder form of the tightening bias of CPI targeting. When the krone depreciates, import prices rise, which dampens the fall in CPI inflation on impact. A central bank that targets CPI inflation therefore observes less disinflation and cuts its rate by considerably less than under the PPI rule, which limits the depreciation of the krone. Unlike under the strict CPI targeting studied by \citet{Monacelli2025}, the CPI rule thus does not raise the policy rate, but it leans against the depreciation relative to the PPI rule. The PPI rule ignores import prices, cuts the rate immediately and substantially, and allows a larger depreciation and a milder contraction in domestic prices and output. The price is a sharp fall in CPI inflation in the quarter after the shock, when the krone appreciates back and import prices fall, and a more persistent, though milder, period of low producer-price inflation.
 
-Finally, the regimes mainly differ in the short run. After around five quarters, the responses of output, consumption and the real exchange rates are almost identical across regimes, and the persistent decline in consumption and non-tradable output is the same under all three. Monetary policy thus affects how quickly and through which channels the economy adjusts to the shock, but not the final loss of income that the tariff imposes. The cost of the peg is therefore concentrated in the first quarters after the shock, when the absence of a nominal exchange-rate adjustment forces the burden of adjustment onto domestic prices and output.
-
-%HUMP i krone/euro CPI: Hvis den danske rente er højere end ECB-renten, skal kronen altså forventes at depriciere fra denne periode til næste. Investorerne skal kompenseres for den højere danske rente med et forventet valutatab.
-%{Periode 0:} under CPI-reglen hæver Danmark renten kortvarigt, fordi deprecieringen øger CPI-inflationen. Den danske rente bliver dermed højere end ECB-renten. Renteforhøjelsen dæmper kronens spring på impact, men UIP kræver samtidig, at kronen depreciere lidt mere fra periode 0 til periode 1. Det er hummet.  --> Danmark sænker renten kraftigt, og den danske rente kommer under ECB-renten. Nu forventes kronen at styrkes, og kurven falder. 
-
+Finally, the regimes mainly differ in the short run. After around five quarters, the responses of output, consumption and the real exchange rates are almost identical across regimes, and the persistent decline in consumption and tradable output is the same under all three. Monetary policy thus affects how quickly and through which channels the economy adjusts to the shock, but has little effect on the persistent loss that the tariff imposes. 
 
 \begin{figure}[H]
-\centering
-\caption{}
-\includegraphics[width=16cm]{S35_core.png}
-\label{fig:monetary_policy_regimes}
+    \centering
+    \caption{}
+    \label{fig:monetary_policy_regimes}
 
-\vspace{-0.8cm}
-  \parbox{\textwidth}{
-    \scriptsize
-    \textit{Note: \textit{Note:} Impulse responses to the tariff shock in scenario S3 (all calibrated asymmetries) under three Danish monetary regimes: a strict peg to the euro, a CPI-based Taylor rule and a PPI-based Taylor rule.}
-  }
-  \end{figure}
+    \makebox[\textwidth][c]{%
+        \includegraphics[width=18cm]{S35_core.png}
+    }
 
+    \vspace{-0.8cm}
+    \parbox{\textwidth}{
+        \scriptsize
+        \textit{Note: Impulse responses to the tariff shock 
+        in scenario S3 (all calibrated asymmetries) under 
+        three Danish monetary regimes: a strict peg to the 
+        euro, a CPI-based Taylor rule and a PPI-based 
+        Taylor rule.}
+    }
+\end{figure}
 
 \subsection{Regime comparison in different scenarios} \label{sec:ranking_scenarios}
 
-Section~6.1 compared the scenarios under the peg, and Section~6.3 compared the regimes in scenario S3. This section combines the two and asks whether the comparison of regimes depends on how the anchor is affected by the shock.
-Table~\ref{tab:regime_ratios} reports, for each scenario, the response under the peg divided by the response under each Taylor rule, for GDP and PPI inflation. A ratio above one means that the response is larger under the peg. I focus on the response on impact, and the cumulative response over 30 quarters. \footnote{
-%\begin{minipage}{0.97\textwidth}
-\footnotesize
-\textit{Note:} Each entry is the response under the peg divided by the response under the CPI-based or PPI-based Taylor rule in the same scenario. A value above one means that the response under the peg is larger in absolute value; the responses always have the same sign. For PPI inflation, the sum of absolute
-quarterly deviations, so that positive and negative quarters do not offset each other. GDP is measured in percent deviation from steady state, PPI inflation in
-annualised percentage points. 
-} \\
-%\end{minipage}
+Section~\ref{sec:asymmetric_exposure} compared the scenarios under the peg, and Section~\ref{sec:asymmetric_monetary_policy} compared the regimes in scenario S3. This section combines the two and asks whether the comparison of regimes depends on how the anchor is affected by the shock.
+Table~\ref{tab:regime_ratios} reports, for each scenario, the response under the peg divided by the response under each Taylor rule, for GDP and PPI inflation. I report PPI rather than CPI inflation, since under the peg the required real depreciation must come through domestic producer prices, so PPI inflation measures how much of the adjustment falls on Danish prices. CPI inflation additionally reflects the short-lived pass-through of exchange-rate movements to import prices, which makes the ratios harder to interpret. A ratio above one means that the response is larger under the peg. I focus on the response on impact and on the cumulative response over 30 quarters.
 
 \begin{table}[htbp]
 \centering
@@ -130,77 +125,84 @@ Scenario & PEG/CPI & PEG/PPI & PEG/CPI & PEG/PPI \\
 \midrule
 \multicolumn{5}{l}{\textit{GDP, $y_t$}} \\
 \addlinespace[2pt]
-S1: EA unaffected   & 2.115 & 4.156 & 1.665 & 1.827 \\
-S2: EA exposed      & 1.212 & 2.139 & 1.132 & 1.248 \\
-S3: all asymmetries & 1.347 & 3.027 & 1.261 & 1.482 \\
+S1: EA unaffected   & 1.53 & 1.96 & 1.25 & 1.23 \\
+S2: EA exposed      & 1.02 & 1.20 & 1.11 & 1.13 \\
+S3: all asymmetries & 1.17 & 1.61 & 1.12 & 1.14 \\
 \midrule
 \multicolumn{5}{l}{\textit{PPI inflation, $\pi^Y_t$}} \\
 \addlinespace[2pt]
-S1: EA unaffected   & 2.814 & 3.813 & 1.818 & 1.276 \\
-S2: EA exposed      & 1.280 & 1.640 & 1.397 & 1.185 \\
-S3: all asymmetries & 1.633 & 2.522 & 1.105 & 0.733 \\
+S1: EA unaffected   & 1.41 & 1.42 & 1.32 & 1.06 \\
+S2: EA exposed      & 1.12 & 1.16 & 1.32 & 1.29 \\
+S3: all asymmetries & 1.18 & 1.21 & 1.01 & 0.80 \\
 \bottomrule
 \end{tabular}
+\par\vspace{4pt}
+\begin{minipage}{0.9\textwidth}
+\footnotesize
+\textit{Note:} Each entry is the response under the peg divided by the response under the CPI-based or PPI-based Taylor rule in the same scenario. A value above one means that the response under the peg is larger in absolute value; the responses always have the same sign. On impact refers to the quarter of the shock. The cumulative GDP response is the sum of quarterly deviations; for PPI inflation, the cumulative measure is the sum of absolute quarterly deviations, so that positive and negative quarters do not offset each other. GDP is measured in percent deviation from steady state, PPI inflation in annualised percentage points.
+\end{minipage}
 \end{table}
 
-The main result is that the ranking of the regimes is the same in all scenarios,
-but the size of the gap between them is not. The gap depends on how differently Denmark and its anchor are hit by the shock.
+The main result is that the ranking of the regimes is the same in all scenarios, but the size of the gap between them is not. The gap depends on how differently Denmark and its anchor are hit by the shock. %and it is modest throughout. 
+
+The ranking does not depend on the scenario. All output ratios are above one, and on impact the ratio relative to the PPI rule is always larger than the ratio relative to the CPI rule. In every scenario, the contraction on impact is therefore largest under the peg, smaller under the CPI rule and smallest under the PPI rule. In S2, however, the difference between the peg and the CPI rule is negligible (a ratio of 1.02), so only the PPI rule delivers a noticeably smaller contraction than the peg.
+
+The gap between the regimes depends on the anchor. The advantage of an independent monetary policy is largest when the anchor is not hit (S1) and smallest when it is hit in the same way as Denmark (S2). On impact, the fall in GDP under the peg is about twice as large as under the PPI rule in S1, but only about 20 per cent larger in S2. The explanation is the mechanism from Section~\ref{sec:asymmetric_exposure}: in S2, the euro depreciates and the ECB cuts its rate, and Denmark imports both through the peg. The anchor thus delivers much of the adjustment that an independent Danish central bank would otherwise provide. In S3, Denmark is hit harder than its anchor, the ECB's easing covers less of Denmark's needs, and the gap widens again. PPI inflation follows the same pattern on impact: the fall under the peg exceeds that under the Taylor rules by around 40 per cent in S1, but only by 12--21 per cent in S2 and S3. Unlike for GDP, the ratios relative to the CPI and the PPI rule are almost identical, so the two Taylor rules deliver a similar fall in producer prices on impact.
+
+The ratios in S3 are below those in S1, even though the contraction under the peg is largest in S3. This is because the higher exposure and openness in S3 also deepen the contraction under the Taylor rules. 
+%Measured instead as the difference between the impact response of GDP under the PPI rule and under the peg, the peg is in fact costliest in S3 (about 0.16 percentage points, against 0.12 in S1 and 0.03 in S2). The same pattern as for the ratios holds for PPI inflation on impact: relative to the Taylor rules, the peg requires the largest additional fall in domestic prices in S1 and the smallest in S2.
+
+The gap is mainly a short-run phenomenon. The cumulative ratios are much closer to one than the ratios on impact. For output, the ratio relative to the PPI rule in S3 falls from 1.6 on impact to 1.1 cumulatively, and across all scenarios the cumulative fall in GDP under the peg exceeds that under the Taylor rules by only 10-25 per cent. The regimes therefore differ mainly in how quickly the economy adjusts, not in the total loss of output, which confirms the observation in Section~\ref{sec:asymmetric_exposure} for all three scenarios.
+For PPI inflation, the cumulative ratio relative to the PPI rule in S3 even falls below one (0.80), and relative to the CPI rule it is close to one. The PPI rule avoids the sharp fall in producer prices on impact, but replaces it with a milder and more persistent period of low PPI inflation, while PPI inflation under the peg falls sharply but briefly and turns slightly positive thereafter. As a result, the cumulative absolute deviation ends up larger under the PPI rule than under the peg.
+
+Taken together, the scenario analysis and the regime comparison lead to the same conclusion. The cost of the peg is determined by the degree of asymmetry between Denmark and the euro area, that is, by how much the shock hits Denmark relative to its anchor. A peg to an unaffected anchor (S1) is the extreme case of asymmetry, and S3 is an intermediate case in relative terms, although the absolute cost on impact is largest in S3. The ranking of the regimes is the same in all three scenarios. What changes is how much an independent monetary policy would add relative to the peg. This gain is smallest when the two economies are hit in the same way, because the ECB's response then points in the direction Denmark needs, and it grows as Denmark is hit harder than its anchor. In this calibration, the gain is in all cases concentrated in the first quarters after the shock and small in cumulative terms.
+
+\subsection{Varying the degree of tariff exposure}
+\label{sec:asymmetry_zeta}
+Since the calibrated exposure is uncertain, this section instead treats the Danish tariff exposure $\zeta^D$ as a continuous variable. Figure~\ref{fig:asymmetry_zeta} varies $\zeta^D$ between 0 and 0.30, holding the euro-area block fixed, for three base cases: the anchor unaffected ($\zeta^E = 0$, as in S1), the anchor exposed and with Danish parameters otherwise equal to the euro area's (as in S2), and the anchor exposed with Denmark's other asymmetries applied (as in S3). The calibrated scenarios are marked on the respective lines. The left column shows Danish GDP under the peg. The middle and right columns show the cost of the peg, measured as the additional fall in GDP under the peg relative to the CPI and PPI rule, respectively. A positive value means that the contraction is larger under the peg. %SÅ DET ER GODT HVIS DEN ER NEGATIV
+
+\begin{figure}[H]
+    \centering
+    \caption{}
+    \label{fig:asymmetry_zeta}
+
+    \makebox[\textwidth][c]{%
+        \includegraphics[width=18cm]{asymmetry_zeta.png}
+    }
+\par\vspace{4pt}
+\begin{minipage}{0.95\textwidth}
+\footnotesize
+\textit{Note:} Upper row: response on impact; lower row: sum of quarterly responses over 30 quarters. Left column: Danish GDP under the peg, in per cent deviation from steady state. Middle and right columns: GDP response under the CPI or PPI rule minus the response under the peg, in percentage points; a positive value means a larger contraction under the peg. The euro-area block is identical across $\zeta^D$; $\zeta^E = 0.16$ on the S2 and S3 bases and $\zeta^E = 0$ on the S1 base. Dotted vertical lines mark $\zeta^D = 0.13$ (cross-border US export share), $\zeta^D = \zeta^E = 0.16$ and $\zeta^D = 0.21$ (baseline calibration). Markers indicate scenarios S1, S2 and S3.
+\end{minipage}
+\end{figure}
+
+%\paragraph{A direct and an indirect channel.}
+Because the model is solved to first order and the tariff enters only through the term $-\eta\zeta^j\hat{\tau}_t$ in export demand, all responses are linear in $\zeta^D$. Each line can therefore be read as the sum of two components. The intercept, at $\zeta^D = 0$, is the effect of the shock on Denmark through the euro area alone: euro-area demand, euro-area prices, the euro--dollar rate and, under the peg, the ECB rate. The slope is the effect of the direct hit to Danish exports per unit of exposure.
+
+The upper-left panel shows that the two channels have opposite signs when the anchor is exposed. If Denmark were not directly hit, Danish GDP would rise by about 0.1 per cent on impact, because the imported easing and the depreciation of the euro against the dollar outweigh the fall in euro-area demand for Danish goods. The lines for the S1 and S2 bases are parallel: an exposed anchor shifts the entire response up by a constant amount, independently of how exposed Denmark is. The S3 base starts from the same intercept, since the euro area is unchanged, but is steeper, because Denmark's higher openness makes a given exposure more costly. As a result, Denmark is better off with an exposed anchor than with an unaffected one only as long as its own exposure stays below about 0.10 once the openness asymmetry is taken into account.
+
+%\paragraph{The cost of the peg depends on relative exposure.}
+The middle and right columns translate this into the cost of the peg. When the anchor is unaffected, the cost is zero at $\zeta^D = 0$ and rises with Danish exposure: there is nothing for monetary policy to offset unless Denmark itself is hit. When the anchor is exposed, the cost is negative at low values of $\zeta^D$. When the anchor is exposed, the cost is negative at low values of $\zeta^D$. In this case, Denmark is barely hit directly, but the ECB cuts its rate and the euro depreciates against the dollar. Under the peg, Denmark imports the full ECB rate cut. Under a Taylor rule, by contrast, the Danish central bank responds to Danish inflation, which falls only little when Denmark itself is barely hit. It therefore cuts its rate by less than the ECB, and Denmark receives less monetary stimulus than under the peg. The peg thus gives a smaller contraction than the Taylor rules as long as Denmark is less exposed than its anchor. The cost of the peg turns positive only once Denmark is sufficiently exposed relative to its anchor. Relative to the CPI rule, this threshold lies close to $\zeta^D = \zeta^E$ on the S2 base, which is why the peg and the CPI rule give almost the same contraction in S2. With Denmark's other asymmetries switched on, the threshold falls to around 0.11 against the CPI rule and 0.08 against the PPI rule.
+
+This makes precise the central result of the thesis. The cost of the peg is not a fixed property of the regime but a function of how strongly Denmark is hit relative to its anchor. It is largest when the anchor is unaffected or Denmark is much more exposed, and it disappears, or even changes sign, when the two economies are hit in a similar way.
+
+%\paragraph{Sensitivity to the measured exposure.}
+The figure also shows that the size of the cost of the peg depends strongly on the value of $\zeta^D$, which is difficult to measure (Section~\ref{sec:tariff_exposure}). This can be read off the green line, which corresponds to the S3 base. At the baseline exposure, $\zeta^D = 0.21$, GDP falls by about 0.16 percentage points more on impact under the peg than under the PPI rule, and by about 0.06 percentage points more than under the CPI rule. If exposure is instead measured on a cross-border basis, $\zeta^D = 0.13$, these differences shrink to about 0.06 and close to zero, respectively. A plausible alternative measure of a single parameter thus reduces the impact cost of the peg by more than half. Over a longer horizon, summed over 30 quarters, the cost is small in all cases, at the range around 0.04 and 0.08 percentage points at the calibrated values, also Table~\ref{tab:regime_ratios}).
 
 
-\paragraph{The ranking does not depend on the scenario.}
-All output ratios are above one, and the ratio relative to the PPI rule is always
-larger than the ratio relative to the CPI rule. In every scenario, the contraction
-is therefore largest under the peg, smaller under the CPI rule and smallest under
-the PPI rule. 
-%This is the ranking that \citet{Monacelli2025} finds for an export tariff under complete markets, strict inflation targeting and a single sector. 
-%The table shows that it also holds in the present two-sector model with incomplete markets, whether or not the anchor is exposed to the shock.
-
-\paragraph{The gap between the regimes depends on the anchor.}
-The advantage of an independent monetary policy is largest when the anchor is not
-hit (S1) and smallest when it is hit in the same way as Denmark (S2). On impact,
-the fall in GDP under the peg is about four times as large as under the PPI rule in
-S1, but only about twice as large in S2. The explanation is the mechanism from
-Section~6.1: in S2, the euro depreciates and the ECB cuts its rate, and Denmark
-imports both through the peg. The anchor thus delivers much of the adjustment that
-an independent Danish central bank would otherwise provide. In S3, Denmark is hit
-harder than its anchor, the ECB's easing covers less of Denmark's needs, and the
-gap widens again. 
-
-The ratios in S3 are below those in S1, even though the contraction under the peg is largest in S3. This is because the higher exposure and openness in S3
-also deepen the contraction under the Taylor rules. Measured as the difference in the fall in GDP on impact, the peg is in fact costliest in S3 relative to the PPI rule (0.28 percentage points, against 0.20 in S1 and 0.07 in S2).
-The same pattern holds for PPI inflation on impact: the peg requires the largest fall in domestic prices in S1 and the smallest in S2.
-
-\paragraph{The gap is mainly a short-run phenomenon.}
-The cumulative ratios are much closer to one than the on impact ratios. For output, the ratio relative to the PPI rule in S3 falls from 3.0 on impact to 1.5
-cumulatively. The regimes therefore differ mainly in how quickly the economy
-adjusts, not in the total loss of output, which confirms the observation in
-Section~6.3 for all three scenarios. 
-For PPI inflation, the ratio relative to the
-PPI rule in S3 even falls below one (0.73). The PPI rule avoids the sharp fall in
-producer prices on impact, but replaces it with a milder and more persistent
-period of low PPI inflation, so that the cumulative deviation ends up larger than
-under the peg. 
-%Note that the PPI rule is a simple Taylor rule, not strict targeting, and therefore does not fully stabilise $\pi^Y_t$.
-% [Note to self: check against the PiY_D impulse responses -- in particular whether
-%  PPI inflation under the peg turns positive later, which would also enter the
-%  absolute measure. The signed version, cum_PiY, is in impact_ratios.csv.]
-
-
-Taken together, the scenario analysis and the regime comparison lead to the same conclusion. The cost of the peg is determined by the degree of asymmetry between Denmark and the euro area, that is, by how much the shock hits Denmark relative to its anchor. A peg to an unaffected anchor (S1) is the extreme case of asymmetry, and S3 is an intermediate case. The ranking of the regimes is the same in all three scenarios. What changes is how much an independent monetary policy would add relative to the peg. This gain is smallest when the two economies are hit in the same way, because the ECB's response then points in the direction Denmark needs. It grows as Denmark is hit harder than its anchor.
-
-
-\subsection{Composition robustness}
+\subsection{Composition robustness} \label{sec:com_robustness}
 
 \begin{figure}[H]
 \centering
 \caption{}
-\includegraphics[width=16cm]{composition_peg_withS3.png}
+    \makebox[\textwidth][c]{%
+\includegraphics[width=18cm]{composition_peg_withS3.png}
 \label{fig:composition}
-
-\vspace{-0.8cm}
+}
+\vspace{-0.3cm}
   \parbox{\textwidth}{
     \scriptsize
-    \textit{Note: \textit{Note:} Impulse responses to the tariff shock with different parameters of composition $\gamma$}
+    \textit{Note: \textit{Note:} Impulse responses to the tariff shock with different parameters of composition $\gamma$.}
   }
   \end{figure}
 
@@ -208,13 +210,12 @@ Taken together, the scenario analysis and the regime comparison lead to the same
 The data indicate that Denmark and the euro area have nearly identical tradable/non-tradable compositions. Composition therefore does not contribute to the asymmetry in the calibrated model. To assess how much this channel could matter, Figure \ref{fig:composition} varies the Danish tradable share $(\gamma^D)$ between 0.40 and 0.80 under the peg while holding the euro-area block fixed. 
 The sectoral responses are almost invariant to the tradable share. Home tradable production falls by roughly 0.3 percent on impact in all cases. Non-tradable production rises by roughly 0.07 percent, as the lower policy rate imported through the peg stimulates domestic demand and labour released from the tradable sector moves into non-tradables. Aggregate output, by contrast, falls monotonically more as the tradable share increases. This difference is almost entirely accounted for by value-added weighting of the two sectoral responses. A larger tradable sector raises the share of the economy directly exposed to the tariff. It does not change how each sector responds. The same aggregation logic explains the PPI response. With a larger tradable share, PPI inflation falls more on impact but reverts faster, and the paths cross after about two quarters. This is consistent with domestic tradable inflation being more front-loaded than non-tradable inflation, given more sticky prices in the non-tradable sector $(\theta_N > \theta_T)$.
 
-Across the full range considered, impact output varies by around 0.13 percentage points, whereas the remaining asymmetries in Scenario 3 deepen the impact contraction from about 0.15 to about 0.46 percent. The empirical finding that Danish and euro-area compositions are similar therefore removes only a secondary source of asymmetry.
+Across the full range considered, impact output varies by around 0.13 percentage points, whereas the remaining asymmetries in Scenario 3 deepen the impact contraction from about 0.15 to about 0.46 percent. The empirical finding that Danish and euro-area compositions are similar therefore removes only a secondary and minor source of asymmetry.
 
 
 
-PRØV AT LAV AT DK HAR MINDRE TOLDEKSPONERING END EA
+%PRØV AT LAV AT DK HAR MINDRE TOLDEKSPONERING END EA
 
-GALI TABEL FRA BOGEN! hør optagelse ca. 1 time
+%GALI TABEL FRA BOGEN! hør optagelse ca. 1 time
 
-HVAD BETYDER DENNE MODELLERING IFT. STANDARD METODEN og HVORFOR<
-OG HVAD BETYDER DET SÅ FOR PENGEPOLIKKEN OG HVORDAN ADSKILLER DET SIG FRA DET JEG HAVDE TROET HVIS JEG HAVDE LAVET DET PÅ STANDARD MÅDEN. 
+%HVAD BETYDER DENNE MODELLERING IFT. STANDARD METODEN og HVORFOR OG HVAD BETYDER DET SÅ FOR PENGEPOLIKKEN OG HVORDAN ADSKILLER DET SIG FRA DET JEG HAVDE TROET HVIS JEG HAVDE LAVET DET PÅ STANDARD MÅDEN. 
