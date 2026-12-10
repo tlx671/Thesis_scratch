@@ -2,7 +2,7 @@
 \section{Derivation of Consumption Demand Functions and Price Indices}
 \label{app:consumption_demand}
 
-This appendix derives the consumption demand functions and associated price indices presented in equations (2.8)--(2.13). At each level of the nested CES consumption aggregator, households minimize expenditure subject to a given level of aggregate consumption.
+This appendix derives the consumption demand functions and associated price indices presented in equations \textbf{\eqref{eq:CES}--\eqref{eq:P_F}}. At each level of the nested CES consumption aggregator, households minimize expenditure subject to a given level of aggregate consumption.
 
 \subsection{Tradable and non-tradable consumption}
 
@@ -663,7 +663,7 @@ The tradable bundle is a CES aggregate of home and imported tradables with impor
     P_{T,t}^j = \Big[(1-\alpha^j)\big(P_{H,t}^j\big)^{1-\eta}
     + \alpha^j \big(P_{F,t}^j\big)^{1-\eta}\Big]^{\frac{1}{1-\eta}} .
 \end{equation*}
-Dividing by $P_{H,t}^j$ and using \eqref{eq:bilateral_tot} gives \eqref{eq:PT_ratio}. The consumption bundle is a CES aggregate of tradables and non-tradables with tradable share $\gamma^j$ and elasticity $\xi$, so that, by \eqref{eq:2.6},
+Dividing by $P_{H,t}^j$ and using \eqref{eq:bilateral_tot} gives \eqref{eq:PT_ratio}. The consumption bundle is a CES aggregate of tradables and non-tradables with tradable share $\gamma^j$ and elasticity $\xi$, so that, by \textbf{\eqref{eq:CES}},
 \begin{equation*}
     P_t^j = \Big[\gamma^j \big(P_{T,t}^j\big)^{1-\xi}
     + \big(1-\gamma^j\big)\big(P_{N,t}^j\big)^{1-\xi}\Big]^{\frac{1}{1-\xi}} .
@@ -702,7 +702,7 @@ so $z_t^j$ moves with the terms of trade even when $p_{N,t}^j - p_{H,t}^j$ is co
     \qquad
     p_{N,t}^j - p_t^j = \gamma^j z_t^j ,
 \end{equation*}
-which are the relative-price terms in the real marginal costs in \eqref{eq:4.5}. Finally, the real exchange rates are
+which are the relative-price terms in the real marginal costs in \textbf{\eqref{eq:pc}}. Finally, the real exchange rates are
 \begin{align*}
     q_t^{E,R} &= \big(1-\alpha^E\big) s_t^{E,R} - \big(1-\gamma^E\big) z_t^E ,\\
     q_t^{D,E} &= s_t^{D,E}
@@ -711,22 +711,269 @@ which are the relative-price terms in the real marginal costs in \eqref{eq:4.5}.
 \end{align*}
 With $\gamma^E = 1$, the first expression reduces to $q_t = (1-\alpha)s_t$ in \citet{GaliMonacelli2005}. Under the peg, $\Delta q_t^{D,E} = \pi_t^E - \pi_t^D$.
 
-% =====================================================================
-% Appendix: Export demand  (DRAFT for review and revision)
-% Assumed labels (check against main text):
-%   eq:PCP -> (2.11), eq:PT_ratio -> (2.20), app:relprices -> Appendix C
-% =====================================================================
+\section{Price setting: derivation of the recursive Calvo block}
+\label{app:calvo}
+
+This appendix derives the first-order condition \textbf{\eqref{eq:calvo}} and rewrites it in the
+recursive, stationary form that is used to solve the model numerically. It
+then shows that, to a first-order approximation, the block collapses to the
+sectoral New Keynesian Phillips curve. The derivation is written for a generic
+sector $s \in \{H, N\}$ and applies to both blocks $j \in \{D, E\}$; the block
+superscript is suppressed. $P_{s,t}$ denotes the price index of sector $s$ and
+$P_t$ the consumer price index.
+
+\subsection{The reset problem and the first-order condition}
+
+A firm in sector $s$ that resets its price in period $t$ keeps that price in
+period $t+k$ with probability $\theta_s^k$. While the price $\tilde P_{s,t}$
+remains in place, the firm faces the demand
+\begin{equation}
+  Y_{s,t+k|t} = \left(\frac{\tilde P_{s,t}}{P_{s,t+k}}\right)^{-\epsilon} Y_{s,t+k},
+  \label{eq:app_demand}
+\end{equation}
+and its nominal marginal cost $MC_{s,t+k}$ is independent of its own output
+because technology is linear. The firm chooses $\tilde P_{s,t}$ to maximise
+\begin{equation}
+  \mathbb{E}_t \sum_{k=0}^{\infty} \theta_s^k \Lambda_{t,t+k}
+  \left(\tilde P_{s,t} - MC_{s,t+k}\right) Y_{s,t+k|t},
+  \qquad
+  \Lambda_{t,t+k} \equiv \beta^k \left(\frac{C_{t+k}}{C_t}\right)^{-\sigma}
+  \frac{P_t}{P_{t+k}},
+  \label{eq:app_objective}
+\end{equation}
+subject to \eqref{eq:app_demand}. From \eqref{eq:app_demand},
+$\partial Y_{s,t+k|t} / \partial \tilde P_{s,t}
+ = -\epsilon\, Y_{s,t+k|t} / \tilde P_{s,t}$, so the derivative of the
+period-$(t+k)$ profit with respect to $\tilde P_{s,t}$ is
+\begin{equation*}
+  Y_{s,t+k|t} - \epsilon \left(\tilde P_{s,t} - MC_{s,t+k}\right)
+  \frac{Y_{s,t+k|t}}{\tilde P_{s,t}}
+  = -(\epsilon - 1)\, \frac{Y_{s,t+k|t}}{\tilde P_{s,t}}
+    \left(\tilde P_{s,t} - \mathcal{M}\, MC_{s,t+k}\right),
+  \qquad \mathcal{M} \equiv \frac{\epsilon}{\epsilon - 1}.
+\end{equation*}
+Setting the discounted sum of these derivatives to zero and multiplying by
+$-\tilde P_{s,t}/(\epsilon - 1)$, which does not depend on $k$, gives the
+first-order condition \textbf{\eqref{eq:calvo}}:
+\begin{equation}
+  \mathbb{E}_t \sum_{k=0}^{\infty} \theta_s^k \Lambda_{t,t+k}\, Y_{s,t+k|t}
+  \left(\tilde P_{s,t} - \mathcal{M}\, MC_{s,t+k}\right) = 0.
+  \label{eq:app_foc}
+\end{equation}
+
+\subsection{Substituting the discount factor and demand}
+
+Insert $\Lambda_{t,t+k}$ from \eqref{eq:app_objective} and $Y_{s,t+k|t}$ from
+\eqref{eq:app_demand} into \eqref{eq:app_foc}:
+\begin{equation*}
+  \mathbb{E}_t \sum_{k=0}^{\infty} (\beta\theta_s)^k
+  \left(\frac{C_{t+k}}{C_t}\right)^{-\sigma} \frac{P_t}{P_{t+k}}
+  \left(\frac{\tilde P_{s,t}}{P_{s,t+k}}\right)^{-\epsilon} Y_{s,t+k}
+  \left(\tilde P_{s,t} - \mathcal{M}\, MC_{s,t+k}\right) = 0.
+\end{equation*}
+The factors $C_t^{\sigma}$, $P_t$ and $\tilde P_{s,t}^{-\epsilon}$ are known in
+period $t$ and common to all terms, so they can be divided out:
+\begin{equation}
+  \mathbb{E}_t \sum_{k=0}^{\infty} (\beta\theta_s)^k\,
+  C_{t+k}^{-\sigma}\, Y_{s,t+k}\, \frac{P_{s,t+k}^{\epsilon}}{P_{t+k}}
+  \left(\tilde P_{s,t} - \mathcal{M}\, MC_{s,t+k}\right) = 0.
+  \label{eq:app_foc_sub}
+\end{equation}
+
+\subsection{Stationary variables}
+
+Equation \eqref{eq:app_foc_sub} contains nominal price levels, which have no
+steady state when inflation is non-zero along the adjustment path. Define the
+stationary variables
+\begin{equation}
+  \tilde p_{s,t} \equiv \frac{\tilde P_{s,t}}{P_{s,t}}, \qquad
+  p_{s,t} \equiv \frac{P_{s,t}}{P_t}, \qquad
+  mc_{s,t} \equiv \frac{MC_{s,t}}{P_{s,t}}, \qquad
+  \Pi_{s,t,t+k} \equiv \frac{P_{s,t+k}}{P_{s,t}} = \prod_{i=1}^{k} \Pi_{s,t+i},
+  \label{eq:app_defs}
+\end{equation}
+with $\Pi_{s,t,t} = 1$. Here $\tilde p_{s,t}$ is the reset price relative to
+the sectoral price index, $p_{s,t}$ is the sectoral price relative to the CPI
+(given by the relative-price expressions in \textbf{Appendix~\ref{first_order}}), $mc_{s,t}$ is real marginal cost in units of the sector's own output,
+and $\Pi_{s,t,t+k}$ is cumulative sectoral inflation between $t$ and $t+k$.
+
+Write $P_{s,t+k}^{\epsilon}/P_{t+k} = p_{s,t+k}\, P_{s,t+k}^{\epsilon-1}$ and
+$MC_{s,t+k} = mc_{s,t+k}\, P_{s,t+k}$ in \eqref{eq:app_foc_sub}, and divide the
+whole expression by $P_{s,t}^{\epsilon}$. The two terms in the bracket become
+\begin{align*}
+  \frac{P_{s,t+k}^{\epsilon-1}\, \tilde P_{s,t}}{P_{s,t}^{\epsilon}}
+  &= \frac{\tilde P_{s,t}}{P_{s,t}}
+     \left(\frac{P_{s,t+k}}{P_{s,t}}\right)^{\epsilon-1}
+   = \tilde p_{s,t}\, \Pi_{s,t,t+k}^{\epsilon-1}, \\[4pt]
+  \frac{P_{s,t+k}^{\epsilon-1}\, mc_{s,t+k}\, P_{s,t+k}}{P_{s,t}^{\epsilon}}
+  &= mc_{s,t+k} \left(\frac{P_{s,t+k}}{P_{s,t}}\right)^{\epsilon}
+   = mc_{s,t+k}\, \Pi_{s,t,t+k}^{\epsilon}.
+\end{align*}
+Since $\tilde p_{s,t}$ does not depend on $k$, it can be taken outside the sum,
+and \eqref{eq:app_foc_sub} becomes
+\begin{equation}
+  \tilde p_{s,t} = \mathcal{M}\, \frac{\Phi_{1,s,t}}{\Phi_{2,s,t}},
+  \label{eq:app_reset}
+\end{equation}
+where
+\begin{align}
+  \Phi_{1,s,t} &\equiv \mathbb{E}_t \sum_{k=0}^{\infty} (\beta\theta_s)^k\,
+    C_{t+k}^{-\sigma}\, Y_{s,t+k}\, p_{s,t+k}\, mc_{s,t+k}\,
+    \Pi_{s,t,t+k}^{\epsilon},
+    \label{eq:app_phi1_sum} \\
+  \Phi_{2,s,t} &\equiv \mathbb{E}_t \sum_{k=0}^{\infty} (\beta\theta_s)^k\,
+    C_{t+k}^{-\sigma}\, Y_{s,t+k}\, p_{s,t+k}\,
+    \Pi_{s,t,t+k}^{\epsilon-1}.
+    \label{eq:app_phi2_sum}
+\end{align}
+The relative reset price is thus the desired markup times a ratio of two
+discounted sums: $\Phi_{1,s,t}$ weights expected future real marginal costs,
+and $\Phi_{2,s,t}$ is the corresponding sum of weights.
+
+\subsection{Recursive form}
+
+The infinite sums cannot be entered directly in the numerical solution, but
+each satisfies a first-order difference equation. Separate the $k=0$ term in
+\eqref{eq:app_phi1_sum}, for which $\Pi_{s,t,t} = 1$, and in the remaining
+terms use $\Pi_{s,t,t+k} = \Pi_{s,t+1}\, \Pi_{s,t+1,t+k}$ and shift the
+summation index to $m = k-1$:
+\begin{align*}
+  \Phi_{1,s,t}
+  &= C_t^{-\sigma} Y_{s,t}\, p_{s,t}\, mc_{s,t}
+   + \beta\theta_s\, \mathbb{E}_t \Bigg[ \Pi_{s,t+1}^{\epsilon}
+     \underbrace{\sum_{m=0}^{\infty} (\beta\theta_s)^m\,
+     C_{t+1+m}^{-\sigma}\, Y_{s,t+1+m}\, p_{s,t+1+m}\, mc_{s,t+1+m}\,
+     \Pi_{s,t+1,t+1+m}^{\epsilon}}_{\text{the sum that defines } \Phi_{1,s,t+1}}
+     \Bigg].
+\end{align*}
+By the law of iterated expectations, the sum inside the bracket can be replaced
+by $\Phi_{1,s,t+1}$. The same steps apply to \eqref{eq:app_phi2_sum} with
+exponent $\epsilon - 1$. Hence
+\begin{align}
+  \Phi_{1,s,t} &= C_t^{-\sigma} Y_{s,t}\, p_{s,t}\, mc_{s,t}
+    + \beta\theta_s\, \mathbb{E}_t\!\left[\Pi_{s,t+1}^{\epsilon}\,
+      \Phi_{1,s,t+1}\right],
+    \label{eq:app_phi1} \\
+  \Phi_{2,s,t} &= C_t^{-\sigma} Y_{s,t}\, p_{s,t}
+    + \beta\theta_s\, \mathbb{E}_t\!\left[\Pi_{s,t+1}^{\epsilon-1}\,
+      \Phi_{2,s,t+1}\right].
+    \label{eq:app_phi2}
+\end{align}
+
+\subsection{Price index}
+
+Dividing the price index \textbf{\eqref{eq:priceindexs}} by $P_{s,t}^{1-\epsilon}$ and using
+\eqref{eq:app_defs} gives
+\begin{equation}
+  1 = \theta_s\, \Pi_{s,t}^{\epsilon-1}
+    + (1-\theta_s)\, \tilde p_{s,t}^{\,1-\epsilon}.
+  \label{eq:app_index}
+\end{equation}
+Equations \eqref{eq:app_reset}, \eqref{eq:app_phi1}, \eqref{eq:app_phi2} and
+\eqref{eq:app_index} are four equations in $\tilde p_{s,t}$, $\Phi_{1,s,t}$,
+$\Phi_{2,s,t}$ and $\Pi_{s,t}$, given $C_t$, $Y_{s,t}$, $p_{s,t}$ and
+$mc_{s,t}$. They constitute the price-setting block of sector $s$ and are
+entered in this form, once for each sector in each block.
+
+\subsection{Steady state}
+
+In the zero-inflation steady state, $\Pi_s = 1$, and \eqref{eq:app_index}
+implies $\tilde p_s = 1$. From \eqref{eq:app_phi1} and \eqref{eq:app_phi2},
+\begin{equation*}
+  \Phi_{1,s} = \frac{C^{-\sigma} Y_s\, p_s\, mc_s}{1 - \beta\theta_s},
+  \qquad
+  \Phi_{2,s} = \frac{C^{-\sigma} Y_s\, p_s}{1 - \beta\theta_s},
+\end{equation*}
+so that \eqref{eq:app_reset} gives $1 = \mathcal{M}\, mc_s$, i.e.\
+$mc_s = 1/\mathcal{M}$: real marginal cost equals the inverse of the desired
+markup, as under flexible prices.
+
+\subsection{First-order approximation: the sectoral Phillips curve}
+
+Let hats denote log deviations from steady state and
+$\pi_{s,t} \equiv \log \Pi_{s,t}$. Define
+$\hat x_{s,t} \equiv -\sigma \hat c_t + \hat y_{s,t} + \hat p_{s,t}$.
+Log-linearising \eqref{eq:app_phi1} and \eqref{eq:app_phi2} around the steady
+state above gives
+\begin{align*}
+  \hat\phi_{1,s,t} &= (1-\beta\theta_s)\left(\hat x_{s,t} + \widehat{mc}_{s,t}\right)
+    + \beta\theta_s\, \mathbb{E}_t\!\left[\epsilon\, \pi_{s,t+1}
+    + \hat\phi_{1,s,t+1}\right], \\
+  \hat\phi_{2,s,t} &= (1-\beta\theta_s)\, \hat x_{s,t}
+    + \beta\theta_s\, \mathbb{E}_t\!\left[(\epsilon-1)\, \pi_{s,t+1}
+    + \hat\phi_{2,s,t+1}\right].
+\end{align*}
+From \eqref{eq:app_reset},
+$\hat{\tilde p}_{s,t} = \hat\phi_{1,s,t} - \hat\phi_{2,s,t}$. Subtracting the
+second equation from the first, the terms in $\hat x_{s,t}$ cancel:
+\begin{equation}
+  \hat{\tilde p}_{s,t} = (1-\beta\theta_s)\, \widehat{mc}_{s,t}
+    + \beta\theta_s\, \mathbb{E}_t\!\left[\pi_{s,t+1}
+    + \hat{\tilde p}_{s,t+1}\right].
+  \label{eq:app_reset_lin}
+\end{equation}
+Log-linearising \eqref{eq:app_index} gives
+$0 = \theta_s (\epsilon-1)\, \pi_{s,t}
+   + (1-\theta_s)(1-\epsilon)\, \hat{\tilde p}_{s,t}$, i.e.
+\begin{equation}
+  \hat{\tilde p}_{s,t} = \frac{\theta_s}{1-\theta_s}\, \pi_{s,t}.
+  \label{eq:app_index_lin}
+\end{equation}
+Substituting \eqref{eq:app_index_lin} into \eqref{eq:app_reset_lin} for periods
+$t$ and $t+1$,
+\begin{equation*}
+  \frac{\theta_s}{1-\theta_s}\, \pi_{s,t}
+  = (1-\beta\theta_s)\, \widehat{mc}_{s,t}
+  + \beta\theta_s \left(1 + \frac{\theta_s}{1-\theta_s}\right)
+    \mathbb{E}_t \pi_{s,t+1}
+  = (1-\beta\theta_s)\, \widehat{mc}_{s,t}
+  + \frac{\beta\theta_s}{1-\theta_s}\, \mathbb{E}_t \pi_{s,t+1},
+\end{equation*}
+and multiplying by $(1-\theta_s)/\theta_s$ yields the sectoral Phillips curve
+\begin{equation}
+  \pi_{s,t} = \beta\, \mathbb{E}_t \pi_{s,t+1} + \lambda_s\, \widehat{mc}_{s,t},
+  \qquad
+  \lambda_s \equiv \frac{(1-\theta_s)(1-\beta\theta_s)}{\theta_s}.
+  \label{eq:app_nkpc}
+\end{equation}
+The recursive block and \eqref{eq:app_nkpc} are therefore equivalent to first
+order. The Calvo parameter enters only through the slope $\lambda_s$, so that a
+higher $\theta_s$ implies a flatter Phillips curve in sector $s$.
+
+\subsection{Sectoral real marginal costs and aggregate employment}
+\label{app:mc}
+Write real marginal cost \eqref{eq:mc} as the product of the consumption real wage and the
+CPI relative to the sector's producer price,
+\[
+MC^r_{s,t}=\frac{W_t}{P_t}\cdot\frac{P_t}{P_{s,t}}\cdot\frac{1}{A_{s,t}} .
+\]
+Using the labour-supply condition \eqref{eq:euler}, $W_t/P_t=C_t^{\sigma}N_t^{\varphi}$,
+and taking log deviations,
+\[
+mc_{s,t}=\sigma c_t+\varphi n_t-(p_{s,t}-p_t)-a_{s,t}.
+\]
+By \textbf{Appendix~\ref{first_order}} $p_{H,t}-p_t=-\alpha s_t-(1-\gamma)z_t$ and
+$p_{N,t}-p_t=\gamma z_t$. Substituting gives the marginal costs in \eqref{eq:pc}.
+
+Up to price dispersion, which is of second order, aggregate employment is
+$N_t=Y_{H,t}/A_{H,t}+Y_{N,t}/A_{N,t}$. In steady state, $\bar A_H=\bar A_N$ and
+$\bar Y_H=\gamma$, $\bar Y_N=1-\gamma$, so the employment shares are $\gamma$ and $1-\gamma$.
+Log-linearising,
+\[
+n_t=\gamma\,(y_{H,t}-a_{H,t})+(1-\gamma)\,(y_{N,t}-a_{N,t}).
+\]
+
 
 \section{Export demand}\label{app:export}
 
 This appendix derives the first-order export demand schedules in
-Section~2.6. Lower-case letters denote log deviations from the steady
+Section~\textbf{\ref{sec:exportdemand}}. Lower-case letters denote log deviations from the steady
 state with zero tariffs and unit relative prices, as in
-Appendix~\ref{app:relprices}.
+Appendix~\textbf{\ref{app:relative_prices}}.
 
 \subsection{Demand from R}
 
-By~\eqref{eq:PCP} and $P^R_t=1$, the ex-tariff relative price of $j$'s
+By~\textbf{\eqref{eq:law_one_price}} and $P^R_t=1$, the ex-tariff relative price of $j$'s
 good in R is $P^j_{H,t}/(\mathcal{E}^{j,R}_tP^R_t)=1/S^{j,R}_t$, which
 gives the second line of~\eqref{eq:Xdemand}. Taking logs,
 \[
@@ -760,7 +1007,7 @@ p^D_{H,t}-e^{D,E}_t-p^E_{T,t}
 The first part is the bilateral terms of trade. The second is the price
 of the euro-area tradable bundle relative to euro-area produced
 tradables, which to first order equals $\alpha^E s^{E,R}_t$
-(Appendix~\ref{app:relprices}). Substituting,
+(Appendix~\textbf{\ref{app:relative_prices}}). Substituting,
 \[
 x^{D,E}_t=\eta\bigl(s^{D,E}_t+\alpha^E s^{E,R}_t\bigr)+c^E_{T,t}.
 \]
@@ -859,273 +1106,13 @@ Combining the three terms gives \eqref{eq:nfalinear}.
 
 
 
-% ============================================================
-% DRAFT appendix section -- for review and revision.
-% Requires amsmath and amssymb.
-% Replace the hard-coded references (4.3), (4.4), (3.10), (3.12), (3.13)
-% with \eqref{...} to your own labels.
-% ============================================================
-\section{Price setting: derivation of the recursive Calvo block}
-\label{app:calvo}
-
-This appendix derives the first-order condition (4.3) and rewrites it in the
-recursive, stationary form that is used to solve the model numerically. It
-then shows that, to a first-order approximation, the block collapses to the
-sectoral New Keynesian Phillips curve. The derivation is written for a generic
-sector $s \in \{H, N\}$ and applies to both blocks $j \in \{D, E\}$; the block
-superscript is suppressed. $P_{s,t}$ denotes the price index of sector $s$ and
-$P_t$ the consumer price index.
-
-\subsection{The reset problem and the first-order condition}
-
-A firm in sector $s$ that resets its price in period $t$ keeps that price in
-period $t+k$ with probability $\theta_s^k$. While the price $\tilde P_{s,t}$
-remains in place, the firm faces the demand
-\begin{equation}
-  Y_{s,t+k|t} = \left(\frac{\tilde P_{s,t}}{P_{s,t+k}}\right)^{-\epsilon} Y_{s,t+k},
-  \label{eq:app_demand}
-\end{equation}
-and its nominal marginal cost $MC_{s,t+k}$ is independent of its own output
-because technology is linear. The firm chooses $\tilde P_{s,t}$ to maximise
-\begin{equation}
-  \mathbb{E}_t \sum_{k=0}^{\infty} \theta_s^k \Lambda_{t,t+k}
-  \left(\tilde P_{s,t} - MC_{s,t+k}\right) Y_{s,t+k|t},
-  \qquad
-  \Lambda_{t,t+k} \equiv \beta^k \left(\frac{C_{t+k}}{C_t}\right)^{-\sigma}
-  \frac{P_t}{P_{t+k}},
-  \label{eq:app_objective}
-\end{equation}
-subject to \eqref{eq:app_demand}. From \eqref{eq:app_demand},
-$\partial Y_{s,t+k|t} / \partial \tilde P_{s,t}
- = -\epsilon\, Y_{s,t+k|t} / \tilde P_{s,t}$, so the derivative of the
-period-$(t+k)$ profit with respect to $\tilde P_{s,t}$ is
-\begin{equation*}
-  Y_{s,t+k|t} - \epsilon \left(\tilde P_{s,t} - MC_{s,t+k}\right)
-  \frac{Y_{s,t+k|t}}{\tilde P_{s,t}}
-  = -(\epsilon - 1)\, \frac{Y_{s,t+k|t}}{\tilde P_{s,t}}
-    \left(\tilde P_{s,t} - \mathcal{M}\, MC_{s,t+k}\right),
-  \qquad \mathcal{M} \equiv \frac{\epsilon}{\epsilon - 1}.
-\end{equation*}
-Setting the discounted sum of these derivatives to zero and multiplying by
-$-\tilde P_{s,t}/(\epsilon - 1)$, which does not depend on $k$, gives the
-first-order condition (4.3):
-\begin{equation}
-  \mathbb{E}_t \sum_{k=0}^{\infty} \theta_s^k \Lambda_{t,t+k}\, Y_{s,t+k|t}
-  \left(\tilde P_{s,t} - \mathcal{M}\, MC_{s,t+k}\right) = 0.
-  \label{eq:app_foc}
-\end{equation}
-
-\subsection{Substituting the discount factor and demand}
-
-Insert $\Lambda_{t,t+k}$ from \eqref{eq:app_objective} and $Y_{s,t+k|t}$ from
-\eqref{eq:app_demand} into \eqref{eq:app_foc}:
-\begin{equation*}
-  \mathbb{E}_t \sum_{k=0}^{\infty} (\beta\theta_s)^k
-  \left(\frac{C_{t+k}}{C_t}\right)^{-\sigma} \frac{P_t}{P_{t+k}}
-  \left(\frac{\tilde P_{s,t}}{P_{s,t+k}}\right)^{-\epsilon} Y_{s,t+k}
-  \left(\tilde P_{s,t} - \mathcal{M}\, MC_{s,t+k}\right) = 0.
-\end{equation*}
-The factors $C_t^{\sigma}$, $P_t$ and $\tilde P_{s,t}^{-\epsilon}$ are known in
-period $t$ and common to all terms, so they can be divided out:
-\begin{equation}
-  \mathbb{E}_t \sum_{k=0}^{\infty} (\beta\theta_s)^k\,
-  C_{t+k}^{-\sigma}\, Y_{s,t+k}\, \frac{P_{s,t+k}^{\epsilon}}{P_{t+k}}
-  \left(\tilde P_{s,t} - \mathcal{M}\, MC_{s,t+k}\right) = 0.
-  \label{eq:app_foc_sub}
-\end{equation}
-
-\subsection{Stationary variables}
-
-Equation \eqref{eq:app_foc_sub} contains nominal price levels, which have no
-steady state when inflation is non-zero along the adjustment path. Define the
-stationary variables
-\begin{equation}
-  \tilde p_{s,t} \equiv \frac{\tilde P_{s,t}}{P_{s,t}}, \qquad
-  p_{s,t} \equiv \frac{P_{s,t}}{P_t}, \qquad
-  mc_{s,t} \equiv \frac{MC_{s,t}}{P_{s,t}}, \qquad
-  \Pi_{s,t,t+k} \equiv \frac{P_{s,t+k}}{P_{s,t}} = \prod_{i=1}^{k} \Pi_{s,t+i},
-  \label{eq:app_defs}
-\end{equation}
-with $\Pi_{s,t,t} = 1$. Here $\tilde p_{s,t}$ is the reset price relative to
-the sectoral price index, $p_{s,t}$ is the sectoral price relative to the CPI
-(given by the relative-price expressions that follow from (3.10), (3.12) and
-(3.13)), $mc_{s,t}$ is real marginal cost in units of the sector's own output,
-and $\Pi_{s,t,t+k}$ is cumulative sectoral inflation between $t$ and $t+k$.
-
-Write $P_{s,t+k}^{\epsilon}/P_{t+k} = p_{s,t+k}\, P_{s,t+k}^{\epsilon-1}$ and
-$MC_{s,t+k} = mc_{s,t+k}\, P_{s,t+k}$ in \eqref{eq:app_foc_sub}, and divide the
-whole expression by $P_{s,t}^{\epsilon}$. The two terms in the bracket become
-\begin{align*}
-  \frac{P_{s,t+k}^{\epsilon-1}\, \tilde P_{s,t}}{P_{s,t}^{\epsilon}}
-  &= \frac{\tilde P_{s,t}}{P_{s,t}}
-     \left(\frac{P_{s,t+k}}{P_{s,t}}\right)^{\epsilon-1}
-   = \tilde p_{s,t}\, \Pi_{s,t,t+k}^{\epsilon-1}, \\[4pt]
-  \frac{P_{s,t+k}^{\epsilon-1}\, mc_{s,t+k}\, P_{s,t+k}}{P_{s,t}^{\epsilon}}
-  &= mc_{s,t+k} \left(\frac{P_{s,t+k}}{P_{s,t}}\right)^{\epsilon}
-   = mc_{s,t+k}\, \Pi_{s,t,t+k}^{\epsilon}.
-\end{align*}
-Since $\tilde p_{s,t}$ does not depend on $k$, it can be taken outside the sum,
-and \eqref{eq:app_foc_sub} becomes
-\begin{equation}
-  \tilde p_{s,t} = \mathcal{M}\, \frac{\Phi_{1,s,t}}{\Phi_{2,s,t}},
-  \label{eq:app_reset}
-\end{equation}
-where
-\begin{align}
-  \Phi_{1,s,t} &\equiv \mathbb{E}_t \sum_{k=0}^{\infty} (\beta\theta_s)^k\,
-    C_{t+k}^{-\sigma}\, Y_{s,t+k}\, p_{s,t+k}\, mc_{s,t+k}\,
-    \Pi_{s,t,t+k}^{\epsilon},
-    \label{eq:app_phi1_sum} \\
-  \Phi_{2,s,t} &\equiv \mathbb{E}_t \sum_{k=0}^{\infty} (\beta\theta_s)^k\,
-    C_{t+k}^{-\sigma}\, Y_{s,t+k}\, p_{s,t+k}\,
-    \Pi_{s,t,t+k}^{\epsilon-1}.
-    \label{eq:app_phi2_sum}
-\end{align}
-The relative reset price is thus the desired markup times a ratio of two
-discounted sums: $\Phi_{1,s,t}$ weights expected future real marginal costs,
-and $\Phi_{2,s,t}$ is the corresponding sum of weights.
-
-\subsection{Recursive form}
-
-The infinite sums cannot be entered directly in the numerical solution, but
-each satisfies a first-order difference equation. Separate the $k=0$ term in
-\eqref{eq:app_phi1_sum}, for which $\Pi_{s,t,t} = 1$, and in the remaining
-terms use $\Pi_{s,t,t+k} = \Pi_{s,t+1}\, \Pi_{s,t+1,t+k}$ and shift the
-summation index to $m = k-1$:
-\begin{align*}
-  \Phi_{1,s,t}
-  &= C_t^{-\sigma} Y_{s,t}\, p_{s,t}\, mc_{s,t}
-   + \beta\theta_s\, \mathbb{E}_t \Bigg[ \Pi_{s,t+1}^{\epsilon}
-     \underbrace{\sum_{m=0}^{\infty} (\beta\theta_s)^m\,
-     C_{t+1+m}^{-\sigma}\, Y_{s,t+1+m}\, p_{s,t+1+m}\, mc_{s,t+1+m}\,
-     \Pi_{s,t+1,t+1+m}^{\epsilon}}_{\text{the sum that defines } \Phi_{1,s,t+1}}
-     \Bigg].
-\end{align*}
-By the law of iterated expectations, the sum inside the bracket can be replaced
-by $\Phi_{1,s,t+1}$. The same steps apply to \eqref{eq:app_phi2_sum} with
-exponent $\epsilon - 1$. Hence
-\begin{align}
-  \Phi_{1,s,t} &= C_t^{-\sigma} Y_{s,t}\, p_{s,t}\, mc_{s,t}
-    + \beta\theta_s\, \mathbb{E}_t\!\left[\Pi_{s,t+1}^{\epsilon}\,
-      \Phi_{1,s,t+1}\right],
-    \label{eq:app_phi1} \\
-  \Phi_{2,s,t} &= C_t^{-\sigma} Y_{s,t}\, p_{s,t}
-    + \beta\theta_s\, \mathbb{E}_t\!\left[\Pi_{s,t+1}^{\epsilon-1}\,
-      \Phi_{2,s,t+1}\right].
-    \label{eq:app_phi2}
-\end{align}
-
-\subsection{Price index}
-
-Dividing the price index (4.4) by $P_{s,t}^{1-\epsilon}$ and using
-\eqref{eq:app_defs} gives
-\begin{equation}
-  1 = \theta_s\, \Pi_{s,t}^{\epsilon-1}
-    + (1-\theta_s)\, \tilde p_{s,t}^{\,1-\epsilon}.
-  \label{eq:app_index}
-\end{equation}
-Equations \eqref{eq:app_reset}, \eqref{eq:app_phi1}, \eqref{eq:app_phi2} and
-\eqref{eq:app_index} are four equations in $\tilde p_{s,t}$, $\Phi_{1,s,t}$,
-$\Phi_{2,s,t}$ and $\Pi_{s,t}$, given $C_t$, $Y_{s,t}$, $p_{s,t}$ and
-$mc_{s,t}$. They constitute the price-setting block of sector $s$ and are
-entered in this form, once for each sector in each block.
-
-\subsection{Steady state}
-
-In the zero-inflation steady state, $\Pi_s = 1$, and \eqref{eq:app_index}
-implies $\tilde p_s = 1$. From \eqref{eq:app_phi1} and \eqref{eq:app_phi2},
-\begin{equation*}
-  \Phi_{1,s} = \frac{C^{-\sigma} Y_s\, p_s\, mc_s}{1 - \beta\theta_s},
-  \qquad
-  \Phi_{2,s} = \frac{C^{-\sigma} Y_s\, p_s}{1 - \beta\theta_s},
-\end{equation*}
-so that \eqref{eq:app_reset} gives $1 = \mathcal{M}\, mc_s$, i.e.\
-$mc_s = 1/\mathcal{M}$: real marginal cost equals the inverse of the desired
-markup, as under flexible prices.
-
-\subsection{First-order approximation: the sectoral Phillips curve}
-
-Let hats denote log deviations from steady state and
-$\pi_{s,t} \equiv \log \Pi_{s,t}$. Define
-$\hat x_{s,t} \equiv -\sigma \hat c_t + \hat y_{s,t} + \hat p_{s,t}$.
-Log-linearising \eqref{eq:app_phi1} and \eqref{eq:app_phi2} around the steady
-state above gives
-\begin{align*}
-  \hat\phi_{1,s,t} &= (1-\beta\theta_s)\left(\hat x_{s,t} + \widehat{mc}_{s,t}\right)
-    + \beta\theta_s\, \mathbb{E}_t\!\left[\epsilon\, \pi_{s,t+1}
-    + \hat\phi_{1,s,t+1}\right], \\
-  \hat\phi_{2,s,t} &= (1-\beta\theta_s)\, \hat x_{s,t}
-    + \beta\theta_s\, \mathbb{E}_t\!\left[(\epsilon-1)\, \pi_{s,t+1}
-    + \hat\phi_{2,s,t+1}\right].
-\end{align*}
-From \eqref{eq:app_reset},
-$\hat{\tilde p}_{s,t} = \hat\phi_{1,s,t} - \hat\phi_{2,s,t}$. Subtracting the
-second equation from the first, the terms in $\hat x_{s,t}$ cancel:
-\begin{equation}
-  \hat{\tilde p}_{s,t} = (1-\beta\theta_s)\, \widehat{mc}_{s,t}
-    + \beta\theta_s\, \mathbb{E}_t\!\left[\pi_{s,t+1}
-    + \hat{\tilde p}_{s,t+1}\right].
-  \label{eq:app_reset_lin}
-\end{equation}
-Log-linearising \eqref{eq:app_index} gives
-$0 = \theta_s (\epsilon-1)\, \pi_{s,t}
-   + (1-\theta_s)(1-\epsilon)\, \hat{\tilde p}_{s,t}$, i.e.
-\begin{equation}
-  \hat{\tilde p}_{s,t} = \frac{\theta_s}{1-\theta_s}\, \pi_{s,t}.
-  \label{eq:app_index_lin}
-\end{equation}
-Substituting \eqref{eq:app_index_lin} into \eqref{eq:app_reset_lin} for periods
-$t$ and $t+1$,
-\begin{equation*}
-  \frac{\theta_s}{1-\theta_s}\, \pi_{s,t}
-  = (1-\beta\theta_s)\, \widehat{mc}_{s,t}
-  + \beta\theta_s \left(1 + \frac{\theta_s}{1-\theta_s}\right)
-    \mathbb{E}_t \pi_{s,t+1}
-  = (1-\beta\theta_s)\, \widehat{mc}_{s,t}
-  + \frac{\beta\theta_s}{1-\theta_s}\, \mathbb{E}_t \pi_{s,t+1},
-\end{equation*}
-and multiplying by $(1-\theta_s)/\theta_s$ yields the sectoral Phillips curve
-\begin{equation}
-  \pi_{s,t} = \beta\, \mathbb{E}_t \pi_{s,t+1} + \lambda_s\, \widehat{mc}_{s,t},
-  \qquad
-  \lambda_s \equiv \frac{(1-\theta_s)(1-\beta\theta_s)}{\theta_s}.
-  \label{eq:app_nkpc}
-\end{equation}
-The recursive block and \eqref{eq:app_nkpc} are therefore equivalent to first
-order. The Calvo parameter enters only through the slope $\lambda_s$, so that a
-higher $\theta_s$ implies a flatter Phillips curve in sector $s$.
-
-\subsection{Sectoral real marginal costs and aggregate employment}
-\label{app:mc}
-Write real marginal cost \eqref{eq:mc} as the product of the consumption real wage and the
-CPI relative to the sector's producer price,
-\[
-MC^r_{s,t}=\frac{W_t}{P_t}\cdot\frac{P_t}{P_{s,t}}\cdot\frac{1}{A_{s,t}} .
-\]
-Using the labour-supply condition \eqref{eq:euler}, $W_t/P_t=C_t^{\sigma}N_t^{\varphi}$,
-and taking log deviations,
-\[
-mc_{s,t}=\sigma c_t+\varphi n_t-(p_{s,t}-p_t)-a_{s,t}.
-\]
-By Appendix \eqref{first_order} $p_{H,t}-p_t=-\alpha s_t-(1-\gamma)z_t$ and
-$p_{N,t}-p_t=\gamma z_t$. Substituting gives the marginal costs in \eqref{eq:pc}.
-
-Up to price dispersion, which is of second order, aggregate employment is
-$N_t=Y_{H,t}/A_{H,t}+Y_{N,t}/A_{N,t}$. In steady state, $\bar A_H=\bar A_N$ and
-$\bar Y_H=\gamma$, $\bar Y_N=1-\gamma$, so the employment shares are $\gamma$ and $1-\gamma$.
-Log-linearising,
-\[
-n_t=\gamma\,(y_{H,t}-a_{H,t})+(1-\gamma)\,(y_{N,t}-a_{N,t}).
-\]
-
-
 \section{Euro area responses}\label{app:EA_responses}
 
 \begin{figure}[H]
 \centering
 \caption{}
 \includegraphics[width=16cm]{appendix_EA_tightening_bias.png}
-\label{fig:app_EA_tightening_bias
+\label{fig:app_EA_tightening_bias}
 
   \parbox{\textwidth}{
     \scriptsize
