@@ -680,29 +680,69 @@ For the real exchange rates, multiply and divide by producer prices:
 which is \eqref{eq:real_exchange_rate}. All terms on the right-hand sides are stationary.
 
 \subsection{First-order relations used for interpretation} \label{first_order}
-Log-linearising \eqref{eq:PT_ratio}--\eqref{eq:CPI_ratio} around unit relative prices gives
+\textbf{Taking logs of \eqref{eq:PT_ratio},}
+\begin{equation*}
+    p_{T,t}^j-p_{H,t}^j=\dfrac{1}{1-\eta}\log\!\Big[(1-\alpha^j)+\alpha^j\big(S_t^j\big)^{1-\eta}\Big].
+\end{equation*}
+\textbf{Writing $S_t^j=e^{s_t^j}$ and defining}
+\begin{equation*}
+    g\!\left(s_t^j\right)\equiv\dfrac{1}{1-\eta}\log\!\Big[(1-\alpha^j)+\alpha^j\,e^{(1-\eta)s_t^j}\Big],
+\end{equation*}
+\textbf{I approximate $g$ to first order around $s^j=0$, as in the derivation of \eqref{eq:effective_tot_linear} above: $g(s_t^j)\approx g(0)+g'(0)\,s_t^j$. Since $(1-\alpha^j)+\alpha^j=1$, $g(0)=0$. Differentiating,}
+\begin{equation*}
+    g'(s)=\dfrac{\alpha^j\,e^{(1-\eta)s}}{(1-\alpha^j)+\alpha^j\,e^{(1-\eta)s}},\qquad\text{so}\qquad g'(0)=\alpha^j.
+\end{equation*}
+\textbf{Hence, to first order, $p_{T,t}^j-p_{H,t}^j=\alpha^j s_t^j$. The same steps applied to \eqref{eq:CPI_ratio} --- writing $Z_t^j=e^{z_t^j}$ and $h(z)\equiv\frac{1}{1-\xi}\log\big[\gamma^j+(1-\gamma^j)e^{(1-\xi)z}\big]$, with $h(0)=0$ and $h'(0)=1-\gamma^j$ --- give $p_t^j-p_{T,t}^j=(1-\gamma^j)z_t^j$. Log-linearising \eqref{eq:PT_ratio}--\eqref{eq:CPI_ratio} around unit relative prices therefore gives}
 \begin{equation*}
     p_{T,t}^j - p_{H,t}^j = \alpha^j s_t^j,
     \qquad
     p_t^j - p_{T,t}^j = \big(1-\gamma^j\big) z_t^j ,
 \end{equation*}
-where $s_t^j$ is the effective terms of trade, given by \eqref{eq:effective_tot_linear} for Denmark and by $s_t^E=s_t^{E,R}$ for the euro area. Hence, from \eqref{eq:inflation_decomposition},
+where $s_t^j$ is the effective terms of trade, given by \eqref{eq:effective_tot_linear} for Denmark and by $s_t^E=s_t^{E,R}$ for the euro area.
+
+\textbf{Taking logs of \eqref{eq:inflation_decomposition} and using the relation just derived at $t$ and at $t-1$,}
+\begin{equation*}
+    \pi_{T,t}^j\equiv p_{T,t}^j-p_{T,t-1}^j=\big(p_{H,t}^j-p_{H,t-1}^j\big)+\big(p_{T,t}^j-p_{H,t}^j\big)-\big(p_{T,t-1}^j-p_{H,t-1}^j\big)=\pi_{H,t}^j+\alpha^j\big(s_t^j-s_{t-1}^j\big),
+\end{equation*}
+\textbf{and likewise $\pi_t^j\equiv p_t^j-p_{t-1}^j=\pi_{T,t}^j+(1-\gamma^j)\big(z_t^j-z_{t-1}^j\big)$. Hence, from \eqref{eq:inflation_decomposition},}
 \begin{equation*}
     \pi_{T,t}^j = \pi_{H,t}^j + \alpha^j \Delta s_t^j,
     \qquad
     \pi_t^j = \pi_{H,t}^j + \alpha^j \Delta s_t^j + \big(1-\gamma^j\big)\Delta z_t^j .
 \end{equation*}
-With $\gamma^j = 1$ this reduces to the one-sector relation $\pi_t = \pi_{H,t} + \alpha \Delta s_t$ in \citet{GaliMonacelli2005} and, without tariffs on imports, \citet{Monacelli2025}. The internal relative price satisfies
+With $\gamma^j = 1$ this reduces to the one-sector relation $\pi_t = \pi_{H,t} + \alpha \Delta s_t$ in \citet{GaliMonacelli2005} and, without tariffs on imports, \citet{Monacelli2025}.
+
+\textbf{Taking logs of the definition \eqref{eq:internal_relative_price}, $z_t^j=p_{N,t}^j-p_{T,t}^j$. Adding and subtracting $p_{H,t}^j$ and using $p_{T,t}^j-p_{H,t}^j=\alpha^j s_t^j$ from above,}
+\begin{equation*}
+    z_t^j=\big(p_{N,t}^j-p_{H,t}^j\big)-\big(p_{T,t}^j-p_{H,t}^j\big)=\big(p_{N,t}^j-p_{H,t}^j\big)-\alpha^j s_t^j,
+\end{equation*}
+\textbf{so that the internal relative price satisfies}
 \begin{equation*}
     z_t^j = \big(p_{N,t}^j - p_{H,t}^j\big) - \alpha^j s_t^j ,
 \end{equation*}
-so $z_t^j$ moves with the terms of trade even when $p_{N,t}^j - p_{H,t}^j$ is constant. Relative to the CPI, the two producer prices are
+so $z_t^j$ moves with the terms of trade even when $p_{N,t}^j - p_{H,t}^j$ is constant.
+
+\textbf{Relative to the CPI: combining $p_{H,t}^j-p_{T,t}^j=-\alpha^j s_t^j$ with $p_{T,t}^j-p_t^j=-(1-\gamma^j)z_t^j$,}
+\begin{equation*}
+    p_{H,t}^j-p_t^j=\big(p_{H,t}^j-p_{T,t}^j\big)+\big(p_{T,t}^j-p_t^j\big)=-\alpha^j s_t^j-\big(1-\gamma^j\big)z_t^j,
+\end{equation*}
+\textbf{and combining $z_t^j=p_{N,t}^j-p_{T,t}^j$ with $p_{T,t}^j-p_t^j=-(1-\gamma^j)z_t^j$,}
+\begin{equation*}
+    p_{N,t}^j-p_t^j=\big(p_{N,t}^j-p_{T,t}^j\big)+\big(p_{T,t}^j-p_t^j\big)=z_t^j-\big(1-\gamma^j\big)z_t^j=\gamma^j z_t^j.
+\end{equation*}
+\textbf{Hence the two producer prices relative to the CPI are}
 \begin{equation*}
     p_{H,t}^j - p_t^j = -\alpha^j s_t^j - \big(1-\gamma^j\big) z_t^j,
     \qquad
     p_{N,t}^j - p_t^j = \gamma^j z_t^j ,
 \end{equation*}
-which are the relative-price terms in the real marginal costs in \textbf{\eqref{eq:pc}}. Finally, the real exchange rates are
+which are the relative-price terms in the real marginal costs in \textbf{\eqref{eq:pc}}.
+
+\textbf{Finally, taking logs of \eqref{eq:real_exchange_rate},}
+\begin{equation*}
+    q_t^{E,R}=s_t^{E,R}+\big(p_{H,t}^E-p_t^E\big),\qquad q_t^{D,E}=s_t^{D,E}+\big(p_t^E-p_{H,t}^E\big)-\big(p_t^D-p_{H,t}^D\big).
+\end{equation*}
+\textbf{Substituting $p_{H,t}^E-p_t^E=-\alpha^E s_t^{E,R}-(1-\gamma^E)z_t^E$, and its negative $p_t^E-p_{H,t}^E=\alpha^E s_t^{E,R}+(1-\gamma^E)z_t^E$ together with the analogous relation $p_t^D-p_{H,t}^D=\alpha^D s_t^D+(1-\gamma^D)z_t^D$ for Denmark, into these two expressions gives the real exchange rates}
 \begin{align*}
     q_t^{E,R} &= \big(1-\alpha^E\big) s_t^{E,R} - \big(1-\gamma^E\big) z_t^E ,\\
     q_t^{D,E} &= s_t^{D,E}
