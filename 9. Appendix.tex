@@ -4,7 +4,7 @@
 
 This appendix derives the consumption demand functions and associated price indices presented in equations \textbf{\eqref{eq:CES}--\eqref{eq:P_F}}. At each level of the nested CES consumption aggregator, households minimize expenditure subject to a given level of aggregate consumption.
 
-\subsection{Tradable and non-tradable consumption}
+\subsection{Tradable and non-tradable consumption}\label{app:cd_tn}
 
 Given aggregate consumption $C_t$, the household solves
 \begin{equation}
@@ -82,7 +82,7 @@ Thus, the Lagrange multiplier equals the aggregate consumer price index. Substit
     &=(1-\gamma)\left(\frac{P_{N,t}}{P_t}\right)^{-\xi}C_t.
 \end{align}
 
-\subsection{Home and foreign tradable consumption}
+\subsection{Home and foreign tradable consumption}\label{app:cd_import}
 
 The allocation of tradable consumption between home and foreign goods follows the same expenditure-minimization procedure.
 
@@ -122,7 +122,7 @@ where the associated tradable price index is
     \right]^{\frac{1}{1-\eta}}.
 \end{equation}
 
-\subsection{Foreign consumption by source country}
+\subsection{Foreign consumption by source country}\label{app:cd_source}
 
 Foreign tradable consumption is allocated across source countries $k\in\mathcal{K}$ according to
 \begin{equation}
@@ -175,7 +175,7 @@ Hence, the demand for goods imported from country $k$ is
     C_{F,t}.
 \end{equation}
 
-\subsection{Demand for individual varieties}
+\subsection{Demand for individual varieties}\label{app:cd_varieties}
 
 Finally, consumption within each sector $s\in\{H,N\}$ is aggregated across a continuum of differentiated varieties:
 \begin{equation}
@@ -580,7 +580,7 @@ This is the modified uncovered interest parity condition used in the model. The 
 
 This appendix derives the relations in Section~\ref{sec:prices} and their first-order approximations. Lower-case letters denote log deviations from a steady state with zero inflation and unit relative prices, $S^j=S^{D,E}=S^{E,R}=Z^j=Q^{D,E}=Q^{E,R}=1$. In this steady state, all price-index ratios in \eqref{eq:PT_ratio}--\eqref{eq:CPI_ratio} equal one, and all gross inflation and depreciation rates equal one. Hence $\pi_{H,t}^j=\log\Pi_{H,t}^j$ and $\Delta e_t^{j,k}=\log\Pi_t^{\mathcal{E},j,k}$, where $e_t^{j,k}\equiv\log\mathcal{E}_t^{j,k}$.
 
-\subsection{Laws of motion for the terms of trade}
+\subsection{Laws of motion for the terms of trade}\label{app:tot_lom}
 By \eqref{eq:law_one_price} and $P_{H,t}^R=1$, $S_t^{E,R}=\mathcal{E}_t^{E,R}/P_{H,t}^E$. Dividing by its lagged value gives
 \[
 \frac{S_t^{E,R}}{S_{t-1}^{E,R}}=\frac{\mathcal{E}_t^{E,R}/\mathcal{E}_{t-1}^{E,R}}{P_{H,t}^E/P_{H,t-1}^E}=\frac{\Pi_t^{\mathcal{E},E,R}}{\Pi_{H,t}^E},
@@ -596,7 +596,7 @@ s_t^{E,R}=s_{t-1}^{E,R}+\Delta e_t^{E,R}-\pi_{H,t}^E,
 s_t^{D,E}=s_{t-1}^{D,E}+\Delta e_t^{D,E}+\pi_{H,t}^E-\pi_{H,t}^D.
 \]
 
-\subsection{Triangular relation and the effective Danish terms of trade}
+\subsection{Triangular relation and the effective Danish terms of trade}\label{app:tot_triangle_deriv}
 Using \eqref{eq:exchange_triangle}, \eqref{eq:law_one_price} and $P_{H,t}^R=1$,
 \[
 S_t^{D,R}=\frac{\mathcal{E}_t^{D,E}\mathcal{E}_t^{E,R}}{P_{H,t}^D}
@@ -636,7 +636,7 @@ The coefficient on $s_t^{E,R}$ is the steady-state share of imports from R in Da
 imports: a one per cent rise in the price of goods from R relative to euro-area goods
 raises the Danish import price index, and hence $S_t^D$, by $\omega_R^D$ per cent.
 
-\subsection{Price-index ratios and real exchange rates}
+\subsection{Price-index ratios and real exchange rates}\label{app:priceindex_rer}
 The tradable bundle is a CES aggregate of home and imported tradables with import share $\alpha^j$ and elasticity $\eta$, so that
 \begin{equation*}
     P_{T,t}^j = \Big[(1-\alpha^j)\big(P_{H,t}^j\big)^{1-\eta}
@@ -741,7 +741,7 @@ sector $s \in \{H, N\}$ and applies to both blocks $j \in \{D, E\}$; the block
 superscript is suppressed. $P_{s,t}$ denotes the price index of sector $s$ and
 $P_t$ the consumer price index.
 
-\subsection{The reset problem and the first-order condition}
+\subsection{The reset problem and the first-order condition}\label{app:calvo_foc}
 
 A firm in sector $s$ that resets its price in period $t$ keeps that price in
 period $t+k$ with probability $\theta_s^k$. While the price $\tilde P_{s,t}$
@@ -780,7 +780,7 @@ first-order condition \textbf{\eqref{eq:calvo}}:
   \label{eq:app_foc}
 \end{equation}
 
-\subsection{Substituting the discount factor and demand}
+\subsection{Substituting the discount factor and demand}\label{app:calvo_substitute}
 
 Insert $\Lambda_{t,t+k}$ from \eqref{eq:app_objective} and $Y_{s,t+k|t}$ from
 \eqref{eq:app_demand} into \eqref{eq:app_foc}:
@@ -799,7 +799,7 @@ period $t$ and common to all terms, so they can be divided out:
   \label{eq:app_foc_sub}
 \end{equation}
 
-\subsection{Stationary variables}
+\subsection{Stationary variables}\label{app:calvo_stationary}
 
 Equation \eqref{eq:app_foc_sub} contains nominal price levels, which have no
 steady state when inflation is non-zero along the adjustment path. Define the
@@ -849,7 +849,7 @@ The relative reset price is thus the desired markup times a ratio of two
 discounted sums: $\Phi_{1,s,t}$ weights expected future real marginal costs,
 and $\Phi_{2,s,t}$ is the corresponding sum of weights.
 
-\subsection{Recursive form}
+\subsection{Recursive form}\label{app:calvo_recursive}
 
 The infinite sums cannot be entered directly in the numerical solution, but
 each satisfies a first-order difference equation. Separate the $k=0$ term in
@@ -879,7 +879,7 @@ exponent $\epsilon - 1$. Hence
     \label{eq:app_phi2}
 \end{align}
 
-\subsection{Price index}
+\subsection{Price index}\label{app:calvo_priceindex}
 
 \textbf{The sectoral price index is the CES aggregate over varieties dual to the demand in \eqref{eq:app_demand}, $P_{s,t}=\left[\int_0^1 P_{s,t}(i)^{1-\epsilon}di\right]^{\frac{1}{1-\epsilon}}$. A measure $\theta_s$ of firms do not reset in period $t$ and keep their price from $t-1$, while the remaining $1-\theta_s$ all reset to the common price $\tilde P_{s,t}$. Splitting the integral accordingly,
 \begin{equation*}
@@ -900,7 +900,7 @@ $\Phi_{2,s,t}$ and $\Pi_{s,t}$, given $C_t$, $Y_{s,t}$, $p_{s,t}$ and
 $mc_{s,t}$. They constitute the price-setting block of sector $s$ and are
 entered in this form, once for each sector in each block.
 
-\subsection{Steady state}
+\subsection{Steady state}\label{app:calvo_steadystate}
 
 In the zero-inflation steady state, $\Pi_s = 1$, and \eqref{eq:app_index}
 implies $\tilde p_s = 1$. From \eqref{eq:app_phi1} and \eqref{eq:app_phi2},
@@ -913,7 +913,7 @@ so that \eqref{eq:app_reset} gives $1 = \mathcal{M}\, mc_s$, i.e.\
 $mc_s = 1/\mathcal{M}$: real marginal cost equals the inverse of the desired
 markup, as under flexible prices.
 
-\subsection{First-order approximation: the sectoral Phillips curve}
+\subsection{First-order approximation: the sectoral Phillips curve}\label{app:calvo_pc}
 
 Let hats denote log deviations from steady state and
 $\pi_{s,t} \equiv \log \Pi_{s,t}$. Define
@@ -996,7 +996,7 @@ Section~\textbf{\ref{sec:exportdemand}}. Lower-case letters denote log deviation
 state with zero tariffs and unit relative prices, as in
 Appendix~\textbf{\ref{app:relative_prices}}.
 
-\subsection{Demand from R}
+\subsection{Demand from R}\label{app:export_R}
 
 By~\textbf{\eqref{eq:law_one_price}} and $P^R_t=1$, the ex-tariff relative price of $j$'s
 good in R is $P^j_{H,t}/(\mathcal{E}^{j,R}_tP^R_t)=1/S^{j,R}_t$, which
@@ -1016,7 +1016,7 @@ lowers US demand by $\eta\hat\tau_t$ per cent, and the United States
 accounts for the share $\zeta^j$ of R demand. For Denmark,
 \eqref{eq:tot_triangle} implies $s^{D,R}_t=s^{D,E}_t+s^{E,R}_t$ exactly.
 
-\subsection{Euro-area demand for Danish goods}
+\subsection{Euro-area demand for Danish goods}\label{app:export_DE}
 
 Taking logs of~\eqref{eq:XDE} and subtracting the steady state gives
 \[
@@ -1032,7 +1032,7 @@ p^D_{H,t}-e^{D,E}_t-p^E_{T,t}
 The first part is the bilateral terms of trade. The second is the price
 of the euro-area tradable bundle relative to euro-area produced
 tradables, which to first order equals $\alpha^E s^{E,R}_t$
-(Appendix~\textbf{\ref{app:relative_prices}}). Substituting,
+(Appendix~\textbf{\ref{first_order}}). Substituting,
 \[
 x^{D,E}_t=\eta\bigl(s^{D,E}_t+\alpha^E s^{E,R}_t\bigr)+c^E_{T,t}.
 \]
@@ -1046,7 +1046,7 @@ rate.
 % ---------------------------------------------------------------------
 \section{Net foreign assets}\label{app:nfa}
 
-\subsection{Exact law of motion}
+\subsection{Exact law of motion}\label{app:nfa_exact}
 
 Starting from the household budget constraint and imposing
 $B_t=B_{t-1}=0$ gives

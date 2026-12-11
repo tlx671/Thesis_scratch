@@ -150,7 +150,7 @@ where $P_{k,t}^j$ is the price, in $j$'s currency, of tradables imported from $k
 
 The euro area imports only from R. With $P_{H,t}^R=1$, this gives $P_{F,t}^E=\mathcal{E}_t^{E,R}$, so the euro area's effective and bilateral terms of trade coincide, $S_t^E=S_t^{E,R}=\mathcal{E}_t^{E,R}/P_{H,t}^E$. The bilateral notation $S_t^{E,R}$ is used below. 
 
-The model carries two bilateral terms of trade, $S_t^{E,R}$ and $S_t^{D,E}$. Using \eqref{eq:exchange_depreciation} and \eqref{eq:law_one_price}, the two follow the laws of motion
+The model carries two bilateral terms of trade, $S_t^{E,R}$ and $S_t^{D,E}$. Using \eqref{eq:exchange_depreciation} and \eqref{eq:law_one_price}, the two follow the laws of motion (Appendix~\ref{app:tot_lom})
 \begin{align}
     S_t^{E,R} &= S_{t-1}^{E,R}\,\frac{\Pi_t^{\mathcal{E},E,R}}{\Pi_{H,t}^E},
     \label{eq:tot_ea}\\
@@ -179,7 +179,7 @@ Substituting \eqref{eq:tot_triangle} into \eqref{eq:import_index_D}, Denmark's e
     S_t^{D}=S_t^{D,E}\left[\omega_E^D+\omega_R^D\left(S_t^{E,R}\right)^{1-\vartheta}\right]^{\frac{1}{1-\vartheta}}.
     \label{eq:effective_tot_denmark}
 \end{equation}
-Danish terms of trade thus depend both on the price of euro area goods relative to Danish goods and on the euro area's terms of trade against R. If the euro area is exposed to the tariff ($\zeta^E>0$) and the euro depreciates against the dollar, Danish import prices from R rise although the krone-euro rate is fixed. This is one of the channels through which the anchor's exposure reaches Denmark. To first order, $s_t^D=s_t^{D,E}+\omega_R^D s_t^{E,R}$ (Appendix~\ref{app:relative_prices}).
+Danish terms of trade thus depend both on the price of euro area goods relative to Danish goods and on the euro area's terms of trade against R. If the euro area is exposed to the tariff ($\zeta^E>0$) and the euro depreciates against the dollar, Danish import prices from R rise although the krone-euro rate is fixed. This is one of the channels through which the anchor's exposure reaches Denmark. To first order, $s_t^D=s_t^{D,E}+\omega_R^D s_t^{E,R}$ (Appendix~\ref{app:tot_triangle_deriv}).
 
 \paragraph{Internal relative price.}
 The internal relative price is the price of non-tradables relative to the tradable consumption bundle,
@@ -223,8 +223,8 @@ The real exchange rates of Denmark against the euro area and of the euro area ag
     =S_t^{E,R}\,\frac{P_{H,t}^E}{P_t^E},
     \label{eq:real_exchange_rate}
 \end{equation}
-where the second equalities use \eqref{eq:law_one_price} and $P_t^R=1$, and the price ratios follow from \eqref{eq:PT_ratio} and \eqref{eq:CPI_ratio}. An increase is a real depreciation. $Q_t^{D,E}$ enters the Danish households' optimality condition for the euro bond, and $Q_t^{E,R}$ plays the same role for the euro area's dollar bond. 
-Unlike in the one-sector model of \citet{GaliMonacelli2005}, the real exchange rate is not proportional to the terms of trade, because consumer prices also contain non-tradables. Under the peg, $Q_t^{D,E}$ adjusts only through differences in CPI inflation(Appendix \ref{app:relative_prices}).
+where the second equalities use \eqref{eq:law_one_price} and $P_t^R=1$, and the price ratios follow from \eqref{eq:PT_ratio} and \eqref{eq:CPI_ratio} (Appendix~\ref{app:priceindex_rer}). An increase is a real depreciation. $Q_t^{D,E}$ enters the Danish households' optimality condition for the euro bond, and $Q_t^{E,R}$ plays the same role for the euro area's dollar bond. 
+Unlike in the one-sector model of \citet{GaliMonacelli2005}, the real exchange rate is not proportional to the terms of trade, because consumer prices also contain non-tradables. Under the peg, $Q_t^{D,E}$ adjusts only through differences in CPI inflation (Appendix~\ref{first_order}).
 
 \subsection{Firms}\label{sec:firms}
  
@@ -251,11 +251,11 @@ where $MC^r_{s,t}$ is real marginal cost in units of the sector's own producer p
 $$Y_{s,t}(i)=\left(\frac{P_{s,t}(i)}{P_{s,t}}\right)^{-\epsilon}Y_{s,t},$$ 
 where $Y_{N,t}=C_{N,t}$ and $Y_{H,t}$ is total demand for the home tradable from domestic households and export markets. Since the US tariff is ad valorem and applies equally to all exports, it scales the US price of every variety by the same factor and leaves relative prices unchanged. The tariff therefore shifts the level of sectoral demand $Y_{H,t}$, but not the within-sector elasticity $\epsilon$.
  
-\paragraph{Price setting.} Prices are set in domestic currency \`a la \citet{Calvo1983}. In each period a firm in sector $s$ may reset its price with probability $1-\theta_s$. The tradable parameter $\theta_H\equiv\theta_T$ is common to D and E, whereas the non-tradable parameters $\theta^D_N$ and $\theta^E_N$ differ from $\theta_T$ and from each other. A firm that resets in period $t$ chooses $\tilde P_{s,t}$ to maximise the expected discounted value of profits while that price remains in place. The first-order condition is (Appendix~\ref{app:calvo})
+\paragraph{Price setting.} Prices are set in domestic currency \`a la \citet{Calvo1983}. In each period a firm in sector $s$ may reset its price with probability $1-\theta_s$. The tradable parameter $\theta_H\equiv\theta_T$ is common to D and E, whereas the non-tradable parameters $\theta^D_N$ and $\theta^E_N$ differ from $\theta_T$ and from each other. A firm that resets in period $t$ chooses $\tilde P_{s,t}$ to maximise the expected discounted value of profits while that price remains in place. The first-order condition is (Appendix~\ref{app:calvo_foc})
 \begin{equation}\label{eq:calvo}
 \mathbb{E}_t\sum_{k=0}^{\infty}\theta_s^k\,\Lambda_{t,t+k}\,Y_{s,t+k|t}\bigl(\tilde P_{s,t}-\mathcal{M}\,MC_{s,t+k}\bigr)=0,
 \end{equation}
-where $\Lambda_{t,t+k}\equiv\beta^k(C_{t+k}/C_t)^{-\sigma}(P_t/P_{t+k})$ is the household's stochastic discount factor for nominal payoffs, $Y_{s,t+k|t}=(\tilde P_{s,t}/P_{s,t+k})^{-\epsilon}Y_{s,t+k}$ is period-$(t+k)$ demand for a firm that last reset in $t$, and $\mathcal{M}\equiv\epsilon/(\epsilon-1)$ is the desired gross markup. The reset price equals the desired markup over a weighted average of expected future nominal marginal costs. Because technology is linear and all firms in the sector have the same wage and productivity marginal cost is independent of firm's own output, so $MC_{s,t+k|t}=MC_{s,t+k}$. \textbf{Since a measure $\theta_s$ of firms keep last period's price and the remaining $1-\theta_s$ all reset to $\tilde P_{s,t}$,} the sectoral price index evolves according to \textbf{(Appendix~\ref{app:calvo})}
+where $\Lambda_{t,t+k}\equiv\beta^k(C_{t+k}/C_t)^{-\sigma}(P_t/P_{t+k})$ is the household's stochastic discount factor for nominal payoffs, $Y_{s,t+k|t}=(\tilde P_{s,t}/P_{s,t+k})^{-\epsilon}Y_{s,t+k}$ is period-$(t+k)$ demand for a firm that last reset in $t$, and $\mathcal{M}\equiv\epsilon/(\epsilon-1)$ is the desired gross markup. The reset price equals the desired markup over a weighted average of expected future nominal marginal costs. Because technology is linear and all firms in the sector have the same wage and productivity marginal cost is independent of firm's own output, so $MC_{s,t+k|t}=MC_{s,t+k}$. \textbf{Since a measure $\theta_s$ of firms keep last period's price and the remaining $1-\theta_s$ all reset to $\tilde P_{s,t}$,} the sectoral price index evolves according to \textbf{(Appendix~\ref{app:calvo_priceindex})}
 \begin{equation}\label{eq:priceindexs}
 P_{s,t}^{1-\epsilon}=\theta_s\,P_{s,t-1}^{1-\epsilon}+(1-\theta_s)\,\tilde P_{s,t}^{1-\epsilon}.
 \end{equation}
@@ -264,7 +264,7 @@ Dividing by $P_{s,t}^{1-\epsilon}$ gives
 1=\theta_s\,\Pi_{s,t}^{\epsilon-1}+(1-\theta_s)\Bigl(\frac{\tilde P_{s,t}}{P_{s,t}}\Bigr)^{1-\epsilon},\qquad \Pi_{s,t}\equiv\frac{P_{s,t}}{P_{s,t-1}}.
 \] 
  
-\paragraph{Sectoral Phillips curves.} To first order around the zero-inflation steady state, \eqref{eq:mc}--\eqref{eq:priceindexs} yield one New Keynesian Phillips curve per sector (Appendix~\ref{app:calvo}):
+\paragraph{Sectoral Phillips curves.} To first order around the zero-inflation steady state, \eqref{eq:mc}--\eqref{eq:priceindexs} yield one New Keynesian Phillips curve per sector (Appendix~\ref{app:calvo_pc} and~\ref{app:mc}):
 \begin{equation}\label{eq:pc}
 \begin{aligned}
 \pi_{H,t}&=\beta\,\mathbb{E}_t\pi_{H,t+1}+\lambda_T\,mc_{H,t}, & \pi_{N,t}&=\beta\,\mathbb{E}_t\pi_{N,t+1}+\lambda_N\,mc_{N,t},\\
@@ -319,7 +319,7 @@ where $\Gamma^{j,R}$ scales the size of the R market for $j$'s goods.\footnote{T
 The second equality uses $P^R_t=Y^R_t=1$. The second term adds the non-US part of R, with weight $1-\zeta^j$, which does not face the tariff. For the euro area, $S^{E,R}_t=S^E_t$; for Denmark, $S^{D,R}_t$ is given by~\eqref{eq:tot_triangle}. The tariff raises the relative price faced by US buyers and lowers demand, whereas a deterioration of $j$'s terms of trade against R lowers that price and raises demand.
 
 \paragraph{Tariff incidence to first order.}
-Around the zero-tariff steady state, $\log(1+\tau_t)=\hat\tau_t$, and the US component accounts for the share $\zeta^j$ of U demand for $j$'s goods. To first order (Appendix~\ref{app:export}),
+Around the zero-tariff steady state, $\log(1+\tau_t)=\hat\tau_t$, and the US component accounts for the share $\zeta^j$ of U demand for $j$'s goods. To first order (Appendix~\ref{app:export_R}),
 \begin{equation}
 x_t^{j,R}=\eta\, s_t^{j,R}-\eta\,\zeta^j\hat\tau_t.
 \label{eq:export_demand_U_linear}
@@ -331,7 +331,7 @@ R demand for $j$'s goods therefore depends on the tariff only through the exposu
 X^{D,E}_t=\Gamma^{D,E}\Bigl(\frac{P^D_{H,t}}{\boldsymbol{\mathcal{E}^{D,E}_t}P^E_{T,t}}\Bigr)^{-\eta}C^E_{T,t}
 %=\Gamma^{D,E}\Bigl(S^{D,E}_t\,\mathcal{G}^E(S^E_t)\Bigr)^{\eta}C^E_{T,t}.
 \end{equation}
-Danish goods compete with all tradables in the euro area basket, so demand depends on the Danish price relative to the euro area tradable price index and is proportional to euro area tradable consumption. Because Danish goods have zero weight in the euro area basket. Its elasticity is set equal to $\eta$. To first order, $x^{D,E}_t=\eta(s^{D,E}_t+\alpha^Es^{E,R}_t)+c^E_{T,t}$ (Appendix~\ref{app:export}): 
+Danish goods compete with all tradables in the euro area basket, so demand depends on the Danish price relative to the euro area tradable price index and is proportional to euro area tradable consumption. Because Danish goods have zero weight in the euro area basket. Its elasticity is set equal to $\eta$. To first order, $x^{D,E}_t=\eta(s^{D,E}_t+\alpha^Es^{E,R}_t)+c^E_{T,t}$ (Appendix~\ref{app:export_DE}): 
 Danish exports to the euro area rise when Danish goods become cheaper relative to euro area tradables, and move one-for-one with euro area tradable consumption. The relative price has two components. The first, $s_t^{D,E}$, is the price of euro area goods relative to Danish goods. The second, $\alpha^E s^{E,R}_t$, arises because the euro area tradable bundle contains imports from R. A depreciation of the euro against the dollar raises the price of this bundle relative to Danish goods, even when the krone-euro rate is fixed. Both $s^{E,R}_t$ and $c^E_{T,t}$ are determined in the euro area block, so they are among the channels through which the euro area's exposure to the tariff reaches Denmark under the peg.
 
 % ---------------------------------------------------------------------
@@ -348,13 +348,13 @@ $P_t C_t = P_{H,t}C_{H,t} + P_{F,t}C_{F,t}
 + P_{N,t}C_{N,t}$ and the goods-market clearing
 conditions into the household budget constraint
 yields the law of motion for real net foreign
-assets (Appendix~\ref{app:nfa}):
+assets (Appendix~\ref{app:nfa_exact}):
 \begin{equation}\label{eq:nfa}
 b_t=(1+i^a_{t-1})\,\frac{\Pi^{\mathcal{E}}_t}{\Pi_t}\,b_{t-1}+\frac{P_{H,t}}{P_t}(X_t-S_t\,C_{F,t})-\Psi(b_t-\bar b).
 \end{equation}
 Net foreign assets accumulate through the gross return on past holdings, including an exchange rate valuation effect, and through the trade balance, which consists entirely of tradables, net of the adjustment cost. Because exporters receive the producer price $P_{H,t}$, the tariff affects~\eqref{eq:nfa} only through the volume of exports.
  
-\paragraph{Trade balance and net foreign assets.} Around a steady state with $\bar b=0$ and balanced trade, the adjustment cost is of second order and
+\paragraph{Trade balance and net foreign assets.} Around a steady state with $\bar b=0$ and balanced trade, the adjustment cost is of second order and (Appendix~\ref{app:nfa_linear})
 \begin{equation}\label{eq:nfalinear}
 \hat b_t=\beta^{-1}\hat b_{t-1}+\alpha\gamma\,(x_t-c_{F,t}-s_t)
 %\qquad\text{(first-order approximation)}.
