@@ -148,12 +148,8 @@ The bilateral terms of trade of economy $j$ against $k$ govern demand in each ex
 
 where $P_{k,t}^j$ is the price, in $j$'s currency, of tradables imported from $k$ and $P_{F,t}^j$ is the price index of $j$'s imported tradables. An increase in $S$ is a worsening of the terms of trade: imported goods become more expensive relative to domestically produced tradables, which lowers the economy's purchasing power over foreign goods but improves the price competitiveness of its exports.
 
-The euro area imports only from R. With $P_{H,t}^R=1$, this gives $P_{F,t}^E=\mathcal{E}_t^{E,R}$, so the euro area's effective and bilateral terms of trade coincide, $S_t^E=S_t^{E,R}=\mathcal{E}_t^{E,R}/P_{H,t}^E$. The bilateral notation $S_t^{E,R}$ is used below. Denmark imports from both the euro area and R, with the import price index
-\begin{equation}
-    P_{F,t}^D=\left[\omega_E^D\left(P_{E,t}^D\right)^{1-\vartheta}+\omega_R^D\left(P_{R,t}^D\right)^{1-\vartheta}\right]^{\frac{1}{1-\vartheta}},
-    \qquad \omega_E^D+\omega_R^D=1.
-    \label{eq:import_index_D}
-\end{equation}
+The euro area imports only from R. With $P_{H,t}^R=1$, this gives $P_{F,t}^E=\mathcal{E}_t^{E,R}$, so the euro area's effective and bilateral terms of trade coincide, $S_t^E=S_t^{E,R}=\mathcal{E}_t^{E,R}/P_{H,t}^E$. The bilateral notation $S_t^{E,R}$ is used below. 
+
 The model carries two bilateral terms of trade, $S_t^{E,R}$ and $S_t^{D,E}$. Using \eqref{eq:exchange_depreciation} and \eqref{eq:law_one_price}, the two follow the laws of motion
 \begin{align}
     S_t^{E,R} &= S_{t-1}^{E,R}\,\frac{\Pi_t^{\mathcal{E},E,R}}{\Pi_{H,t}^E},
@@ -169,6 +165,15 @@ By \eqref{eq:exchange_triangle}, \eqref{eq:law_one_price} and $P_{H,t}^R=1$, Den
     S_t^{D,R}=S_t^{D,E}\,S_t^{E,R}.
     \label{eq:tot_triangle}
 \end{equation}
+
+Denmark imports from both the euro area and R, with the import price index following from \eqref{eq:P_F} with $\mathcal{K}^D=\{E,R\}$
+
+\begin{equation}
+    P_{F,t}^D=\left[\omega_E^D\left(P_{E,t}^D\right)^{1-\vartheta}+\omega_R^D\left(P_{R,t}^D\right)^{1-\vartheta}\right]^{\frac{1}{1-\vartheta}},
+    \qquad \omega_E^D+\omega_R^D=1.
+    \label{eq:import_index_D}
+\end{equation}
+
 Substituting \eqref{eq:tot_triangle} into \eqref{eq:import_index_D}, Denmark's effective terms of trade are
 \begin{equation}
     S_t^{D}=S_t^{D,E}\left[\omega_E^D+\omega_R^D\left(S_t^{E,R}\right)^{1-\vartheta}\right]^{\frac{1}{1-\vartheta}}.
@@ -188,7 +193,7 @@ where $P_{T,t}^j$ is the price index of the tradable bundle, including imports. 
     Z_t^j=Z_{t-1}^j\,\frac{\Pi_{N,t}^j}{\Pi_{T,t}^j}.
     \label{eq:internal_relative_price_lom}
 \end{equation}
-Because $P_{T,t}^j$ contains import prices, $Z_t^j$ moves with the terms of trade even when non-tradable and domestic tradable prices move together, as they do under a common wage and equal price stickiness across sectors.
+Because $P_{T,t}^j$ contains import prices, while $P_{H,t}^j$ does not, $Z_t^j$ captures terms of trade movements that the producer-price gap $p_{N,t}^j-p_{H,t}^j$ does not.
 
 \paragraph{Price indices and inflation.}
 The nested consumption bundle, with the home--foreign tradable bundle inside the tradable--non-tradable bundle, implies that the tradable and consumer price indices can be written in terms of the two relative prices alone:
@@ -218,14 +223,8 @@ The real exchange rates of Denmark against the euro area and of the euro area ag
     =S_t^{E,R}\,\frac{P_{H,t}^E}{P_t^E},
     \label{eq:real_exchange_rate}
 \end{equation}
-where the second equalities use \eqref{eq:law_one_price} and $P_t^R=1$, and the price ratios follow from \eqref{eq:PT_ratio} and\eqref{eq:CPI_ratio}. An increase is a real depreciation. $Q_t^{D,E}$ enters the Danish households' optimality condition for the euro bond, and $Q_t^{E,R}$ plays the same role for the euro area's dollar bond. 
-Unlike in the one-sector model of \citet{GaliMonacelli2005}, the real exchange rate is not proportional to the terms of trade, because consumer prices also contain non-tradables. Under the peg, $Q_t^{D,E}$ adjusts only through differences in CPI inflation. 
-
-\begin{comment}
-    \subsection{Government}\label{sec:government}
-OVERVEJ AT IMPLEMENTER SÅ DER KAN LAVES FINANSPOLITIK.
-The government of each economy purchases a constant real quantity $G_N\ge0$ of the non-tradable good and balances its budget with lump-sum taxes, $T_t=P_{N,t}G_N$. Government purchases are allocated across varieties with the same CES aggregator as household consumption, so they leave the demand curve facing an individual non-tradable firm unchanged. Sector-specific government spending financed by lump-sum taxes is also a feature of \citet{Rabanal2009}, where it is a source of demand shocks; here $G_N$ is constant and not a source of shocks. The restriction to non-tradables is motivated by \citet{Druedahl2026}, who assume that 80\% of public spending falls on non-tradables. Its role is to separate the non-tradable share in production from the non-tradable share in private consumption in the steady state (Section~\ref{sec:steadystate}). Because the government buys only domestically produced non-tradables, it does not enter the trade balance. Government purchases can be switched off by setting $g_N\equiv G_N/\bar C=0$.
-\end{comment}
+where the second equalities use \eqref{eq:law_one_price} and $P_t^R=1$, and the price ratios follow from \eqref{eq:PT_ratio} and \eqref{eq:CPI_ratio}. An increase is a real depreciation. $Q_t^{D,E}$ enters the Danish households' optimality condition for the euro bond, and $Q_t^{E,R}$ plays the same role for the euro area's dollar bond. 
+Unlike in the one-sector model of \citet{GaliMonacelli2005}, the real exchange rate is not proportional to the terms of trade, because consumer prices also contain non-tradables. Under the peg, $Q_t^{D,E}$ adjusts only through differences in CPI inflation(Appendix \ref{app:relative_prices}).
 
 \subsection{Firms}\label{sec:firms}
  
@@ -233,10 +232,10 @@ The government of each economy purchases a constant real quantity $G_N\ge0$ of t
 \[
 Y_{s,t}(i)=A_{s,t}\,N_{s,t}(i),
 \]
-where $A_{s,t}$ is sector-specific productivity. Productivity is held constant at $\bar A_s$, since i focus on a tariff shock only. 
+where $A_{s,t}$ is sector-specific productivity. Productivity is held constant at $\bar A_s$, since I focus on a tariff shock only. 
 %It is retained in the notation because it governs the steady-state relative price of non-tradables.
  
-\paragraph{Labour market.} Labour is perfectly mobile across sectors within a country, so both sectors pay the common nominal wage $W_t$. Labour-market clearing requires
+\paragraph{Labour market.} Labour is perfectly mobile across sectors within a country, so both sectors pay the common nominal wage $W_t$. Labour market clearing requires
 \begin{equation}\label{eq:labour}
 N_t=\frac{Y_{H,t}}{A_{H,t}}+\frac{Y_{N,t}}{A_{N,t}},
 \end{equation}
