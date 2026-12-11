@@ -10,7 +10,7 @@ the regions are labelled D, E and R, the structure applies to any small economy
 that pegs to an anchor which is itself exposed to a shock originating in a third 
 region. \\
 
-Denmark is small relative to both the euro area and the rest of the world, so all euro area and rest of the world variables are exogenous from Denmark's point of view, as for the small open economy in \citet{GaliMonacelli2005}. Danish goods therefore have zero weight in the consumption baskets of the other two regions. For Denmark, however, exports to both regions are a major source of demand. The euro area is in turn treated as small relative to the rest of the world. Transmission therefore runs only one way: from the rest of the world to the euro area, and from both to Denmark, never in reverse. The rest of the worlds variables are held constant, with $P^R =Y^R=1$ and $i^R=\bar{i}^R$, even though the tariff originates there. This rules out any response of US prices, activity or monetary policy to the tariff and isolates transmission through Denmark and the euro area. This assumption is discussed in Section \ref{sec:ea_small}.  \\
+Denmark is small relative to both the euro area and the rest of the world, so all euro area and rest of the world variables are exogenous from Denmark's point of view, as for the small open economy in \citet{GaliMonacelli2005}. Danish goods therefore have zero weight in the consumption baskets of the other two regions. For Denmark, however, exports to both regions are a source of demand. The euro area is also treated as small relative to the rest of the world. Transmission therefore runs only one way: from the rest of the world to the euro area, and from both to Denmark, never in reverse. The rest of the worlds variables are held constant, with $P^R =Y^R=1$ and $i^R=\bar{i}^R$, even though the tariff originates there. This rules out any response of US prices, activity or monetary policy to the tariff and isolates transmission through Denmark and the euro area. This assumption is discussed in Section \ref{sec:ea_small}.  \\
 
 The euro area is determined by its own two-sector New Keynesian block and its own Taylor rule. The euro area block is determined independently of Denmark, and Denmark takes the equilibrium paths of the euro area policy rate, terms of trade, producer-price inflation and tradable consumption as given. 
 
@@ -20,7 +20,7 @@ Denmark uses the krone, the euro area uses the euro, and the rest of the world u
     \mathcal{E}_t^{D,R}=\mathcal{E}_t^{D,E}\,\mathcal{E}_t^{E,R}.
     \label{eq:exchange_triangle}
 \end{equation}
-Under an inflation-targeting Taylor rule, price levels and nominal exchange rates contain a unit root \citep[cf.][]{GaliMonacelli2005}. The model is therefore written in terms of gross depreciation rates, defined analogously to gross inflation rates,
+Under an inflation-targeting Taylor rule, price levels and nominal exchange rates contain a unit root \citep{GaliMonacelli2005}. The model is therefore written in terms of gross depreciation rates, defined analogously to gross inflation rates,
 \begin{equation}
     \Pi_t^{\mathcal{E},j,k}
     \equiv
@@ -28,7 +28,7 @@ Under an inflation-targeting Taylor rule, price levels and nominal exchange rate
     \qquad (j,k)\in\{(D,E),(E,R),(D,R)\}.
     \label{eq:exchange_depreciation}
 \end{equation}
-By \eqref{eq:exchange_triangle}, $\Pi_t^{\mathcal{E},D,R}=\Pi_t^{\mathcal{E},D,E}\,\Pi_t^{\mathcal{E},E,R}$. The euro floats against the dollar. Under the Danish peg, $\Pi_t^{\mathcal{E},D,E}=1$ for all $t$, so the krone moves one-for-one with the euro against the dollar. Since the krone--euro rate starts at its steady-state value, the peg also fixes its level.
+By \eqref{eq:exchange_triangle}, $\Pi_t^{\mathcal{E},D,R}=\Pi_t^{\mathcal{E},D,E}\,\Pi_t^{\mathcal{E},E,R}$. The euro floats against the dollar. Under the Danish peg, $\Pi_t^{\mathcal{E},D,E}=1$ for all $t$, so the krone moves one-for-one with the euro against the dollar. Since the krone--euro rate starts at its steady state value, the peg also fixes its level.
 
 
 \subsection{Households}
@@ -38,7 +38,7 @@ The household maximises
 \[
 \mathbb{E}_0\sum_{t=0}^{\infty}\beta^t\left(\frac{C_t^{1-\sigma}-1}{1-\sigma}-\frac{N_t^{1+\varphi}}{1+\varphi}\right),
 \]
-subject to the sequence of budget constraints \eqref{eq:Budget_contraint} and a no-Ponzi condition. $C_t$ is aggregate consumption, $N_t$ total hours, $\beta\in(0,1)$ the discount factor, $\sigma>0$ the inverse intertemporal elasticity of substitution and $\varphi\ge0$ the inverse Frisch elasticity. An optimal plan must allocate any given level of $C_t$ across goods at minimum cost. This intratemporal problem is described below.
+subject to the sequence of budget constraints \eqref{eq:Budget_contraint} and a no-Ponzi condition. $C_t$ is aggregate consumption, $N_t$ total hours, $\beta\in(0,1)$ the discount factor, $\sigma>0$ the inverse intertemporal elasticity of substitution and $\varphi\ge0$ the inverse Frisch elasticity. 
 
 Aggregate consumption is a nested CES aggregate with four layers: tradables versus 
 non-tradables; within tradables, home-produced versus imported goods; within imports, goods from different source regions; and within each domestic sector, individual varieties. The outer layer combines tradable $(C_{T,t})$ and non-tradable consumption $C_{N,t}$,
@@ -54,7 +54,7 @@ C_{T,t}=\Bigl[(1-\alpha)^{\frac{1}{\eta}}C_{H,t}^{\frac{\eta-1}{\eta}}+\alpha^{\
 \qquad
 C_{F,t}=\Bigl[\textstyle\sum_{k\in\mathcal{K}}\omega_k^{\frac{1}{\vartheta}}C_{k,t}^{\frac{\vartheta-1}{\vartheta}}\Bigr]^{\frac{\vartheta}{\vartheta-1}},
 \]
-where $\alpha\in[0,1)$ is the import share within the tradable bundle, $\eta>0$ the elasticity between home and imported tradables, $\omega_k$ the weight of import source $k$ ($\sum_k\omega_k=1$) and $\vartheta>0$ the elasticity across sources. Denmark imports from $\mathcal{K}^D=\{E,R\}$; the euro area imports only from $\mathcal{K}^E=\{R\}$, because Danish goods have zero weight in the basket. 
+where $\alpha\in[0,1)$ is the import share within the tradable bundle, $\eta>0$ the elasticity between home and imported tradables, $\omega_k$ is the weight of import source $k$ ($\sum_k\omega_k=1$) and $\vartheta>0$ the elasticity across sources. Denmark imports from $\mathcal{K}^D=\{E,R\}$; the euro area imports only from $\mathcal{K}^E=\{R\}$, because Danish goods have zero weight in the basket. 
 
 Home produced tradables ($C_{H,t}$) and non-tradable ($C_{N,t}$) are CES aggregates over the varieties produced domestically in each sector,
 \begin{equation}
@@ -62,7 +62,7 @@ C_{s,t}=\left[\int_0^1 C_{s,t}(i)^{\frac{\epsilon-1}{\epsilon}}\,di\right]^{\fra
 \end{equation}
 with a constant within-sector elasticity $\epsilon>1$, common across sectors and economies.
 
-Expenditure minimisation at each layer (Appendix~\ref{app:consumption_demand}) yields the demand functions
+Given aggregate consumption, the household must allocate any given level of $C_t$ across goods at minimum cost. Expenditure minimisation at each layer (Appendix~\ref{app:consumption_demand}) yields the demand functions
 \begin{align}
 C_{T,t}=\gamma\Bigl(\tfrac{P_{T,t}}{P_t}\Bigr)^{-\xi}C_t,\qquad
 C_{N,t}=(1-\gamma)\Bigl(\tfrac{P_{N,t}}{P_t}\Bigr)^{-\xi}C_t,\\
@@ -77,20 +77,20 @@ P_t&=\left[(1-\gamma) P_{N,t}^{1-\xi}+\gamma P_{T,t}^{1-\xi}\right]^{\frac{1}{1-
 P_{T,t}&=\left[(1-\alpha)P_{H,t}^{1-\eta}+\alpha P_{F,t}^{1-\eta}\right]^{\frac{1}{1-\eta}}, \label{eq:P_T}\\
 P_{F,t}&=\left[\sum_{k\in\mathcal{K}}\omega_k P_{k,t}^{1-\vartheta}\right]^{\frac{1}{1-\vartheta}}. \label{eq:P_F}
 \end{align}
-Here $P_t$ is the consumer price index (CPI), $P_{T,t}$ the price index of the tradable bundle and $P_{F,t}$ the import price index. Each demand function allocates spending according to a relative price and the elasticity of the relevant layer. Because no tariff applies to imports into $D$ or $E$, all prices are ex-tariff prices.
+Here $P_t$ is the consumer price index (CPI), $P_{T,t}$ the price index of the tradable bundle and $P_{F,t}$ the import price index. Each demand function allocates spending according to a relative price and the elasticity of the relevant layer. Because no tariff applies to imports into $D$ or $E$, all prices are ex-tariff prices.\\
 
 When $\gamma=1$, the outer layer collapses to $C_t=C_{T,t}$ and $P_t=P_{T,t}$, and the household's problem coincides with the one-sector case.
 
 \subsection{Financial markets}
-Following the incomplete-markets extension in \citet{Monacelli2025}, households trade two types of nominal riskless bonds: a domestic-currency bond $B_t$ with return $1+i_t$, and an international bond $B^a_t$ with return $1+i^a_t$, denominated in the currency of the economy's anchor. The Danish international bond is denominated in euro, so $i^a_t=i^E_t$ is the ECB policy rate and the relevant exchange rate is $\mathcal{E}^{D,E}_t$. The euro area international bond is denominated in dollars, so $i^a_t=\bar\imath^R$ is constant and the relevant exchange rate is $\mathcal{E}^{E,R}_t$. Write $\mathcal{E}_t$ for the relevant exchange rate and let $b_t\equiv\mathcal{E}_tB^a_t/P_t$ denote real net foreign assets (NFA) in units of domestic consumption.
+Following the incomplete-markets extension in \citet{Monacelli2025}, households trade two types of nominal riskless bonds: a domestic-currency bond $B_t$ with return $1+i_t$, and an international bond $B^a_t$ with return $1+i^a_t$, denominated in the currency of the economy's anchor. The Danish international bond is denominated in euro, so $i^a_t=i^E_t$ is the ECB policy rate and the relevant exchange rate is $\mathcal{E}^{D,E}_t$. The euro area international bond is denominated in dollars, so $i^a_t=\bar\imath^R$ is constant and the relevant exchange rate is $\mathcal{E}^{E,R}_t$. Writing $\mathcal{E}_t$ for the relevant exchange rate and letting $b_t\equiv\mathcal{E}_tB^a_t/P_t$ denote real net foreign assets (NFA) in units of domestic consumption.
 
 To ensure a stationary net foreign asset position, households pay a portfolio adjustment cost $\Psi(b_t-\bar b)$ in units of consumption, where $\Psi(\cdot)$ is strictly convex with
 \[
 \Psi(0)=\Psi'(0)=0,\qquad \psi_b\equiv\Psi''(0)>0.
 \]
-This specification follows \citet{Monacelli2025}, who follows \citet{SchmittGroheUribe2003}. As in Monacelli, no functional form is needed beyond these properties. The steady-state position is $\bar b=0$, and productivity is normalised so that steady-state consumption equals one $(\bar{C}=1)$. Hence $b_t$ also measures the position as a share of steady-state consumption.
+This specification follows \citet{Monacelli2025}, who follows \citet{SchmittGroheUribe2003}. No functional form is needed beyond these properties. The steady state position is $\bar b=0$, so $b_t$ cannot be log-linearised, its deviation is instead measured in levels, $\hat b_t\equiv b_t-\bar b$. Since steady-state consumption and output are normalised to one ($\bar C=\bar Y=1$), $\hat b_t$ can be read as net foreign assets as a share of steady-state output. 
 
-In nominal terms and domestic currency,
+The household's budget constraint, in nominal terms and domestic currency is,
 \begin{equation}
     P_t C_t+B_t+\mathcal{E}_t B^a_t+P_t\,\Psi(b_t-\bar b)
     = (1+i_{t-1}) B_{t-1}
@@ -98,8 +98,7 @@ In nominal terms and domestic currency,
     +W_tN_t+\mathrm{Div}_t. \label{eq:Budget_contraint}
 \end{equation}
 
-where $W_t$ is the nominal wage. Labour is immobile across countries, so $W_t$ is the wage paid in economy $j$ only. $\mathrm{Div}_t$ denotes nominal profits of domestic firms in both sectors.
-The budget constraint does not include transfers of tariff revenue.
+where $W_t$ is the nominal wage. Labour is immobile across countries, so $W_t$ is the wage paid in economy $j$ only. $\mathrm{Div}_t$ denotes nominal profits of domestic firms in both sectors. The budget constraint does not include transfers of tariff revenue.
 
 The household's first-order conditions (Appendix~ \ref{app:household_foc}) are the intratemporal labour-supply condition and two Euler equations:
 
@@ -108,7 +107,7 @@ The household's first-order conditions (Appendix~ \ref{app:household_foc}) are t
 1&=\beta(1+i_t)\,\mathbb{E}_t\!\left[\left(\frac{C_{t+1}}{C_t}\right)^{-\sigma}\frac{P_t}{P_{t+1}}\right], \label{eq:euler_dom}\\
 1&=\beta\,\frac{1+i^a_t}{1+\Psi'(b_t-\bar{b})}\,\mathbb{E}_t\!\left[\left(\frac{C_{t+1}}{C_t}\right)^{-\sigma}\frac{P_t}{P_{t+1}}\frac{\mathcal{E}_{t+1}}{\mathcal{E}_t}\right]. \label{eq:euler_int}
 \end{align}
-where $P_{t+1}/P_t$ is gross CPI inflation. Equation~\eqref{eq:euler_int} is the international Euler equation. The term $1+\Psi'(b_t-\bar b)$ is an endogenous premium: when the economy holds more foreign assets than in the steady state, the effective return on further saving abroad falls, and vice versa. \\
+where $P_{t+1}/P_t$ is gross CPI inflation. Equation \ref{eq:euler_dom} is the domestic Euler equation. Equation~\eqref{eq:euler_int} is the international Euler equation. The term $1+\Psi'(b_t-\bar b)$ is an endogenous premium: when the economy holds more foreign assets than in the steady state, the effective return on further saving abroad falls, and vice versa. \\
 %Because markets are incomplete, there is no risk-sharing condition linking consumption to the real exchange rate. Consumption is governed by~\eqref{eq:euler}, and net foreign assets are an endogenous state variable of each block.
 
 
@@ -122,11 +121,12 @@ where $\hat\imath_t\equiv\log(1+i_t)-\log(1+\bar\imath)$, $\Delta e_t\equiv\log\
 The portfolio adjustment cost introduces an endogenous wedge between domestic and foreign bond returns. A decline in net foreign assets raises the domestic interest rate relative to the foreign rate, for a given expected exchange rate movement. This mechanism helps ensure stationarity of net foreign assets under incomplete financial markets.
 
 For Denmark, the fixed exchange rate against the euro implies that expected depreciation is zero, resulting in the Danish policy rate to follow the ECB rate, but with deviations from the net foreign asset position.
+
 \subsection{Prices and Relative Prices}
 \label{sec:prices}
 
 \paragraph{Producer-currency pricing.}
-Firms set prices in their own currency, the law of one price holds for tradable goods, and exchange-rate pass-through into import prices is complete, as in \citet{GaliMonacelli2005}. The price in currency $j$ of the tradable good produced in economy $k$ is therefore
+Firms set prices in their own currency, the law of one price holds for tradable goods, and exchange rate pass-through into import prices is complete, as in \citet{GaliMonacelli2005}. The price in currency $j$ of the tradable good produced in economy $k$ is therefore
 \begin{equation}
     P_{k,t}^j=\mathcal{E}_t^{j,k}\,P_{H,t}^k,
     \label{eq:law_one_price}
@@ -137,14 +137,16 @@ The tariff does not enter these prices. It is levied by the United States on imp
 %\citet{Monacelli2025} makes the same distinction between the ex-tariff relative price of imports and the cum-tariff terms of trade.
 
 \paragraph{Terms of trade.}
-The bilateral terms of trade of economy $j$ against $k$, and the effective terms of trade of economy $j$, are
+The bilateral terms of trade of economy $j$ against $k$ govern demand in each export market, and the effective terms of trade of economy $j$, are an import weighted average across import sources. They are defined as
+
 \begin{equation}
     S_t^{j,k}\equiv\frac{P_{k,t}^j}{P_{H,t}^j},
     \qquad
     S_t^j\equiv\frac{P_{F,t}^j}{P_{H,t}^j},
     \label{eq:bilateral_tot}
 \end{equation}
-where $P_{F,t}^j$ is the price index of $j$'s imported tradables. An increase is a deterioration of the terms of trade: imported goods become more expensive relative to domestically produced tradables.
+
+where $P_{k,t}^j$ is the price, in $j$'s currency, of tradables imported from $k$ and $P_{F,t}^j$ is the price index of $j$'s imported tradables. An increase in $S$ is a worsening of the terms of trade: imported goods become more expensive relative to domestically produced tradables, which lowers the economy's purchasing power over foreign goods but improves the price competitiveness of its exports.
 
 The euro area imports only from R. With $P_{H,t}^R=1$, this gives $P_{F,t}^E=\mathcal{E}_t^{E,R}$, so the euro area's effective and bilateral terms of trade coincide, $S_t^E=S_t^{E,R}=\mathcal{E}_t^{E,R}/P_{H,t}^E$. The bilateral notation $S_t^{E,R}$ is used below. Denmark imports from both the euro area and R, with the import price index
 \begin{equation}
@@ -314,7 +316,7 @@ X^{j,R}_t&=\Gamma^{j,R}\!\left[\zeta^j\Bigl(\frac{(1+\tau_t)\,P^j_{H,t}}{\mathca
 &=\Gamma^{j,R}\bigl(S^{j,R}_t\bigr)^{\eta}\Bigl[\zeta^j(1+\tau_t)^{-\eta}+1-\zeta^j\Bigr],
 \end{aligned}
 \end{equation}
-where $\Gamma^{j,R}$ scales the size of the R market for $j$'s goods.\footnote{The scale parameters $\Gamma^{j,R}$ and $\Gamma^{D,E}$ play no role in the log-linearised model. They are set so that steady-state trade is balanced, $\bar X^j=\bar C^j_F$, and Danish exports are split across destinations according to $\chi^D_E$ and $\chi^D_R$.}
+where $\Gamma^{j,R}$ scales the size of the R market for $j$'s goods.\footnote{The scale parameters $\Gamma^{j,R}$ and $\Gamma^{D,E}$ play no role in the log-linearised model. They are set so that steady state trade is balanced, $\bar X^j=\bar C^j_F$, and Danish exports are split across destinations according to $\chi^D_E$ and $\chi^D_R$.}
 The second equality uses $P^R_t=Y^R_t=1$. The second term adds the non-US part of R, with weight $1-\zeta^j$, which does not face the tariff. For the euro area, $S^{E,R}_t=S^E_t$; for Denmark, $S^{D,R}_t$ is given by~\eqref{eq:tot_triangle}. The tariff raises the relative price faced by US buyers and lowers demand, whereas a deterioration of $j$'s terms of trade against R lowers that price and raises demand.
 
 \paragraph{Tariff incidence to first order.}
@@ -351,17 +353,17 @@ assets (Appendix~\ref{app:nfa}):
 \begin{equation}\label{eq:nfa}
 b_t=(1+i^a_{t-1})\,\frac{\Pi^{\mathcal{E}}_t}{\Pi_t}\,b_{t-1}+\frac{P_{H,t}}{P_t}(X_t-S_t\,C_{F,t})-\Psi(b_t-\bar b).
 \end{equation}
-Net foreign assets accumulate through the gross return on past holdings, including an exchange-rate valuation effect, and through the trade balance, which consists entirely of tradables, net of the adjustment cost. Because exporters receive the producer price $P_{H,t}$, the tariff affects~\eqref{eq:nfa} only through the volume of exports.
+Net foreign assets accumulate through the gross return on past holdings, including an exchange rate valuation effect, and through the trade balance, which consists entirely of tradables, net of the adjustment cost. Because exporters receive the producer price $P_{H,t}$, the tariff affects~\eqref{eq:nfa} only through the volume of exports.
  
 \paragraph{Trade balance and net foreign assets.} Around a steady state with $\bar b=0$ and balanced trade, the adjustment cost is of second order and
 \begin{equation}\label{eq:nfalinear}
 \hat b_t=\beta^{-1}\hat b_{t-1}+\alpha\gamma\,(x_t-c_{F,t}-s_t)
 %\qquad\text{(first-order approximation)}.
 \end{equation}
-The coefficient $\alpha\gamma$ is the steady-state import share of consumption, so a larger non-tradable share scales down the effect of a given trade imbalance on net foreign assets. 
+The coefficient $\alpha\gamma$ is the steady state import share of consumption, so a larger non-tradable share scales down the effect of a given trade imbalance on net foreign assets. 
 %For the euro area, substituting~\eqref{eq:Xlinear} and the first-order import demand gives $x_t-c_{F,t}-s_t=[\eta(2-\alpha)-1]s_t-c_t-\xi(1-\gamma)z_t-\eta\zeta\hat\tau_t$ (Appendix~\ref{app:nfa}). A terms-of-trade depreciation improves the trade balance if $\eta(2-\alpha)>1$, a Marshall--Lerner-type condition, and the tariff worsens it in proportion to $\zeta^E$.
  
-\paragraph{GDP.} Real GDP is measured at steady-state prices. Since all steady-state relative prices equal one,
+\paragraph{GDP.} Real GDP is measured at steady state prices. Since all steady state relative prices equal one,
 \begin{equation}\label{eq:gdp}
 Y_t=Y_{H,t}+Y_{N,t},\qquad y_t=\gamma \,y_{H,t}+(1-\gamma)\,y_{N,t}\quad\text{(first-order approximation)}. \end{equation}
 
@@ -373,7 +375,7 @@ The model is approximated around a deterministic steady state with zero inflatio
 \[
 \bar S^{j,k}=\bar S^j=\bar Z^j=1.
 \]
-Together with a common markup across sectors, this requires equal productivity in tradable and non-tradable production, $\bar A_H=\bar A_N\equiv A$. The steady-state real marginal cost is therefore $1/\mathcal{M}$, and the real wage is $A/\mathcal{M}$. The Euler equations imply a common steady-state nominal interest rate, $1+\bar\imath=1+\bar\imath^a=1/\beta$. The productivity level $A$ is chosen to normalize aggregate consumption to $\bar C=1$. 
+Together with a common markup across sectors, this requires equal productivity in tradable and non-tradable production, $\bar A_H=\bar A_N\equiv A$. The steady state real marginal cost is therefore $1/\mathcal{M}$, and the real wage is $A/\mathcal{M}$. The Euler equations imply a common steady state nominal interest rate, $1+\bar\imath=1+\bar\imath^a=1/\beta$. The productivity level $A$ is chosen to normalize aggregate consumption to $\bar C=1$. 
 
 \paragraph{Consumption and production.}
 With all relative prices equal to one, the CES demand functions imply that a share $\gamma$ of private consumption is allocated to tradable goods, while the remaining share $1-\gamma$ is allocated to non-tradables:
@@ -405,7 +407,7 @@ Aggregate output in the steady state is therefore
 \end{equation}
 
 \paragraph{Sectoral employment shares.}
-With linear production technology and equal productivity across sectors, the steady-state employment shares coincide with the corresponding output shares:
+With linear production technology and equal productivity across sectors, the steady state employment shares coincide with the corresponding output shares:
 \begin{equation}
     \frac{\bar{N}_H}{\bar{N}}
     = \frac{\bar{Y}_H}{\bar{Y}} = \gamma,
@@ -446,12 +448,12 @@ Because the rule responds to CPI inflation, it inherits the leaning against term
 \subsection{The Danish block}\label{sec:dkblock}
 
 \paragraph{Trade structure.}
-Denmark imports tradables from the euro area and from R, $\mathcal{K}^D=\{E,R\}$, with source weights $\omega^D_E$ and $\omega^D_R=1-\omega^D_E$, and exports to both, with steady-state destination shares $\chi^D_E$ and $\chi^D_R=1-\chi^D_E$. 
+Denmark imports tradables from the euro area and from R, $\mathcal{K}^D=\{E,R\}$, with source weights $\omega^D_E$ and $\omega^D_R=1-\omega^D_E$, and exports to both, with steady state destination shares $\chi^D_E$ and $\chi^D_R=1-\chi^D_E$. 
 %Since the model contains only three regions, all trade outside the D--E pair is assigned to U, so $\chi^D_U$ and $\omega^D_U$ are calibrated as extra-euro-area shares (Table~\ref{tab:params}). 
 Tariff exposure is restricted to the US share through $\zeta^D$. Denmark's international bond is denominated in euro, so the relevant foreign rate is the ECB rate $i^E_t$.
 
 %\paragraph{Composition and stickiness.}
-%The non-tradable consumption share $\gamma_N^j$, the non-tradable share of value added $\nu_N^j$, the implied government share $g_N^j$ in~\eqref{eq:nuN_gN} and openness $\alpha^j$ are economy specific. \citet{LombardoRavenna2014} find that the cost of an exchange-rate peg is strongly correlated with the non-tradable share of consumption, but in general not with aggregate openness. This motivates allowing these shares to differ between Denmark and the euro area. Their theoretical result holds conditional on the share of imported intermediate inputs, a channel from which the present model abstracts. The tradable Calvo parameter $\theta_T$ is common to both economies, while $\theta^D_N$ and $\theta^E_N$ differ from $\theta_T$ and from each other. This follows \citet{Rabanal2009}, who estimates similar tradable-sector Calvo parameters for Spain and the rest of the euro area but stickier non-tradable sectors, with prices reset about every three quarters in Spain and every six in the rest of the euro area.
+%The non-tradable consumption share $\gamma_N^j$, the non-tradable share of value added $\nu_N^j$, the implied government share $g_N^j$ in~\eqref{eq:nuN_gN} and openness $\alpha^j$ are economy specific. \citet{LombardoRavenna2014} find that the cost of an exchange rate peg is strongly correlated with the non-tradable share of consumption, but in general not with aggregate openness. This motivates allowing these shares to differ between Denmark and the euro area. Their theoretical result holds conditional on the share of imported intermediate inputs, a channel from which the present model abstracts. The tradable Calvo parameter $\theta_T$ is common to both economies, while $\theta^D_N$ and $\theta^E_N$ differ from $\theta_T$ and from each other. This follows \citet{Rabanal2009}, who estimates similar tradable-sector Calvo parameters for Spain and the rest of the euro area but stickier non-tradable sectors, with prices reset about every three quarters in Spain and every six in the rest of the euro area.
 
 \paragraph{Exposure to the tariff.}
 The euro area is exposed to the tariff only directly, through US demand for its tradables. Denmark is exposed directly, but also indirectly through the euro area via four channels:
@@ -481,7 +483,7 @@ For Denmark I study three monetary regimes. In all of them, the ECB follows the 
 \begin{equation}\label{eq:ppirule}
 i^D_t=\rho+\phi_\pi\,\pi^D_{Y,t},\qquad \phi_\pi>1,
 \end{equation}
-where $\pi^D_{Y,t}$ is inflation of all domestically produced goods, with steady-state value-added weights,
+where $\pi^D_{Y,t}$ is inflation of all domestically produced goods, with steady state value-added weights,
 \begin{equation}\label{eq:ppiY}
 \pi^D_{Y,t}=\gamma^D\,\pi^D_{H,t}+(1-\gamma^D)\,\pi^D_{N,t}.
 \end{equation}
