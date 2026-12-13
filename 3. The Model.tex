@@ -255,7 +255,7 @@ where $Y_{N,t}=C_{N,t}$ and $Y_{H,t}$ is total demand for the home tradable from
 \begin{equation}\label{eq:calvo}
 \mathbb{E}_t\sum_{k=0}^{\infty}\theta_s^k\,\Lambda_{t,t+k}\,Y_{s,t+k|t}\bigl(\tilde P_{s,t}-\mathcal{M}\,MC_{s,t+k}\bigr)=0,
 \end{equation}
-where $\Lambda_{t,t+k}\equiv\beta^k(C_{t+k}/C_t)^{-\sigma}(P_t/P_{t+k})$ is the household's stochastic discount factor for nominal payoffs, $Y_{s,t+k|t}=(\tilde P_{s,t}/P_{s,t+k})^{-\epsilon}Y_{s,t+k}$ is period-$(t+k)$ demand for a firm that last reset in $t$, and $\mathcal{M}\equiv\epsilon/(\epsilon-1)$ is the desired gross markup. The reset price equals the desired markup over a weighted average of expected future nominal marginal costs. Because technology is linear and all firms in the sector have the same wage and productivity marginal cost is independent of firm's own output, so $MC_{s,t+k|t}=MC_{s,t+k}$. \textbf{Since a measure $\theta_s$ of firms keep last period's price and the remaining $1-\theta_s$ all reset to $\tilde P_{s,t}$,} the sectoral price index evolves according to \textbf{(Appendix~\ref{app:calvo_priceindex})}
+where $\Lambda_{t,t+k}\equiv\beta^k(C_{t+k}/C_t)^{-\sigma}(P_t/P_{t+k})$ is the household's stochastic discount factor for nominal payoffs, $Y_{s,t+k|t}=(\tilde P_{s,t}/P_{s,t+k})^{-\epsilon}Y_{s,t+k}$ is period-$(t+k)$ demand for a firm that last reset in $t$, and $\mathcal{M}\equiv\epsilon/(\epsilon-1)$ is the desired gross markup. The reset price equals the desired markup over a weighted average of expected future nominal marginal costs. Because technology is linear and all firms in the sector have the same wage and productivity marginal cost is independent of firm's own output, so $MC_{s,t+k|t}=MC_{s,t+k}$. Since a measure $\theta_s$ of firms keep last period's price and the remaining $1-\theta_s$ all reset to $\tilde P_{s,t}$, the sectoral price index evolves according to (Appendix~\ref{app:calvo_priceindex})
 \begin{equation}\label{eq:priceindexs}
 P_{s,t}^{1-\epsilon}=\theta_s\,P_{s,t-1}^{1-\epsilon}+(1-\theta_s)\,\tilde P_{s,t}^{1-\epsilon}.
 \end{equation}
@@ -290,9 +290,7 @@ which is a first-order approximation. With a common wage and linear technologies
 % ---------------------------------------------------------------------
 \subsection{Tariff and export demand} \label{sec:exportdemand}
 %NÆVN AT DEN ER UANNOUNCED 
-The United States imposes a tariff on its imports from D and E. From the perspective of the exporting economies, this is an export tariff. The tariff is unilateral: neither the European Union nor Denmark retaliates, so there are no import tariffs in D or E. 
-%Revenue accrues to the US government and is not rebated to households in D or E. 
-%This differs from the import-tariff case in \citet{Monacelli2025}, where revenue is rebated lump-sum to domestic households. For the exporting economies the tariff therefore acts purely as a wedge on foreign demand.
+The United States imposes a tariff on its imports from Denmark and the euro area. From the perspective of the exporting economies, this is an export tariff. The tariff is unilateral: neither the euro area nor Denmark retaliates, so there are no import tariffs for them. 
 
 Let $\tau_t\ge 0$ denote the tariff rate and $\hat\tau_t\equiv\log(1+\tau_t)$. The tariff is temporary and follows an AR(1) process around a zero-tariff steady state,
 \begin{equation}\label{eq:tariff}
@@ -303,7 +301,7 @@ Let $\tau_t\ge 0$ denote the tariff rate and $\hat\tau_t\equiv\log(1+\tau_t)$. T
 \begin{equation}\label{eq:exposure}
 \zeta^j\in[0,1],\qquad j\in\{D,E\},
 \end{equation}
-and is defined as the US share of block $j$'s exports to R adjusted for the effective tariff rate. The tariff is assumed to apply at the rate $\tau_t$ to all exports to the United States, so $\zeta^j$ is the share of $j$'s exports to R that is subject to the tariff. Restricting exposure to the US share is essential for the euro area: since all extra-euro-area trade is assigned to R, omitting it would expose the euro area to the tariff on all of its extra-euro-area exports. Section~\ref{sec:exportdemand} shows that, to first order, R demand for $j$'s goods depends on the tariff only through $\zeta^j$.
+and is defined as the US share of block $j$'s exports to R adjusted for the effective tariff rate. The tariff is assumed to apply at the rate $\tau_t$ to all exports to the US, so $\zeta^j$ is the share of $j$'s exports to R that is subject to the tariff. Restricting exposure to the US share is essential for the euro area: since all extra-euro-area trade is assigned to R, omitting it would expose the euro area to the tariff on all of its extra-euro-area exports. %Section~\ref{sec:exportdemand} shows that, to first order, R demand for $j$'s goods depends on the tariff only through $\zeta^j$.
 
 Setting $\zeta^E=0$ leaves the euro area unaffected, so that Denmark pegs to an anchor that is not itself hit by the shock. This is the classic peg considered by \citet{Monacelli2025}. Setting $\zeta^E>0$ makes the anchor itself exposed, and Denmark then imports the euro area's policy response through the peg. %The mismatch between the origin of the shock (the United States, within R) and Denmark's monetary anchor (the euro area) is therefore a deliberate feature of the model. It is the asymmetric-exposure mechanism that the thesis investigates.
 % 
@@ -319,25 +317,25 @@ where $\Gamma^{j,R}$ scales the size of the R market for $j$'s goods.\footnote{T
 The second equality uses $P^R_t=Y^R_t=1$. The second term adds the non-US part of R, with weight $1-\zeta^j$, which does not face the tariff. For the euro area, $S^{E,R}_t=S^E_t$; for Denmark, $S^{D,R}_t$ is given by~\eqref{eq:tot_triangle}. The tariff raises the relative price faced by US buyers and lowers demand, whereas a deterioration of $j$'s terms of trade against R lowers that price and raises demand.
 
 \paragraph{Tariff incidence to first order.}
-Around the zero-tariff steady state, $\log(1+\tau_t)=\hat\tau_t$, and the US component accounts for the share $\zeta^j$ of U demand for $j$'s goods. To first order (Appendix~\ref{app:export_R}),
+Around the zero-tariff steady state, $\log(1+\tau_t)=\hat\tau_t$, and the US component accounts for the share $\zeta^j$ of R demand for $j$'s goods. To first order (Appendix~\ref{app:export_R}),
 \begin{equation}
 x_t^{j,R}=\eta\, s_t^{j,R}-\eta\,\zeta^j\hat\tau_t.
 \label{eq:export_demand_U_linear}
 \end{equation}
-R demand for $j$'s goods therefore depends on the tariff only through the exposure $\zeta^j$. The euro area is hit only on the US share of its extra-euro-area exports, not on all of them.
+R demand for $j$'s goods therefore depends on the tariff only through the exposure $\zeta^j$. For both Denmark and the euro area, the tariff directly affects only the US share of their respective extra-euro-area exports. Hence, even when both economies face the same tariff rate, differences in $\zeta^j$ imply differences in their direct exposure to the tariff shock.
  
 \paragraph{Euro area demand for Danish goods.} Euro area demand for Danish tradables is:
 \begin{equation}\label{eq:XDE}
-X^{D,E}_t=\Gamma^{D,E}\Bigl(\frac{P^D_{H,t}}{\boldsymbol{\mathcal{E}^{D,E}_t}P^E_{T,t}}\Bigr)^{-\eta}C^E_{T,t}
+X^{D,E}_t=\Gamma^{D,E}\Bigl(\frac{P^D_{H,t}}{{\mathcal{E}^{D,E}_t}P^E_{T,t}}\Bigr)^{-\eta}C^E_{T,t}
 %=\Gamma^{D,E}\Bigl(S^{D,E}_t\,\mathcal{G}^E(S^E_t)\Bigr)^{\eta}C^E_{T,t}.
 \end{equation}
-Danish goods compete with all tradables in the euro area basket, so demand depends on the Danish price relative to the euro area tradable price index and is proportional to euro area tradable consumption. Because Danish goods have zero weight in the euro area basket. Its elasticity is set equal to $\eta$. To first order, $x^{D,E}_t=\eta(s^{D,E}_t+\alpha^Es^{E,R}_t)+c^E_{T,t}$ (Appendix~\ref{app:export_DE}): 
+Danish goods compete with all tradables in the euro area basket, so demand depends on the Danish price relative to the euro area tradable price index and is proportional to euro area tradable consumption. Since Danish goods have zero weight in the euro area basket, changes in Danish prices do not affect the euro area price index. The price elasticity of demand is assumed to equal $\eta$. To first order, $x^{D,E}_t=\eta(s^{D,E}_t+\alpha^Es^{E,R}_t)+c^E_{T,t}$ (Appendix~\ref{app:export_DE}): 
 Danish exports to the euro area rise when Danish goods become cheaper relative to euro area tradables, and move one-for-one with euro area tradable consumption. The relative price has two components. The first, $s_t^{D,E}$, is the price of euro area goods relative to Danish goods. The second, $\alpha^E s^{E,R}_t$, arises because the euro area tradable bundle contains imports from R. A depreciation of the euro against the dollar raises the price of this bundle relative to Danish goods, even when the krone-euro rate is fixed. Both $s^{E,R}_t$ and $c^E_{T,t}$ are determined in the euro area block, so they are among the channels through which the euro area's exposure to the tariff reaches Denmark under the peg.
 
-% ---------------------------------------------------------------------
+
 \subsection{Market clearing, net foreign assets and GDP}\label{sec:clearing}
  
-\paragraph{Goods markets.} Home non-tradables are only consumed by households, where tradables are consumed at home and exported:
+\paragraph{Goods markets.} Home non-tradables are only consumed by home households, where tradables are consumed at home and exported:
 \begin{equation}\label{eq:goodsclearing}
 Y_{N,t}=C_{N,t},\qquad Y_{H,t}=C_{H,t}+X_t,
 \end{equation}
@@ -442,7 +440,7 @@ The ECB follows a simple Taylor rule in the form of \citet{GaliMonacelli2005}, r
 \log(1+i^E_t)=\rho+\phi^E_\pi\,\pi^E_t,\qquad \phi^E_\pi>1,
 \end{equation}
 where $\rho\equiv-\log\beta$ and $\pi^E_t\equiv\log\Pi^E_t$. 
-Because the rule responds to CPI inflation, it inherits the leaning against terms-of-trade depreciation that \citet{Monacelli2025} identifies for CPI targeting after an export tariff. The ECB rule is the same under all Danish regimes, so differences across Danish regimes is never caused by different ECB policies.
+Because the rule responds to CPI inflation, it inherits the leaning against terms of trade depreciation that \citet{Monacelli2025} identifies for CPI targeting after an export tariff. The ECB rule is the same under all Danish regimes, so differences across Danish regimes is never caused by different ECB policies.
 
 \subsection{The Danish block}\label{sec:dkblock}
 
@@ -462,14 +460,14 @@ The euro area is exposed to the tariff only directly, through US demand for its 
 \item the euro--dollar exchange rate, which moves $S^E_t$ and hence, through~\eqref{eq:tot_triangle}, the price of US goods in Denmark and the competitiveness of Danish goods in both the R and the euro area markets.
 \item the ECB policy rate $i^E_t$, which enters Danish interest parity~\eqref{eq:uip} and, under the peg, sets the Danish policy rate (Section~\ref{sec:regimes}).
 \end{enumerate}
-The first three channels operate under every Danish regime; the fourth is decisive under the peg, through which Denmark imports a monetary response that reflects the euro area's exposure and composition, not its own.
+The first three channels operate under every Danish regime, the fourth is decisive under the peg, through which Denmark imports a monetary response that reflects the euro area's exposure and composition, not its own.
 
 \paragraph{Direct exposure index.}
 The direct exposure of each economy is summarised by
 \begin{equation}\label{eq:exposureindex}
 \Upsilon^j\equiv \gamma^j\,\alpha^j\,\chi^j_R\,\eta\,\zeta^j,\qquad \chi^E_R=1,
 \end{equation}
-the first-order fall in real GDP of economy $j$ following a unit increase in $\hat\tau_t$, holding consumption and all relative prices fixed. The ratio $\Upsilon^E/\Upsilon^D$ measures asymmetric direct exposure. The index is a summary statistic; the simulated system uses the underlying parameters.
+the first-order fall in real GDP of economy $j$ following a unit increase in $\hat\tau_t$, holding consumption and all relative prices fixed (Appendix \ref{app:exposureindex}). The ratio $\Upsilon^E/\Upsilon^D$ measures asymmetric direct exposure. The index is a summary statistic; the simulated system uses the underlying parameters.
 
 %\paragraph{The complete Danish system.}
 %The Danish block consists of the conditions of Sections~\ref{sec:prices}--\ref{sec:clearing} for $j=D$, with the effective terms of trade given by~\eqref{eq:effective_tot_denmark} and~\eqref{eq:tot_triangle}, exports to two destinations, and a monetary regime from Section~\ref{sec:regimes}. It contains [N] endogenous variables in [N] equations (Appendix~\ref{app:eqlist}). The euro-area inputs are $i^E_t$, $S^E_t$, $\Pi^E_{H,t}$ and $C^E_{T,t}$, which are equilibrium outcomes of the euro-area block and exogenous to Denmark. The euro-area tradable price index, which enters euro-area demand for Danish goods, follows from $S^E_t$ via~\eqref{eq:PT_ratio} and requires no further input.
