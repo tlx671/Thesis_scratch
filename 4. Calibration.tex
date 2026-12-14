@@ -10,7 +10,7 @@ Following \citet{GaliMonacelli2005}, the discount factor is set to
 $\beta = 0.99$, which implies an annual steady-state real interest rate of about 4 per cent. Utility is logarithmic in consumption ($\sigma = 1$), and the inverse Frisch elasticity of labour supply is $\varphi = 3$. The elasticity of substitution between differentiated goods within a sector is $\varepsilon = 6$, corresponding to a steady state mark-up of 20 per cent. \\
 
 The elasticity of substitution between home and foreign tradables is set to $\eta = 1.5$ as in \citet{Monacelli2025}.
-The elasticity of substitution between Danish import sources (euro area and rest of the world) is set equal to the home--foreign elasticity, $\vartheta = \eta = 1.5$ With $\vartheta = \eta$, the nested tradables aggregator reduces to a single-level CES over home and foreign tradables, so that the source weights $\omega_k$ alone determine the composition of imports. Since the same restriction is imposed on preferences in the euro area and the rest of the world, $\eta$ also governs the price elasticity of demand for Danish exports. The restriction follows the two-sector Galí-Monacelli structure in Appendix A.2 of \citet{Auclertetal2025}, where the elasticity between home and foreign tradables is set equal to the elasticity between goods from different countries. \\ %HAV LIGE HELT STYR PÅ HVORFOR DET HER ER SMART!
+The elasticity of substitution between Danish import sources (euro area and rest of the world) is set equal to the home-foreign elasticity, $\vartheta = \eta = 1.5$. With $\vartheta = \eta$, the nested tradables aggregator reduces to a single-level CES over home and foreign tradables, with the weights $\omega_k$ equal to the steady-state import shares. Since the same restriction is imposed on preferences in the euro area and the rest of the world, $\eta$ also governs the price elasticity of demand for Danish exports. The restriction follows the two-sector \citet{GaliMonacelli2005} structure in Appendix A.2 of \citet{Auclertetal2025}, where the elasticity between home and foreign tradables is set equal to the elasticity between goods from different countries. \\
 
 The elasticity of substitution between tradables and non-tradables is set to $\xi=0.5$, following \citet{Druedahl2026}, who choose the lower end of the range of 0.5 to 1.5 found in direct estimates by \citet{OstryReinhart1992} and \citet{Akinci2011}. The value is also in line with the posterior mean of about 0.5 estimated by\citet{Rabanal2009} in a two-sector model of Spain and the rest of the euro area. \\
 
@@ -19,60 +19,37 @@ Both the ECB and the Danish floating regimes follow simple Taylor rules of the f
 
 The portfolio adjustment cost parameter is set to $\psi_b = 0.001$. Its purpose is to ensure stationarity of net foreign assets under incomplete markets, and it is therefore chosen small. The standard range used in literature lies between 0.0007 (\citet{SchmittGroheUribe2003}) and 0.01 (\citet{LombardoRavenna2014}).
 
-The tariff follows an AR(1) process with persistence $\rho_\tau = 0.7$ as in \citet{Monacelli2025}. The shock raises $\tau$ by 0.10 on impact. %SKRiVER HAN EKSPLICIT DET NOGEN STEDER?
+The tariff follows an AR(1) process with persistence $\rho_\tau = 0.7$ as in \citet{Monacelli2025}. The shock raises $\tau$ by 0.10 on impact. 
 
 \subsection{Nominal rigidities}
 
-The Calvo parameters are calibrated to micro evidence on the frequency of
-consumer price changes, mapping non-energy industrial goods to the tradable
-sector and services to the non-tradable sector. Using the Danish CPI micro
-data of \citet{HansenHansen2007}, who compare their results with the euro
-area evidence in \citet{Dhyne2006}, monthly frequencies of price change $f$
-are converted to quarterly Calvo probabilities as $\theta = (1-f)^3$.
+The Calvo parameters are calibrated to micro evidence on the frequency of consumer price changes, mapping non-energy industrial goods to the tradable sector and services to the non-tradable sector. Using the Danish CPI micro data of \citet{HansenHansen2007}, who compare their results with the euro area evidence in \citet{Dhyne2006}, monthly frequencies of price change $f$ are converted to quarterly Calvo probabilities as $\theta = (1-f)^3$.
 
-Non-energy industrial goods prices change with a similar frequency in the
-two economies (9.2 and 9.8 per cent per month, which implies quarterly Calvo
-probabilities of about 0.73-0.75. This motivates a common tradable
-parameter $\theta_T = 0.75$, which coincides with the value used by
-\citet{GaliMonacelli2005}. Services prices are markedly stickier in the euro area (5.6 per cent per month) than in Denmark (7.3 per cent), which
-gives $\theta_N^E = 0.84$ and $\theta_N^D = 0.80$. Non-tradables are thus stickier than tradables in both economies, and more so in the euro area. This pattern is consistent with \citet{Rabanal2009}, who estimates similar
-tradable stickiness across countries but different non-tradable stickiness.
+Non-energy industrial goods prices change with a similar frequency in the two economies (9.2 and 9.8 per cent per month, which implies quarterly Calvo probabilities of about 0.73-0.75. This motivates a common tradable parameter $\theta_T = 0.75$, which coincides with the value used by \citet{GaliMonacelli2005}. Services prices are stickier in the euro area (5.6 per cent per month) than in Denmark (7.3 per cent), which
+gives $\theta_N^E = 0.84$ and $\theta_N^D = 0.80$. Non-tradables are thus stickier than tradables in both economies, and more so in the euro area. This pattern is consistent with \citet{Rabanal2009}, who estimates similar tradable stickiness across countries but different non-tradable stickiness.
 Since the domestic relative price $p_N - p_H$ only moves when the two sectors differ in nominal rigidity, the closer $\theta_T$ and $\theta_N^D$ implies that the relative price moves less in Denmark than in the euro area.
 
 \subsection{Sectoral composition}
 
-The tradable share of consumption, $\gamma$, is measured as the weight of goods in the HICP. The HICP weights are used for both blocks so that the two economies are measured on the same basis, and because they are consistent with the inflation index targeted by the ECB. %MÆRKELIGT FORMULERET
+The tradable share of consumption, $\gamma^j$, is measured as the weight of goods in the HICP, which provides a common basis for both blocks and matches the index targeted by the ECB.
 The sectoral composition is identical in the two economies ($\gamma^D = 0.56$ and $\gamma^E = 0.56$), so in the calibrated model it does not contribute to the asymmetry between Denmark and its anchor. The two-sector structure still matters for how the adjustment to the shock is split between the tradable and non-tradable sectors, but it does it in the same way in the two blocks. 
 
 \subsection{Openness and the geographical structure of trade}
-In the model $\alpha^j$ is the import share within the tradable consumption bundle and $\gamma^j$ is the tradable share of total consumption. Therefore $\alpha^j\gamma^j$  is the steady-state import share of consumption. Following \citet{GaliMonacelli2005}, I measure openness in the data as the ratio of goods imports to GDP and back out $\alpha^j$ by dividing this ratio by $\gamma^j$. For the euro area, only extra-euro-area imports are used, consistent with the three-region structure. This gives $\alpha^D = 0.56$and $\alpha^E = 0.32$. The two are not directly comparable measures of exposure to R, since $\alpha^D$ includes imports from the euro area, whereas $\alpha^E$ includes only imports from R.
+In the model $\alpha^j$ is the import share within the tradable consumption bundle and $\gamma^j$ is the tradable share of total consumption. Therefore $\alpha^j\gamma^j$  is the steady-state import share of consumption. Following \citet{GaliMonacelli2005}, I measure openness in the data as the ratio of goods imports to GDP and back out $\alpha^j$ by dividing this ratio by $\gamma^j$. For the euro area, only extra-euro-area imports are used, consistent with the three-region structure. This gives $\alpha^D = 0.56$ and $\alpha^E = 0.32$. The two are not directly comparable measures of exposure to R, since $\alpha^D$ includes imports from the euro area, whereas $\alpha^E$ includes only imports from R.
 
-The geographical structure of Danish trade is measured from the balance of
-payments. Since relative prices equal one in the steady state, the export destination shares $\chi^D_k$ and the import source weights $\omega^D_k$ equal the observed trade shares. The euro area accounts for $\chi^D_E = 0.35$ of Danish goods exports and
+The geographical structure of Danish trade is measured from the balance of payments. Since relative prices equal one in the steady state, the export destination shares $\chi^D_k$ and the import source weights $\omega^D_k$ equal the observed trade shares. The euro area accounts for $\chi^D_E = 0.35$ of Danish goods exports and
 $\omega^D_E = 0.46$ of Danish goods imports, so that $\chi^D_R = 0.65$ and $\omega^D_R = 0.54$. 
 
 \subsection{Tariff exposure} \label{sec:tariff_exposure}
-The tariff exposure parameter $\zeta^j$ scales the common tariff shock
-$\hat{\tau}_t$ to block $j$. It combines two components: the share of
-block $j$'s goods exports to the rest of the world, R, that goes to the
-United States, and the effective tariff rate faced by those exports.
+The tariff exposure parameter $\zeta^j$ scales the common tariff shock $\hat{\tau}_t$ to block $j$. It combines two components: the share of block $j$'s goods exports to the rest of the world, R, that goes to the United States, and the effective tariff rate faced by those exports.
 
 I measure the export share on a cross-border basis, using Comext data for both Denmark and the euro area. Unlike balance-of-payments data, cross-border data exclude merchanting, i.e.\ goods bought and resold by
 residents without crossing the domestic border. Such goods are not produced with domestic labour, and the US imposes the tariff on cross-border export, so they are not exposed to the shock. On this basis, the US share of exports to R is approximately 14 per cent for Denmark and 16 per cent for the euro area.
 
-Because the tariff shock is common to both blocks, differences in the
-tariff burden must enter through $\zeta^j$. I therefore scale the export
-share by block-specific effective tariff rates (ETRs) reported by the
-European Commission (2025, Graph 3). The ETRs are trade-weighted
-averages of the US tariffs in force or credibly announced on 31 October
-2025, computed with 2024 Comext weights. Since Denmark
-and the euro area face the same US tariff shock, differences in their
-ETRs reflect the product composition of their exports to the US. Danish
-exports to the US face a higher ETR than euro-area exports
-(approximately 15 versus 10 per cent, read from Graph 3).
+Because the tariff shock is common to both blocks, differences in the tariff burden must enter through $\zeta^j$. I therefore scale the export share by block-specific effective tariff rates (ETRs) reported by the
+European Commission (2025, Graph 3). The ETRs are trade-weighted averages of the US tariffs in force or credibly announced on 31 October 2025, computed with 2024 Comext weights. Since Denmark and the euro area face the same US tariff shock, differences in their ETRs reflect the product composition of their exports to the US. Danish exports to the US face a higher ETR than euro-area exports (approximately 15 versus 10 per cent, read from Graph 3).
 
-I set the impact tariff shock to $\tau = 0.10$, which matches the
-calibration for the euro-area ETR. Exposure is then
+I set the impact tariff shock to $\tau = 0.10$, which matches the calibration for the euro-area ETR. Exposure is then
 \begin{equation}
   \zeta^j = s^j_{US} \cdot \frac{\mathrm{ETR}^j}{\tau},
   \qquad j \in \{D, E\},
@@ -85,14 +62,9 @@ where $s^j_{US}$ is the US share of block $j$'s exports to R. This gives
 \end{equation}
 From this effective measure, Denmark is more exposed, although the asymmetry comes from the composition of its exports rather than from a larger US export share.
 
-The ETRs are static, cover goods only and reflect a single policy
-snapshot, and the ranking of the two blocks depends on the measurement
-concept. I discuss these uncertainties in
-Section~\ref{dis_tariff_exposure}.
+The ETRs are static, cover goods only and reflect a single policy snapshot, and the ranking of the two blocks depends on the measurement concept. I discuss these uncertainties in Section~\ref{dis_tariff_exposure}.
 
-This calibration makes the asymmetric-exposure mechanism of the thesis
-explicit: Denmark's monetary anchor, the euro area, is itself exposed to the
-US tariff, but less and the two economies differ mainly in their trade exposure, $\alpha$ and $\zeta$, rather than in their sectoral composition.
+This calibration makes the asymmetric-exposure mechanism of the thesis explicit: Denmark's monetary anchor, the euro area, is itself exposed to the US tariff, but less and the two economies differ mainly in their trade exposure, $\alpha$ and $\zeta$, rather than in their sectoral composition.
 
 \begin{table}[htbp]
 \centering
@@ -153,7 +125,7 @@ $\omega^E$ & EA share of Danish imports    & 0.46 & --   & Eurostat (BoP) \\
 \subsection{Simulation design}
 \label{sec:simulation}
 
-The model is solved with Dynare in MATLAB, using a first-order approximation around the steady state described in Section~\ref{sec:steadystate}. The euro-area and Danish blocks are solved jointly, but since no Danish variable enters the euro-area block, the euro-area solution is independent of Denmark and identical across Danish regimes.
+The model is solved with Dynare in MATLAB, using a first-order approximation around the steady state described in Section~\ref{sec:steadystate}. The euro area and Danish blocks are solved jointly, but since no Danish variable enters the euro-area block, the euro area solution is independent of Denmark and identical across Danish regimes.
 
 All simulations consider a temporary US tariff shock that raises $\hat{\tau}_t = \log(1+\tau_t)$ by 0.10 on impact, corresponding to a tariff of approximately 10 per cent, and then decays according to the AR(1) process with persistence $\rho_\tau = 0.7$. Impulse responses are reported for 30 quarters after the shock.
 
