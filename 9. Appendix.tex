@@ -211,7 +211,7 @@ This appendix derives the household's optimality conditions. The derivation appl
 
 Households maximize expected lifetime utility,
 \begin{equation}
-    \mathbb{E}_0\sum_{t=0}^{\infty} \beta^t(C_t,N_t)
+    \mathbb{E}_0\sum_{t=0}^{\infty} \beta^t(C_t,L_t)
 \end{equation}
 
 The household's intertemporal Lagrangian is
@@ -219,12 +219,12 @@ The household's intertemporal Lagrangian is
     \mathcal{L}
     =\mathbb{E}_0\sum_{t=0}^{\infty}\beta^t
     \Bigg\{
-U(C_t, N_t)
+U(C_t, L_t)
     &+\lambda_t\Big[
     (1+i_{t-1})B_{t-1}
     +(1+i_{t-1}^a)\mathcal{E}_t B_{t-1}^a
     \notag\\
-    &\qquad+W_tN_t+Div_t
+    &\qquad+W_tL_t+Div_t
     -P_tC_t-B_t-\mathcal{E}_tB_t^a
     \notag\\
     &\qquad-P_t\Psi(b_t-\bar b)
@@ -233,7 +233,7 @@ U(C_t, N_t)
     \label{eq:app_lagrangian}
 \end{align}
 
-% The optimality conditions follow by differentiating with respect to $C_t$, $N_t$, $B_t$, and $B_t^a$.
+% The optimality conditions follow by differentiating with respect to $C_t$, $L_t$, $B_t$, and $B_t^a$.
 
 
 Differentiating the Lagrangian with respect to consumption, $C_t$ gives
@@ -250,24 +250,24 @@ Hence, the multiplier on the nominal budget constraint is
 
 Differentiating with respect to labour supply yields
 \begin{equation}
-    \frac{\partial\mathcal{L}}{\partial N_t}
-    =-N_t^\varphi+\lambda_tW_t=0.
+    \frac{\partial\mathcal{L}}{\partial L_t}
+    =-L_t^\varphi+\lambda_tW_t=0.
 \end{equation}
 
 Rearranging,
 \begin{equation}
-    N_t^\varphi=\lambda_tW_t.
+    L_t^\varphi=\lambda_tW_t.
 \end{equation}
 
 Substituting the expression for $\lambda_t$ gives
 \begin{equation}
-    N_t^\varphi
+    L_t^\varphi
     =\frac{C_t^{-\sigma}}{P_t}W_t.
 \end{equation}
 
 Thus, the intratemporal optimality condition is
 \begin{equation}
-    \frac{W_t}{P_t}=C_t^\sigma N_t^\varphi.
+    \frac{W_t}{P_t}=C_t^\sigma L_t^\varphi.
     \label{eq:app_labour_supply}
 \end{equation}
 
@@ -972,20 +972,20 @@ CPI relative to the sector's producer price,
 \[
 MC^r_{s,t}=\frac{W_t}{P_t}\cdot\frac{P_t}{P_{s,t}}\cdot\frac{1}{A_{s,t}} .
 \]
-Using the labour-supply condition \eqref{eq:euler}, $W_t/P_t=C_t^{\sigma}N_t^{\varphi}$,
+Using the labour-supply condition \eqref{eq:euler}, $W_t/P_t=C_t^{\sigma}L_t^{\varphi}$,
 and taking log deviations,
 \[
-mc_{s,t}=\sigma c_t+\varphi n_t-(p_{s,t}-p_t)-a_{s,t}.
+mc_{s,t}=\sigma c_t+\varphi l_t-(p_{s,t}-p_t)-a_{s,t}.
 \]
 By \textbf{Appendix~\ref{first_order}} $p_{H,t}-p_t=-\alpha s_t-(1-\gamma)z_t$ and
 $p_{N,t}-p_t=\gamma z_t$. Substituting gives the marginal costs in \eqref{eq:pc}.
 
 Up to price dispersion, which is of second order, aggregate employment is
-$N_t=Y_{H,t}/A_{H,t}+Y_{N,t}/A_{N,t}$. In steady state, $\bar A_H=\bar A_N$ and
+$L_t=Y_{H,t}/A_{H,t}+Y_{N,t}/A_{N,t}$. In steady state, $\bar A_H=\bar A_N$ and
 $\bar Y_H=\gamma$, $\bar Y_N=1-\gamma$, so the employment shares are $\gamma$ and $1-\gamma$.
 Log-linearising,
 \[
-n_t=\gamma\,(y_{H,t}-a_{H,t})+(1-\gamma)\,(y_{N,t}-a_{N,t}).
+l_t=\gamma\,(y_{H,t}-a_{H,t})+(1-\gamma)\,(y_{N,t}-a_{N,t}).
 \]
 
 
@@ -1063,13 +1063,13 @@ $B_t=B_{t-1}=0$ gives
 \[
 P_tC_t+\mathcal{E}_tB^a_t+P_t\Psi(b_t-\bar b)
 =(1+i^a_{t-1})\mathcal{E}_tB^a_{t-1}
-+W_tN_t+\mathit{Div}_t.
++W_tL_t+\mathit{Div}_t.
 \]
 
 Total firm profits are given by
 \[
 \mathit{Div}_t
-=P_{H,t}Y_{H,t}+P_{N,t}Y_{N,t}-W_tN_t,
+=P_{H,t}Y_{H,t}+P_{N,t}Y_{N,t}-W_tL_t,
 \]
 where exporters receive the domestic producer price, since
 tariff revenue accrues to the US government.
