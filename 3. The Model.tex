@@ -83,7 +83,7 @@ Here $P_t$ is the consumer price index (CPI), $P_{T,t}$ the price index of the t
 
 When $\gamma=1$, the outer layer collapses to $C_t=C_{T,t}$ and $P_t=P_{T,t}$, and the household's problem coincides with the one-sector case.
 
-\subsection{Financial markets}
+\subsection{Financial markets} \label{sec: financial_markets}
 Following the incomplete-markets extension in \citet{Monacelli2025}, households trade two types of nominal riskless bonds: a domestic-currency bond $B_t$ with return $1+i_t$, and an international bond $B^a_t$ with return $1+i^a_t$, denominated in the currency of the economy's anchor. The Danish international bond is denominated in euro, so $i^a_t=i^E_t$ is the ECB policy rate and the relevant exchange rate is $\mathcal{E}^{D,E}_t$. The euro area international bond is denominated in dollars, so $i^a_t=\bar\imath^R$ is constant and the relevant exchange rate is $\mathcal{E}^{E,R}_t$. Let $\mathcal{E}_t$ denote the relevant exchange rate and $b_t\equiv\mathcal{E}_tB^a_t/P_t$ real net foreign assets (NFA) in units of domestic consumption. \\
 
 To ensure a stationary net foreign asset position, households pay a portfolio adjustment cost $\Psi(b_t-\bar b)$ in units of consumption, where $\Psi(\cdot)$ is strictly convex with
@@ -470,12 +470,13 @@ Because the rule responds to CPI inflation, it inherits the leaning against term
 \subsection{The Danish block}\label{sec:dkblock}
 
 \paragraph{Trade structure.}
-Denmark imports tradables from the euro area and from R, $\mathcal{K}^D=\{E,R\}$, with source weights $\omega^D_E$ and $\omega^D_R=1-\omega^D_E$, and exports to both, with steady state destination shares $\chi^D_E$ and $\chi^D_R=1-\chi^D_E$. 
-%Since the model contains only three regions, all trade outside the D--E pair is assigned to U, so $\chi^D_U$ and $\omega^D_U$ are calibrated as extra-euro-area shares (Table~\ref{tab:params}). 
-Tariff exposure is restricted to the US share through $\zeta^D$. Denmark's international bond is denominated in euro, so the relevant foreign rate is the ECB rate $i^E_t$.
 
-%\paragraph{Composition and stickiness.}
-%The non-tradable consumption share $\gamma_N^j$, the non-tradable share of value added $\nu_N^j$, the implied government share $g_N^j$ in~\eqref{eq:nuN_gN} and openness $\alpha^j$ are economy specific. \citet{LombardoRavenna2014} find that the cost of an exchange rate peg is strongly correlated with the non-tradable share of consumption, but in general not with aggregate openness. This motivates allowing these shares to differ between Denmark and the euro area. Their theoretical result holds conditional on the share of imported intermediate inputs, a channel from which the present model abstracts. The tradable Calvo parameter $\theta_T$ is common to both economies, while $\theta^D_N$ and $\theta^E_N$ differ from $\theta_T$ and from each other. This follows \citet{Rabanal2009}, who estimates similar tradable-sector Calvo parameters for Spain and the rest of the euro area but stickier non-tradable sectors, with prices reset about every three quarters in Spain and every six in the rest of the euro area.
+Denmark imports tradables from the euro area and from R, $\mathcal{K}^D=\{E,R\}$, with source weights $\omega^D_E$ and $\omega^D_R$, and exports to both. Let $\chi^D_E$ denote the euro area's share of Danish exports in the steady state. Since R comprises all destinations outside the euro area, the remaining share goes to R, $\chi^D_R\equiv 1-\chi^D_E$. The shares are defined at the steady state because the destination composition of exports varies over time with relative prices and euro area demand. To first order, total Danish exports are
+\begin{equation}\label{eq:export_total_D}
+x^D_t=\chi^D_E\,x^{D,E}_t+\chi^D_R\,x^{D,R}_t.
+\end{equation}
+
+Only exports to R are directly subject to the tariff, in proportion to the exposure $\zeta^D$ (equation~\eqref{eq:export_demand_U_linear}). Exports to the euro area are tariff-free and are affected only indirectly, through the euro area's response to the shock. As noted in Section~\ref{sec: financial_markets}, Denmark's international bond is denominated in euro, so the relevant foreign interest rate is the ECB rate $i^E_t$.
 
 \paragraph{Exposure to the tariff.}
 The euro area is exposed to the tariff only directly, through US demand for its tradables. Denmark is exposed directly, but also indirectly through the euro area via four channels:
@@ -499,7 +500,7 @@ the first-order fall in real GDP of economy $j$ following a unit increase in $\h
 
 \subsection{Danish monetary regimes}\label{sec:regimes}
 
-For Denmark I study three monetary regimes. In all of them, the ECB follows the CPI-based rule~\eqref{eq:ecb}. Let $i_t\equiv\log(1+i_t)$, $\pi_t\equiv\log\Pi_t$ and $\rho\equiv-\log\beta$. Following \citet{GaliMonacelli2005}, %the two floating regimes use simple Taylor rules without interest-rate smoothing or an output term, so that they differ only in the targeted inflation index.
+For Denmark, I study three monetary regimes. In all of them, the ECB follows the CPI-based rule~\eqref{eq:ecb}. Let $i_t\equiv\log(1+i_t)$, $\pi_t\equiv\log\Pi_t$ and $\rho\equiv-\log\beta$. The two floating regimes use simple Taylor rules without interest-rate smoothing or an output term, so that they differ only in the targeted inflation index.
 
 \paragraph{PPI-based Taylor rule.}
 \begin{equation}\label{eq:ppirule}
