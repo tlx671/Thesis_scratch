@@ -209,7 +209,7 @@ where $P_{T,t}^j$ is the price index of the tradable bundle, including imports. 
 Because $P_{T,t}^j$ contains import prices, while $P_{H,t}^j$ does not, $Z_t^j$ captures terms of trade movements that the producer-price gap $p_{N,t}^j-p_{H,t}^j$ does not.
 
 \paragraph{Price indices and inflation.}
-The nested consumption bundle, with the home--foreign tradable bundle inside the tradable--non-tradable bundle, implies that the tradable and consumer price indices can be written in terms of the two relative prices alone:
+The nested consumption bundle, with the home-foreign tradable bundle inside the tradable--non-tradable bundle, implies that the tradable and consumer price indices can be written in terms of the two relative prices alone:
 \begin{align}
     \frac{P_{T,t}^j}{P_{H,t}^j} &= \left[(1-\alpha^j)+\alpha^j\left(S_t^j\right)^{1-\eta}\right]^{\frac{1}{1-\eta}},
     \label{eq:PT_ratio}\\
@@ -218,13 +218,20 @@ The nested consumption bundle, with the home--foreign tradable bundle inside the
     \label{eq:CPI_ratio}
 \end{align}
 where $S_t^j$ is the effective terms of trade, given by \eqref{eq:effective_tot_denmark} for Denmark and by $S_t^{E,R}$ for the euro area. Tradable, $\Pi_{T,t}^j $, and CPI inflation, $\Pi_t^j$, then follow from producer-price inflation and the changes in these ratios:
+
 \begin{equation}
     \Pi_{T,t}^j=\Pi_{H,t}^j\,\frac{P_{T,t}^j/P_{H,t}^j}{P_{T,t-1}^j/P_{H,t-1}^j},
     \qquad
     \Pi_{t}^j=\Pi_{T,t}^j\,\frac{P_{t}^j/P_{T,t}^j}{P_{t-1}^j/P_{T,t-1}^j}.
     \label{eq:inflation_decomposition}
 \end{equation}
-CPI inflation therefore responds to domestic producer prices, the terms of trade and the internal relative price. In the two-sector model the CPI-based rule therefore also moves with the internal relative price, $Z_t^j$.
+
+Log-linearising  (Appendix~\ref{first_order}), $\pi_{T,t}^j=\pi_{H,t}^j+\alpha^j\Delta s_t^j$ and $\pi_t^j=\pi_{T,t}^j+(1-\gamma^j)\Delta z_t^j$, so that
+\begin{equation}
+    \pi_t^j=\pi_{H,t}^j+\alpha^j\Delta s_t^j+\big(1-\gamma^j\big)\Delta z_t^j .
+    \label{eq:cpi_inflation_linear}
+\end{equation}
+In the one-sector model of \citet{GaliMonacelli2005} ($\gamma^j=1$), CPI inflation reflects only producer-price inflation and the terms of trade. In the two-sector model it also moves with the internal relative price, and so does a CPI-based rule.
 
 \paragraph{Real exchange rates.}
 The real exchange rates of Denmark against the euro area and of the euro area against R are
@@ -237,7 +244,12 @@ The real exchange rates of Denmark against the euro area and of the euro area ag
     \label{eq:real_exchange_rate}
 \end{equation}
 where the second equalities use \eqref{eq:law_one_price} and $P_t^R=1$, and the price ratios follow from \eqref{eq:PT_ratio} and \eqref{eq:CPI_ratio} (Appendix~\ref{app:priceindex_rer}). An increase is a real depreciation. $Q_t^{D,E}$ enters the Danish households' optimality condition for the euro bond, and $Q_t^{E,R}$ plays the same role for the euro area's dollar bond. 
-Unlike in the one-sector model of \citet{GaliMonacelli2005}, the real exchange rate is not proportional to the terms of trade, because consumer prices also contain non-tradables. Under the peg, $Q_t^{D,E}$ adjusts only through differences in CPI inflation (Appendix~\ref{first_order}).
+
+Log-linearising  (Appendix~\ref{first_order}),
+\begin{equation*}
+    q_t^{E,R}=\big(1-\alpha^E\big)s_t^{E,R}-\big(1-\gamma^E\big)z_t^E .
+\end{equation*}
+Because consumer prices also contain non-tradables, the real exchange rate is not proportional to the terms of trade, as it is in \citet{GaliMonacelli2005}. The Danish real exchange rate $q_t^{D,E}$ has the same structure, with relative-price terms for both blocks. Under the peg, $\Delta q_t^{D,E}=\pi_t^E-\pi_t^D$, so the Danish real exchange rate adjusts only through differences in CPI inflation.
 
 \subsection{Firms}\label{sec:firms}
  
@@ -273,7 +285,7 @@ where $Y_{N,t}=C_{N,t}$ and $Y_{H,t}$ is total demand for the home tradable from
 \begin{equation}\label{eq:calvo}
 \mathbb{E}_t\sum_{k=0}^{\infty}\theta_s^k\,\Lambda_{t,t+k}\,Y_{s,t+k|t}\bigl(\tilde P_{s,t}-\mathcal{M}\,MC_{s,t+k}\bigr)=0,
 \end{equation}
-where $\Lambda_{t,t+k}\equiv\beta^k(C_{t+k}/C_t)^{-\sigma}(P_t/P_{t+k})$ is the household's stochastic discount factor for nominal payoffs, $Y_{s,t+k|t}=(\tilde P_{s,t}/P_{s,t+k})^{-\epsilon}Y_{s,t+k}$ is period-$(t+k)$ demand for a firm that last reset in $t$, and $\mathcal{M}\equiv\epsilon/(\epsilon-1)$ is the desired gross markup. The reset price equals the desired markup over a weighted average of expected future nominal marginal costs. Because technology is linear and all firms in the sector have the same wage and productivity, marginal cost is independent of firm's own output, so $MC_{s,t+k|t}=MC_{s,t+k}$. Since a share $\theta_s$ of firms keep last period's price and the remaining $1-\theta_s$ reset to $\tilde P_{s,t}$, the sectoral price index evolves according to (Appendix~\ref{app:calvo_priceindex})
+where $\Lambda_{t,t+k}\equiv\beta^k(C_{t+k}/C_t)^{-\sigma}(P_t/P_{t+k})$ is the household's stochastic discount factor for nominal payoffs, $Y_{s,t+k|t}=(\tilde P_{s,t}/P_{s,t+k})^{-\epsilon}Y_{s,t+k}$ is period-$(t+k)$ demand for a firm that last reset in $t$, and $\mathcal{M}\equiv\epsilon/(\epsilon-1)$ is the desired gross markup. The reset price equals the desired markup over a weighted average of expected future nominal marginal costs. Because technology is linear and all firms in the sector have the same wage and productivity, marginal cost is independent of firm's own output, so $MC_{s,t+k|t}=MC_{s,t+k}$. Since a share $\theta_s$ of firms keep last period's price and the remaining $1-\theta_s$ reset to $\tilde P_{s,t}$, the sectoral price index evolves according to (Appendix~\ref{app:calvo})
 \begin{equation}\label{eq:priceindexs}
 P_{s,t}^{1-\epsilon}=\theta_s\,P_{s,t-1}^{1-\epsilon}+(1-\theta_s)\,\tilde P_{s,t}^{1-\epsilon}.
 \end{equation}
